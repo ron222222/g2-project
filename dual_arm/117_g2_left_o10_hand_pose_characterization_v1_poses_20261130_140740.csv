@@ -1,0 +1,8 @@
+selection,action_id,label,is_restore,controlled_indices,offsets_rad,transmitted,result,detail
+2,MILD_OPEN,Mild open: four PIP joints -0.020 rad,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.02, -0.02, 0.0, -0.02, 0.0, -0.02)",0,,
+3,MILD_CLOSE,Mild close: four PIP joints +0.020 rad,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, 0.02, 0.02, 0.0, 0.02, 0.0, 0.02)",0,,
+4,ALIGNED_OPEN,Four-finger aligned open,0,"(3, 4, 5, 6, 7, 8, 9)","(0.0, 0.0, 0.0, -0.01, -0.02, -0.02, 0.01, -0.02, 0.01, -0.02)",0,,
+5,ALIGNED_CLOSE,Four-finger aligned close,0,"(3, 4, 5, 6, 7, 8, 9)","(0.0, 0.0, 0.0, -0.01, 0.02, 0.02, 0.01, 0.02, 0.01, 0.02)",0,,
+6,THUMB_ADJUST,Thumb roll -0.020 / ABAD +0.020 rad,0,"(0, 1)","(-0.02, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",0,,
+7,PREGRASP_CANDIDATE,Conservative whole-hand pregrasp candidate,0,"(0, 1, 2, 3, 4, 5, 6, 7, 8, 9)","(-0.02, 0.02, 0.02, -0.01, -0.02, -0.02, 0.01, -0.02, 0.01, -0.02)",0,,
+8,RESTORE_CAPTURED_BASELINE,Restore immutable captured baseline,1,"(0, 1, 2, 3, 4, 5, 6, 7, 8, 9)","(0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",0,,
