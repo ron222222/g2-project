@@ -1,0 +1,431 @@
+================================================================================================================
+116 G2 LEFT O10 MULTI-JOINT BATCH CHARACTERIZATION v1
+================================================================================================================
+script      : /home/isaac-workstation/g2-project/dual_arm/116_g2_left_o10_multi_joint_characterization_v1.py
+timestamp   : 2026-11-30T09:46:58
+mode        : INTERACTIVE
+scope       : idx37/idx39/idx42/idx45 single +/-0.010 and four-PIP synchronous +/-0.010
+operator    : independent selection + exact confirmation for every real action
+sampling    : adaptive 1.25-2.50s @ 0.050s
+SDK truth   : GDK_SDK_4.1.5.md | SHA256 e952f9d0c383c468b7384c46274b12d3059827c2c95ecb0506082a48c49df90d
+================================================================================================================
+[SOURCE CONTROL-PATH AUDIT]
+================================================================================================================
+status : PASS
+source SHA256 : 3a355af270a5729480590ca91790f5961bf6e34513c86e3750b617168f258120
+One explicit robot.move_ee_pos(payload) call site; no other control API calls.
+Runtime: one non-retried call per confirmed action; ten unique actions max once each.
+================================================================================================================
+[LIVE GDK SESSION]
+================================================================================================================
+GDK initialized : PASS (<GDKRes.kSuccess: 0>)
+Robot created : PASS (agibot_gdk.agibot_gdk.Robot)
+================================================================================================================
+[116 INTERACTIVE MENU]
+================================================================================================================
+[ 1] Index PIP open                 -0.010 rad | AVAILABLE
+[ 2] Index PIP restore              +0.010 rad | AVAILABLE
+[ 3] Middle PIP open                -0.010 rad | AVAILABLE
+[ 4] Middle PIP restore             +0.010 rad | AVAILABLE
+[ 5] Ring PIP open                  -0.010 rad | AVAILABLE
+[ 6] Ring PIP restore               +0.010 rad | AVAILABLE
+[ 7] Pinky PIP open                 -0.010 rad | AVAILABLE
+[ 8] Pinky PIP restore              +0.010 rad | AVAILABLE
+[ 9] Four PIP synchronous open      -0.010 rad | AVAILABLE
+[10] Four PIP synchronous restore   +0.010 rad | AVAILABLE
+[ R] Read-only state/status capture (no command)
+[ 0] Finish session and write outputs
+command latch: READY
+Invalid menu choice; no command sent.
+================================================================================================================
+[116 INTERACTIVE MENU]
+================================================================================================================
+[ 1] Index PIP open                 -0.010 rad | AVAILABLE
+[ 2] Index PIP restore              +0.010 rad | AVAILABLE
+[ 3] Middle PIP open                -0.010 rad | AVAILABLE
+[ 4] Middle PIP restore             +0.010 rad | AVAILABLE
+[ 5] Ring PIP open                  -0.010 rad | AVAILABLE
+[ 6] Ring PIP restore               +0.010 rad | AVAILABLE
+[ 7] Pinky PIP open                 -0.010 rad | AVAILABLE
+[ 8] Pinky PIP restore              +0.010 rad | AVAILABLE
+[ 9] Four PIP synchronous open      -0.010 rad | AVAILABLE
+[10] Four PIP synchronous restore   +0.010 rad | AVAILABLE
+[ R] Read-only state/status capture (no command)
+[ 0] Finish session and write outputs
+command latch: READY
+Invalid menu choice; no command sent.
+================================================================================================================
+[116 INTERACTIVE MENU]
+================================================================================================================
+[ 1] Index PIP open                 -0.010 rad | AVAILABLE
+[ 2] Index PIP restore              +0.010 rad | AVAILABLE
+[ 3] Middle PIP open                -0.010 rad | AVAILABLE
+[ 4] Middle PIP restore             +0.010 rad | AVAILABLE
+[ 5] Ring PIP open                  -0.010 rad | AVAILABLE
+[ 6] Ring PIP restore               +0.010 rad | AVAILABLE
+[ 7] Pinky PIP open                 -0.010 rad | AVAILABLE
+[ 8] Pinky PIP restore              +0.010 rad | AVAILABLE
+[ 9] Four PIP synchronous open      -0.010 rad | AVAILABLE
+[10] Four PIP synchronous restore   +0.010 rad | AVAILABLE
+[ R] Read-only state/status capture (no command)
+[ 0] Finish session and write outputs
+command latch: READY
+Invalid menu choice; no command sent.
+================================================================================================================
+[116 INTERACTIVE MENU]
+================================================================================================================
+[ 1] Index PIP open                 -0.010 rad | AVAILABLE
+[ 2] Index PIP restore              +0.010 rad | AVAILABLE
+[ 3] Middle PIP open                -0.010 rad | AVAILABLE
+[ 4] Middle PIP restore             +0.010 rad | AVAILABLE
+[ 5] Ring PIP open                  -0.010 rad | AVAILABLE
+[ 6] Ring PIP restore               +0.010 rad | AVAILABLE
+[ 7] Pinky PIP open                 -0.010 rad | AVAILABLE
+[ 8] Pinky PIP restore              +0.010 rad | AVAILABLE
+[ 9] Four PIP synchronous open      -0.010 rad | AVAILABLE
+[10] Four PIP synchronous restore   +0.010 rad | AVAILABLE
+[ R] Read-only state/status capture (no command)
+[ 0] Finish session and write outputs
+command latch: READY
+Invalid menu choice; no command sent.
+================================================================================================================
+[116 INTERACTIVE MENU]
+================================================================================================================
+[ 1] Index PIP open                 -0.010 rad | AVAILABLE
+[ 2] Index PIP restore              +0.010 rad | AVAILABLE
+[ 3] Middle PIP open                -0.010 rad | AVAILABLE
+[ 4] Middle PIP restore             +0.010 rad | AVAILABLE
+[ 5] Ring PIP open                  -0.010 rad | AVAILABLE
+[ 6] Ring PIP restore               +0.010 rad | AVAILABLE
+[ 7] Pinky PIP open                 -0.010 rad | AVAILABLE
+[ 8] Pinky PIP restore              +0.010 rad | AVAILABLE
+[ 9] Four PIP synchronous open      -0.010 rad | AVAILABLE
+[10] Four PIP synchronous restore   +0.010 rad | AVAILABLE
+[ R] Read-only state/status capture (no command)
+[ 0] Finish session and write outputs
+command latch: READY
+================================================================================================================
+[ACTION START 01_IDX37_OPEN]
+================================================================================================================
+baseline attempt 1/10: PASS (10 names, 10 states)
+================================================================================================================
+[BASELINE + CANDIDATE TARGET]
+================================================================================================================
+action     : 01_IDX37_OPEN | Index PIP open
+controlled : True
+type       : 1
+delta      : -0.010000 rad on indices (4,)
+idx | joint name                              | current(rad)   | target(rad)    | delta(rad)
+----------------------------------------------------------------------------------------------------------------
+  0 | idx31_hand_l_thumb_roll_joint           |    0.008100586 |    0.008100586 |   +0.000000
+  1 | idx32_hand_l_thumb_abad_joint           |    0.833784180 |    0.833784180 |   +0.000000
+  2 | idx33_hand_l_thumb_mcp_joint            |   -0.835855397 |   -0.835855397 |   +0.000000
+  3 | idx36_hand_l_index_abad_joint           |    0.091640625 |    0.091640625 |   +0.000000
+  4 | idx37_hand_l_index_pip_joint            |    1.288642719 |    1.278642719 |   -0.010000
+  5 | idx39_hand_l_middle_pip_joint           |    1.411412811 |    1.411412811 |   +0.000000
+  6 | idx41_hand_l_ring_abad_joint            |   -0.088735352 |   -0.088735352 |   +0.000000
+  7 | idx42_hand_l_ring_pip_joint             |    1.404922910 |    1.404922910 |   +0.000000
+  8 | idx44_hand_l_pinky_abad_joint           |   -0.080295410 |   -0.080295410 |   +0.000000
+  9 | idx45_hand_l_pinky_pip_joint            |    1.427884345 |    1.427884345 |   +0.000000
+================================================================================================================
+[PRE-EXECUTION GATES]
+================================================================================================================
+PASS | baseline controlled | controlled=True
+PASS | baseline name count | actual=10
+PASS | baseline state count | actual=10
+PASS | baseline exact SDK joint order | exact
+PASS | baseline no edge whitespace | clean
+PASS | baseline no right-hand mix | left-only
+PASS | baseline unique names | unique=10
+PASS | baseline finite positions/velocities | 10 finite positions + 10 finite velocities
+PASS | baseline all joints enabled and error-free | enable=True and err_code=0 for all 10
+PASS | baseline hand is still | max_abs_velocity=0.000000 rad/s; limit=0.050000
+PASS | baseline current positions within SDK limits | all within limits
+PASS | baseline motion status sample 01 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000600 m/s, max_angular=0.002129 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | baseline motion status sample 02 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000510 m/s, max_angular=0.001560 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | baseline motion status sample 03 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000399 m/s, max_angular=0.000926 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | baseline documented motion-mode values | modes=[1, 1, 1], labels=['SERVO', 'SERVO', 'SERVO']
+PASS | baseline control_mode binding exposure consistent | control_modes=[3, 3, 3]
+PASS | baseline exposed control_mode contract | values=[3, 3, 3], labels=['JOINT_IMPEDANCE', 'JOINT_IMPEDANCE', 'JOINT_IMPEDANCE']
+PASS | baseline motion status stable across samples | modes=[1, 1, 1], control_modes=[3, 3, 3]
+PASS | baseline normal idle-SERVO status | modes=[1, 1, 1]; GDK 4.1.5: 0=STOP, 1=SERVO, 2=PLANNING; 116 requires stable mode=1 while physical-stillness and source-concurrency gates pass
+PASS | baseline control_mode informational value | values=[3, 3, 3], labels=['JOINT_IMPEDANCE', 'JOINT_IMPEDANCE', 'JOINT_IMPEDANCE']; no value is forced and set_control_mode() is forbidden
+PASS | baseline motion-status frame set stable | frame_names=[['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body'], ['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body'], ['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body']]
+PASS | baseline nested twist/vector runtime types recorded | samples=[['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z'], ['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z'], ['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']]
+PASS | baseline robot frames physically still | max_linear=0.000600 m/s (limit=0.020000); max_angular=0.002129 rad/s (limit=0.050000)
+PASS | baseline motion status error-free | error_codes=[0, 0, 0], error_messages=['', '', '']
+PASS | baseline no reported collision pairs | collision_pairs_1=[[], [], []], collision_pairs_2=[[], [], []]
+PASS | baseline current vector count | actual=10
+PASS | baseline target vector count | actual=10
+PASS | baseline target values finite | all finite
+PASS | baseline exact controlled joint set | actual=(4,), required=(4,); deltas=[0.0, 0.0, 0.0, 0.0, -0.010000000000000009, 0.0, 0.0, 0.0, 0.0, 0.0]
+PASS | baseline fixed action delta | required=-0.010000000000; actual=[-0.010000000000000009]
+PASS | baseline non-controlled joints unchanged | exact equality
+PASS | baseline all targets within SDK limits | all within limits
+PASS | baseline controlled targets retain limit margin | required>=0.003000000000; margins=[(4, 'idx37_hand_l_index_pip_joint', 1.278642718673558, 0.20488714552162213)]
+PASS | baseline payload group | actual='left_tool'
+PASS | baseline payload nums | actual=10
+PASS | baseline payload state count | actual=10
+PASS | baseline nums equals states | nums=10, len=10
+PASS | baseline payload exactly equals target | exact 10-value equality
+gate verdict : PASS
+================================================================================================================
+[CONFIRM ACTION 01_IDX37_OPEN]
+================================================================================================================
+REAL ACTION: Index PIP open; indices=(4,); delta=-0.010000 rad
+Exactly one move_ee_pos payload will be sent. There is no automatic return.
+Keep the hand/workspace clear and emergency stop available.
+Type this exact token (any difference cancels):
+EXECUTE_116_01_IDX37_OPEN
+Exact token accepted.
+================================================================================================================
+[FINAL COUNTDOWN - CTRL+C TO ABORT]
+================================================================================================================
+transmission in 5 ...
+transmission in 4 ...
+transmission in 3 ...
+transmission in 2 ...
+transmission in 1 ...
+fresh attempt 1/10: PASS (10 names, 10 states)
+================================================================================================================
+[FRESH TARGET TO BE TRANSMITTED]
+================================================================================================================
+action     : 01_IDX37_OPEN | Index PIP open
+controlled : True
+type       : 1
+delta      : -0.010000 rad on indices (4,)
+idx | joint name                              | current(rad)   | target(rad)    | delta(rad)
+----------------------------------------------------------------------------------------------------------------
+  0 | idx31_hand_l_thumb_roll_joint           |    0.008100586 |    0.008100586 |   +0.000000
+  1 | idx32_hand_l_thumb_abad_joint           |    0.833784180 |    0.833784180 |   +0.000000
+  2 | idx33_hand_l_thumb_mcp_joint            |   -0.835855397 |   -0.835855397 |   +0.000000
+  3 | idx36_hand_l_index_abad_joint           |    0.090937500 |    0.090937500 |   +0.000000
+  4 | idx37_hand_l_index_pip_joint            |    1.288642719 |    1.278642719 |   -0.010000
+  5 | idx39_hand_l_middle_pip_joint           |    1.411412811 |    1.411412811 |   +0.000000
+  6 | idx41_hand_l_ring_abad_joint            |   -0.088735352 |   -0.088735352 |   +0.000000
+  7 | idx42_hand_l_ring_pip_joint             |    1.404922910 |    1.404922910 |   +0.000000
+  8 | idx44_hand_l_pinky_abad_joint           |   -0.080295410 |   -0.080295410 |   +0.000000
+  9 | idx45_hand_l_pinky_pip_joint            |    1.427884345 |    1.427884345 |   +0.000000
+================================================================================================================
+[FINAL TRANSMISSION GATES]
+================================================================================================================
+PASS | fresh controlled | controlled=True
+PASS | fresh name count | actual=10
+PASS | fresh state count | actual=10
+PASS | fresh exact SDK joint order | exact
+PASS | fresh no edge whitespace | clean
+PASS | fresh no right-hand mix | left-only
+PASS | fresh unique names | unique=10
+PASS | fresh finite positions/velocities | 10 finite positions + 10 finite velocities
+PASS | fresh all joints enabled and error-free | enable=True and err_code=0 for all 10
+PASS | fresh hand is still | max_abs_velocity=0.000000 rad/s; limit=0.050000
+PASS | fresh current positions within SDK limits | all within limits
+PASS | fresh motion status sample 01 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000172 m/s, max_angular=0.001182 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | fresh motion status sample 02 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000527 m/s, max_angular=0.001216 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | fresh motion status sample 03 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000314 m/s, max_angular=0.000813 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | fresh documented motion-mode values | modes=[1, 1, 1], labels=['SERVO', 'SERVO', 'SERVO']
+PASS | fresh control_mode binding exposure consistent | control_modes=[3, 3, 3]
+PASS | fresh exposed control_mode contract | values=[3, 3, 3], labels=['JOINT_IMPEDANCE', 'JOINT_IMPEDANCE', 'JOINT_IMPEDANCE']
+PASS | fresh motion status stable across samples | modes=[1, 1, 1], control_modes=[3, 3, 3]
+PASS | fresh normal idle-SERVO status | modes=[1, 1, 1]; GDK 4.1.5: 0=STOP, 1=SERVO, 2=PLANNING; 116 requires stable mode=1 while physical-stillness and source-concurrency gates pass
+PASS | fresh control_mode informational value | values=[3, 3, 3], labels=['JOINT_IMPEDANCE', 'JOINT_IMPEDANCE', 'JOINT_IMPEDANCE']; no value is forced and set_control_mode() is forbidden
+PASS | fresh motion-status frame set stable | frame_names=[['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body'], ['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body'], ['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body']]
+PASS | fresh nested twist/vector runtime types recorded | samples=[['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z'], ['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z'], ['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']]
+PASS | fresh robot frames physically still | max_linear=0.000527 m/s (limit=0.020000); max_angular=0.001216 rad/s (limit=0.050000)
+PASS | fresh motion status error-free | error_codes=[0, 0, 0], error_messages=['', '', '']
+PASS | fresh no reported collision pairs | collision_pairs_1=[[], [], []], collision_pairs_2=[[], [], []]
+PASS | fresh recheck exact joint order | exact
+PASS | fresh recheck drift | max_drift=0.000703125000 rad, tolerance=0.003000000000
+PASS | fresh current vector count | actual=10
+PASS | fresh target vector count | actual=10
+PASS | fresh target values finite | all finite
+PASS | fresh exact controlled joint set | actual=(4,), required=(4,); deltas=[0.0, 0.0, 0.0, 0.0, -0.010000000000000009, 0.0, 0.0, 0.0, 0.0, 0.0]
+PASS | fresh fixed action delta | required=-0.010000000000; actual=[-0.010000000000000009]
+PASS | fresh non-controlled joints unchanged | exact equality
+PASS | fresh all targets within SDK limits | all within limits
+PASS | fresh controlled targets retain limit margin | required>=0.003000000000; margins=[(4, 'idx37_hand_l_index_pip_joint', 1.278642718673558, 0.20488714552162213)]
+PASS | fresh payload group | actual='left_tool'
+PASS | fresh payload nums | actual=10
+PASS | fresh payload state count | actual=10
+PASS | fresh nums equals states | nums=10, len=10
+PASS | fresh payload exactly equals target | exact 10-value equality
+gate verdict : PASS
+================================================================================================================
+[ONE CONTROL TRANSMISSION]
+================================================================================================================
+Calling move_ee_pos exactly once for this action ...
+API return : 0
+API duration : 0.002308 s
+API accepted : PASS
+================================================================================================================
+[ADAPTIVE POST-COMMAND READ-ONLY SAMPLING]
+================================================================================================================
+sample 001: t=0.0025s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 002: t=0.0527s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000540, valid=YES
+sample 003: t=0.1028s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000540, valid=YES
+sample 004: t=0.1530s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000540, valid=YES
+sample 005: t=0.2033s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000540, valid=YES
+sample 006: t=0.2533s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 007: t=0.3035s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 008: t=0.3536s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 009: t=0.4038s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 010: t=0.4539s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 011: t=0.5040s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 012: t=0.5541s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 013: t=0.6042s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 014: t=0.6543s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 015: t=0.7045s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 016: t=0.7546s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 017: t=0.8048s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 018: t=0.8549s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 019: t=0.9050s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 020: t=0.9551s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 021: t=1.0053s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 022: t=1.0555s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000540, valid=YES
+sample 023: t=1.1055s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 024: t=1.1556s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 025: t=1.2057s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 026: t=1.2557s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 027: t=1.3058s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 028: t=1.3558s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 029: t=1.4059s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000540, valid=YES
+sample 030: t=1.4560s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 031: t=1.5061s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 032: t=1.5561s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 033: t=1.6062s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 034: t=1.6563s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 035: t=1.7064s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 036: t=1.7565s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 037: t=1.8066s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 038: t=1.8567s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 039: t=1.9067s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 040: t=1.9568s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000540, valid=YES
+sample 041: t=2.0068s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 042: t=2.0569s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 043: t=2.1070s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 044: t=2.1571s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000540, valid=YES
+sample 045: t=2.2072s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 046: t=2.2572s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 047: t=2.3074s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 048: t=2.3576s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 049: t=2.4077s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+sample 050: t=2.4577s, controlled(pos/error)=[4:1.288642719/+0.010000000], max_controlled_error=0.010000, max_other_drift=0.000000, valid=YES
+================================================================================================================
+[ACTION METRICS 01_IDX37_OPEN]
+================================================================================================================
+result                    : FAIL
+detail                    : minimum controlled response/target tolerance not observed
+valid/total/invalid       : 50/50/0
+invalid ratio             : 0.000000
+duration                  : 2.457689 s
+max non-target drift      : 0.000539550781 rad
+response observed         : NO
+all controlled settled    : NO
+joint [4] idx37_hand_l_index_pip_joint
+  command/observed        : -0.010000000000 / +0.000000000000 rad
+  completion              : -0.000%
+  target/final/error      : 1.278642718674 / 1.288642718674 / 0.010000000000 rad
+  steady-state error      : 0.010000000000 rad
+  onset / rise / settle   : not observed / not observed / not observed
+  peak progress/overshoot : -0.000000 / 0.000000000000 rad
+  max abs velocity        : 0.000000000 rad/s
+================================================================================================================
+[POST-COMMAND STATUS]
+================================================================================================================
+PASS | post-command motion status sample 01 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000369 m/s, max_angular=0.001282 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | post-command motion status sample 02 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000380 m/s, max_angular=0.000946 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | post-command motion status sample 03 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000245 m/s, max_angular=0.000970 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | post-command documented motion-mode values | modes=[1, 1, 1], labels=['SERVO', 'SERVO', 'SERVO']
+PASS | post-command control_mode binding exposure consistent | control_modes=[3, 3, 3]
+PASS | post-command exposed control_mode contract | values=[3, 3, 3], labels=['JOINT_IMPEDANCE', 'JOINT_IMPEDANCE', 'JOINT_IMPEDANCE']
+PASS | post-command motion status stable across samples | modes=[1, 1, 1], control_modes=[3, 3, 3]
+PASS | post-command normal idle-SERVO status | modes=[1, 1, 1]; GDK 4.1.5: 0=STOP, 1=SERVO, 2=PLANNING; 116 requires stable mode=1 while physical-stillness and source-concurrency gates pass
+PASS | post-command control_mode informational value | values=[3, 3, 3], labels=['JOINT_IMPEDANCE', 'JOINT_IMPEDANCE', 'JOINT_IMPEDANCE']; no value is forced and set_control_mode() is forbidden
+PASS | post-command motion-status frame set stable | frame_names=[['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body'], ['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body'], ['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body']]
+PASS | post-command nested twist/vector runtime types recorded | samples=[['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z'], ['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z'], ['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']]
+PASS | post-command robot frames physically still | max_linear=0.000380 m/s (limit=0.020000); max_angular=0.001282 rad/s (limit=0.050000)
+PASS | post-command motion status error-free | error_codes=[0, 0, 0], error_messages=['', '', '']
+PASS | post-command no reported collision pairs | collision_pairs_1=[[], [], []], collision_pairs_2=[[], [], []]
+gate verdict : PASS
+action verdict : FAIL; command latch=BLOCKED
+================================================================================================================
+[116 INTERACTIVE MENU]
+================================================================================================================
+[ 1] Index PIP open                 -0.010 rad | DONE
+[ 2] Index PIP restore              +0.010 rad | AVAILABLE
+[ 3] Middle PIP open                -0.010 rad | AVAILABLE
+[ 4] Middle PIP restore             +0.010 rad | AVAILABLE
+[ 5] Ring PIP open                  -0.010 rad | AVAILABLE
+[ 6] Ring PIP restore               +0.010 rad | AVAILABLE
+[ 7] Pinky PIP open                 -0.010 rad | AVAILABLE
+[ 8] Pinky PIP restore              +0.010 rad | AVAILABLE
+[ 9] Four PIP synchronous open      -0.010 rad | AVAILABLE
+[10] Four PIP synchronous restore   +0.010 rad | AVAILABLE
+[ R] Read-only state/status capture (no command)
+[ 0] Finish session and write outputs
+command latch: BLOCKED
+Command latch is BLOCKED; no later action can execute in this process.
+================================================================================================================
+[116 INTERACTIVE MENU]
+================================================================================================================
+[ 1] Index PIP open                 -0.010 rad | DONE
+[ 2] Index PIP restore              +0.010 rad | AVAILABLE
+[ 3] Middle PIP open                -0.010 rad | AVAILABLE
+[ 4] Middle PIP restore             +0.010 rad | AVAILABLE
+[ 5] Ring PIP open                  -0.010 rad | AVAILABLE
+[ 6] Ring PIP restore               +0.010 rad | AVAILABLE
+[ 7] Pinky PIP open                 -0.010 rad | AVAILABLE
+[ 8] Pinky PIP restore              +0.010 rad | AVAILABLE
+[ 9] Four PIP synchronous open      -0.010 rad | AVAILABLE
+[10] Four PIP synchronous restore   +0.010 rad | AVAILABLE
+[ R] Read-only state/status capture (no command)
+[ 0] Finish session and write outputs
+command latch: BLOCKED
+Command latch is BLOCKED; no later action can execute in this process.
+================================================================================================================
+[116 INTERACTIVE MENU]
+================================================================================================================
+[ 1] Index PIP open                 -0.010 rad | DONE
+[ 2] Index PIP restore              +0.010 rad | AVAILABLE
+[ 3] Middle PIP open                -0.010 rad | AVAILABLE
+[ 4] Middle PIP restore             +0.010 rad | AVAILABLE
+[ 5] Ring PIP open                  -0.010 rad | AVAILABLE
+[ 6] Ring PIP restore               +0.010 rad | AVAILABLE
+[ 7] Pinky PIP open                 -0.010 rad | AVAILABLE
+[ 8] Pinky PIP restore              +0.010 rad | AVAILABLE
+[ 9] Four PIP synchronous open      -0.010 rad | AVAILABLE
+[10] Four PIP synchronous restore   +0.010 rad | AVAILABLE
+[ R] Read-only state/status capture (no command)
+[ 0] Finish session and write outputs
+command latch: BLOCKED
+Invalid menu choice; no command sent.
+================================================================================================================
+[116 INTERACTIVE MENU]
+================================================================================================================
+[ 1] Index PIP open                 -0.010 rad | DONE
+[ 2] Index PIP restore              +0.010 rad | AVAILABLE
+[ 3] Middle PIP open                -0.010 rad | AVAILABLE
+[ 4] Middle PIP restore             +0.010 rad | AVAILABLE
+[ 5] Ring PIP open                  -0.010 rad | AVAILABLE
+[ 6] Ring PIP restore               +0.010 rad | AVAILABLE
+[ 7] Pinky PIP open                 -0.010 rad | AVAILABLE
+[ 8] Pinky PIP restore              +0.010 rad | AVAILABLE
+[ 9] Four PIP synchronous open      -0.010 rad | AVAILABLE
+[10] Four PIP synchronous restore   +0.010 rad | AVAILABLE
+[ R] Read-only state/status capture (no command)
+[ 0] Finish session and write outputs
+command latch: BLOCKED
+Session finish selected.
+GDK released : PASS (<GDKRes.kSuccess: 0>)
+================================================================================================================
+116 SESSION SUMMARY
+================================================================================================================
+commands transmitted : 1/10
+automatic commands/return : NONE
+command latch final : BLOCKED
+GDK initialized/released : PASS / PASS
+seq | action | transmitted | API | result | detail
+  1 | 01_IDX37_OPEN          | True        | True  | FAIL        | minimum controlled response/target tolerance not observed
+Trace CSV path: /home/isaac-workstation/g2-project/dual_arm/116_g2_left_o10_multi_joint_characterization_v1_trace_20261130_094658.csv
+Summary CSV path: /home/isaac-workstation/g2-project/dual_arm/116_g2_left_o10_multi_joint_characterization_v1_summary_20261130_094658.csv
+Report path: /home/isaac-workstation/g2-project/dual_arm/116_g2_left_o10_multi_joint_characterization_v1_report_20261130_094658.txt
