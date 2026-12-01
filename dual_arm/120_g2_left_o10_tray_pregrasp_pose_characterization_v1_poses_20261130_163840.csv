@@ -1,9 +1,0 @@
-selection,action_id,label,is_restore,controlled_indices,offsets_rad,transmitted,result,detail
-1,TRAY_TRIAL_1_THUMB_ABAD_TRIM,Tray trial 1: trim 119 level-3 thumb ABAD over-response by -0.0084375 rad,0,"(1,)","(0.0, -0.0084375, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",0,,
-2,TRAY_TRIAL_2_THUMB_ROLL,Tray trial 2: retain ABAD trim and add thumb roll -0.010 rad,0,"(0, 1)","(-0.01, -0.0084375, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",0,,
-3,TRAY_TRIAL_3_THUMB_MCP,Tray trial 3: retain prior trims and add thumb MCP +0.010 rad,0,"(0, 1, 2)","(-0.01, -0.0084375, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",0,,
-4,TRAY_TRIAL_4_FOUR_PIP_CLEARANCE,Tray trial 4: retain thumb trial and open all four PIPs another -0.010 rad,0,"(0, 1, 2, 4, 5, 7, 9)","(-0.01, -0.0084375, 0.01, 0.0, -0.01, -0.01, 0.0, -0.01, 0.0, -0.01)",0,,
-5,RETURN_119_LEVEL3_REFERENCE,Return to immutable startup 119 level-3 reference before backoff,1,"(0, 1, 2, 3, 4, 5, 6, 7, 8, 9)","(0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",0,,
-6,BACKOFF_TO_DERIVED_LEVEL_2,Safe backoff 1/3: held level 3 -> derived level 2,0,"(0, 1, 2, 4, 5, 7, 9)","(0.05, -0.05, -0.025, 0.0, 0.05, 0.05, 0.0, 0.05, 0.0, 0.05)",0,,
-7,BACKOFF_TO_DERIVED_LEVEL_1,Safe backoff 2/3: derived level 2 -> derived level 1,0,"(0, 1, 2, 4, 5, 7, 9)","(0.1, -0.1, -0.05, 0.0, 0.1, 0.1, 0.0, 0.1, 0.0, 0.1)",0,,
-8,BACKOFF_TO_DERIVED_BASELINE,Safe backoff 3/3: derived level 1 -> baseline derived from 119 commands,0,"(0, 1, 2, 4, 5, 7, 9)","(0.15, -0.15, -0.075, 0.0, 0.15, 0.15, 0.0, 0.15, 0.0, 0.15)",0,,

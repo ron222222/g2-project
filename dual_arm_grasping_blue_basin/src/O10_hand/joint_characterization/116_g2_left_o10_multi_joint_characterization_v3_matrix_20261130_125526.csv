@@ -1,0 +1,17 @@
+joint_key,joint_index,joint_name,delta_key,delta_rad,live_executed,live_result,completion_percent,observed_delta_rad,final_error_rad,prior_evidence
+1,4,idx37_hand_l_index_pip_joint,1,-0.010000000000,1,NO_RESPONSE,-0.000000,0.000000000000,0.010000000000,
+1,4,idx37_hand_l_index_pip_joint,2,0.010000000000,0,,,,,
+1,4,idx37_hand_l_index_pip_joint,3,-0.020000000000,0,,,,,115: PASS 73.139% (-0.020)
+1,4,idx37_hand_l_index_pip_joint,4,0.020000000000,0,,,,,
+2,5,idx39_hand_l_middle_pip_joint,1,-0.010000000000,0,,,,,
+2,5,idx39_hand_l_middle_pip_joint,2,0.010000000000,1,PASS,106.325693,0.010632569275,0.000632569275,
+2,5,idx39_hand_l_middle_pip_joint,3,-0.020000000000,0,,,,,
+2,5,idx39_hand_l_middle_pip_joint,4,0.020000000000,0,,,,,
+3,7,idx42_hand_l_ring_pip_joint,1,-0.010000000000,0,,,,,116v2: NO_RESPONSE 0.000% (-0.010)
+3,7,idx42_hand_l_ring_pip_joint,2,0.010000000000,0,,,,,
+3,7,idx42_hand_l_ring_pip_joint,3,-0.020000000000,1,PASS,71.634496,-0.014326899238,0.005673100762,
+3,7,idx42_hand_l_ring_pip_joint,4,0.020000000000,0,,,,,
+4,9,idx45_hand_l_pinky_pip_joint,1,-0.010000000000,0,,,,,
+4,9,idx45_hand_l_pinky_pip_joint,2,0.010000000000,0,,,,,
+4,9,idx45_hand_l_pinky_pip_joint,3,-0.020000000000,0,,,,,
+4,9,idx45_hand_l_pinky_pip_joint,4,0.020000000000,1,PASS,89.926079,0.017985215751,0.002014784249,

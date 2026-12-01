@@ -1,8 +1,0 @@
-selection,action_id,label,is_restore,controlled_indices,offsets_rad,transmitted,result,detail
-1,OPEN_LEVEL_1,Four-PIP OPEN level 1: baseline -0.050 rad,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.05, -0.05, 0.0, -0.05, 0.0, -0.05)",1,PARTIAL_RESPONSE,response observed but completion/target tolerance not accepted
-2,OPEN_LEVEL_2,Four-PIP OPEN level 2: baseline -0.100 rad,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.1, -0.1, 0.0, -0.1, 0.0, -0.1)",0,,
-3,OPEN_LEVEL_3,Four-PIP OPEN level 3: baseline -0.150 rad,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.15, -0.15, 0.0, -0.15, 0.0, -0.15)",0,,
-4,RESTORE_CAPTURED_BASELINE,Restore immutable captured baseline,1,"(0, 1, 2, 3, 4, 5, 6, 7, 8, 9)","(0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",1,PARTIAL_RESPONSE,response observed but completion/target tolerance not accepted
-5,CLOSE_LEVEL_1,Four-PIP CLOSE level 1: baseline +0.050 rad,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, 0.05, 0.05, 0.0, 0.05, 0.0, 0.05)",0,,
-6,CLOSE_LEVEL_2,Four-PIP CLOSE level 2: baseline +0.100 rad,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, 0.1, 0.1, 0.0, 0.1, 0.0, 0.1)",0,,
-7,CLOSE_LEVEL_3,Four-PIP CLOSE level 3: baseline +0.150 rad,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, 0.15, 0.15, 0.0, 0.15, 0.0, 0.15)",0,,

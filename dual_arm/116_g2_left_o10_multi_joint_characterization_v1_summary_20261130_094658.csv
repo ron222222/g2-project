@@ -1,2 +1,0 @@
-action_sequence,action_id,action_label,joint_index,joint_name,command_rad,observed_delta_rad,completion_percent,final_error_rad,max_other_joint_drift_rad,invalid_samples,total_samples,result,detail
-1,01_IDX37_OPEN,Index PIP open,4,idx37_hand_l_index_pip_joint,-0.010000000000,0.000000000000,-0.000000,0.010000000000,0.000539550781,0,50,FAIL,minimum controlled response/target tolerance not observed
