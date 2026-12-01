@@ -1,0 +1,19 @@
+{
+  "program": "201_g2_tray_dataset_prepare_v1",
+  "status": "staged",
+  "generated_at_utc": "2026-12-01T08:02:27.043615+00:00",
+  "class_names": {
+    "0": "tray"
+  },
+  "inventory": {
+    "total": 235,
+    "tray": 191,
+    "negative": 44
+  },
+  "issues": [],
+  "details": {
+    "transfer_mode": "copy",
+    "annotation_directory": "/home/isaac-workstation/g2-project/dual_arm_grasping_blue_basin/datasets/tray_yolo_v1/annotation",
+    "next_step": "Annotate every tray image, then run validate and split."
+  }
+}
