@@ -1,0 +1,57 @@
+================================================================================================================
+91 G2 RIGHT O10 PRODUCT PREGRASP CHARACTERIZATION v3
+================================================================================================================
+script      : /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/91_g2_right_o10_product_pregrasp_characterization_v3.py
+timestamp   : 2026-12-01T19:38:18
+mode        : INTERACTIVE
+scope       : verified PIP OPEN -> midpoint PIP PREGRASP -> confirmed restore
+operator    : explicitly confirm each step; classify OPEN visibility and PREGRASP direction
+motion arm  : READ ONLY (default)
+pose status : free-space transition characterization only; no product grasp is verified
+start policy: OPEN near baseline; PREGRASP near fixed OPEN; tolerance<=0.010000 rad
+command caps: pose<=0.060000 rad; restore<=0.080000 rad
+sampling    : adaptive 1.25-2.50s @ 0.050s
+SDK truth   : GDK_SDK_4.1.5.md | SHA256 e952f9d0c383c468b7384c46274b12d3059827c2c95ecb0506082a48c49df90d
+================================================================================================================
+[SOURCE CONTROL-PATH AUDIT]
+================================================================================================================
+status : PASS
+source SHA256 : 2b1219f6101df7a01d421bcdbebdb11bd0a8a1e8b473d10b89e2678fab846ee3
+One explicit robot.move_ee_pos(payload) call site; no other control API calls.
+Runtime: read-only by default; one non-retried call per confirmation; 3-command total budget.
+================================================================================================================
+[LIVE GDK SESSION]
+================================================================================================================
+GDK initialized : PASS (<GDKRes.kSuccess: 0>)
+Robot created : PASS (agibot_gdk.agibot_gdk.Robot)
+================================================================================================================
+[IMMUTABLE SESSION BASELINE CAPTURE - READ ONLY]
+================================================================================================================
+capture attempt 1/10: no state (RuntimeError: Failed to get end state)
+capture attempt 2/10: no state (RuntimeError: Failed to get end state)
+capture attempt 3/10: no state (RuntimeError: Failed to get end state)
+Operator aborted.
+GDK released : PASS (<GDKRes.kSuccess: 0>)
+================================================================================================================
+91 v3 SESSION SUMMARY
+================================================================================================================
+commands transmitted : 0/3
+automatic commands/return : NONE
+active pose at finish : NONE
+command latch final : READY
+GDK initialized/released : PASS / PASS
+seq | action | transmitted | API | visibility | result | detail
+No pose action selected.
+================================================================================================================
+[91 v3 PREGRASP CHARACTERIZATION SUMMARY]
+================================================================================================================
+key | action                         | state/result
+----------------------------------------------------------------------------------------------------------------
+  2 | VERIFIED_PIP_OPEN              | AVAILABLE
+  3 | PRODUCT_PREGRASP_PIP           | AVAILABLE
+  R | RESTORE_CAPTURED_BASELINE      | AVAILABLE
+ - KeyboardInterrupt: operator aborted
+Trace CSV path: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/91_g2_right_o10_product_pregrasp_characterization_v3_trace_20261201_193819.csv
+Summary CSV path: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/91_g2_right_o10_product_pregrasp_characterization_v3_summary_20261201_193819.csv
+Pose CSV path: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/91_g2_right_o10_product_pregrasp_characterization_v3_poses_20261201_193819.csv
+Report path: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/91_g2_right_o10_product_pregrasp_characterization_v3_report_20261201_193819.txt
