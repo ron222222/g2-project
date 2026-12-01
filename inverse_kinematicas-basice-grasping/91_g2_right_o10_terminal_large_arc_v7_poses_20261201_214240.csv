@@ -1,0 +1,4 @@
+selection,action_id,label,is_restore,controlled_indices,offsets_rad,transmitted,operator_visibility,result,detail
+B,THUMB_OPEN_QUAL,Thumb-opening qualification: thumb MCP -0.060 rad only,0,"(2,)","(0.0, 0.0, -0.06, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",1,INVALID_NOT_RECORDED,PASS,response and sample quality accepted
+C00,CLOSE_STAGE_00,"CLOSE stage 00/14: PIPs +0.000 rad, thumb MCP +0.000 rad from captured baseline",1,"(0, 1, 2, 3, 4, 5, 6, 7, 8, 9)","(0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",1,NOT_RECORDED,PARTIAL_RESPONSE,response observed but completion/target tolerance not accepted
+C00,CLOSE_STAGE_00,"CLOSE stage 00/14: PIPs +0.000 rad, thumb MCP +0.000 rad from captured baseline",1,"(0, 1, 2, 3, 4, 5, 6, 7, 8, 9)","(0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",1,NOT_RECORDED,NO_RESPONSE,controlled response did not reach 10% onset

@@ -1,0 +1,129 @@
+Log file created at: 2026/12/01 21:11:52
+Running on machine: isaac-workstation
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I1201 21:11:52.102068 99424 dylog_impl.cpp:641] [DYLOG] set dylog default level to INFO
+W1201 21:11:52.102079 99424 dylog_impl.cpp:681] [DYLOG] can't find available soc record file with path : /proc/device-tree/model, use s1
+I1201 21:11:52.102082 99424 dylog_impl.cpp:690] [DYLOG] soc num : s1
+I1201 21:11:52.102083 99424 dylog_impl.cpp:695] [DYLOG] can't read scene_mode, use sud
+W1201 21:11:52.102085 99424 dylog_impl.cpp:757] [DYLOG] can't find available json config file with path : /home/agi/app/conf/scene_server/dylog_sud_default.json, use default.
+I1201 21:11:52.102123 99424 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/cosine_internal
+I1201 21:11:52.104055 99424 cosine_bus_manager.cpp:306] [cosine_internal][CosineBusManager] initial cosine_bus_config:
+I1201 21:11:52.104497 99424 cosine_bus_global_sync.cpp:30] [cosine_internal][BusGlobalSync] set default middleware name:aorta
+I1201 21:11:52.104508 99424 scheduler_classic.cpp:28] [cosine_internal]Proc number set to be: 1
+I1201 21:11:52.104789 99424 dynamic_object.cpp:521] [cosine_internal][DynamicObject] open libdynamic_aorta.so success.
+I1201 21:11:52.104856 99424 dynamic_object.cpp:581] [cosine_internal][DynamicObject] Successfully enumerated 66 symbols in libdynamic_aorta.so
+I1201 21:11:52.104857 99424 resource_loader.cpp:13] [cosine_internal][ResourceLoader] Attempting to load function: aorta_get_object
+I1201 21:11:52.104858 99424 resource_loader.cpp:17] [cosine_internal][ResourceLoader] Trying address() method for C++ symbol: aorta_get_object
+I1201 21:11:52.104863 99424 resource_loader.cpp:20] [cosine_internal][ResourceLoader] Successfully loaded C++ symbol: aorta_get_object
+I1201 21:11:52.104864 99424 resource_loader.cpp:13] [cosine_internal][ResourceLoader] Attempting to load function: aorta_call_object_func
+I1201 21:11:52.104866 99424 resource_loader.cpp:17] [cosine_internal][ResourceLoader] Trying address() method for C++ symbol: aorta_call_object_func
+I1201 21:11:52.104866 99424 resource_loader.cpp:20] [cosine_internal][ResourceLoader] Successfully loaded C++ symbol: aorta_call_object_func
+I1201 21:11:52.104867 99424 resource_loader.cpp:13] [cosine_internal][ResourceLoader] Attempting to load function: aorta_clean_up
+I1201 21:11:52.104868 99424 resource_loader.cpp:17] [cosine_internal][ResourceLoader] Trying address() method for C++ symbol: aorta_clean_up
+I1201 21:11:52.104873 99424 resource_loader.cpp:25] [cosine_internal][ResourceLoader] C++ symbol failed, trying c_address() method for C symbol: aorta_clean_up
+I1201 21:11:52.104874 99424 resource_loader.cpp:28] [cosine_internal][ResourceLoader] Successfully loaded C symbol: aorta_clean_up
+I1201 21:11:52.104876 99424 aorta_component.cpp:85] [cosine_internal][AortaComponent] use env var [LOCATOR_IP]:10.42.1.11
+I1201 21:11:52.104877 99424 aorta_component.cpp:100] [cosine_internal][AortaComponent] use env var [AORTA_DISCOVERY_URI]:http://10.42.1.101:2379
+I1201 21:11:52.104878 99424 aorta_component.cpp:106] [cosine_internal][AortaComponent] use env var [AORTA_DISPATCHER_THREAD_NUM]:6
+I1201 21:11:52.104879 99424 aorta_component.cpp:496] [cosine_internal][AortaComponent] locator_ip: 10.42.1.11; Check network before domain init 
+I1201 21:11:52.104887 99424 aorta_component.cpp:515] [cosine_internal][AortaComponent] Network check start. locator_ip: 10.42.1.11, timeout: 60 seconds , check_start_time: 1796130712
+I1201 21:11:52.104890 99424 aorta_component.cpp:526] [cosine_internal][AortaComponent] locator_ip: 10.42.1.11; network is ready.
+I1201 21:11:52.104902 99424 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/aorta
+I1201 21:11:52.104930 99424 os.cc:88] [aorta]Got host_id from system files: 607f2788553644599e19b319b3e3f373
+I1201 21:11:52.104981 99424 diagnosis.cc:223] [aorta]diagnosis is disabled, tcp client will not be started
+I1201 21:11:52.104995 99424 message_monitor_config.cc:398] [aorta]run in  mode
+I1201 21:11:52.105315 99424 domain_impl.cc:58] [aorta]aorta version:13d7ed3265
+I1201 21:11:52.105321 99424 json_comm.cc:35] [aorta]file path:  not exist.
+I1201 21:11:52.105324 99424 message_monitor_config.cc:398] [aorta]run in  mode
+W1201 21:11:52.105329 99424 transport_config.cc:91] [aorta]Failed to open the file /home/agi/app/conf/aorta/function/aorta_transport_conf.json
+I1201 21:11:52.105335 99424 discovery_factory.cc:14] [aorta]type:1, host:10.42.1.101, port:2379, ttl:15, minor_cycle:100, major_cycle:3
+I1201 21:11:52.105477 99424 config.cc:53] [aorta]AORTA_IP_MASK not set.
+I1201 21:11:52.105479 99424 discovery.cc:245] [aorta]get ip masks empty.
+I1201 21:11:52.105480 99424 config.cc:200] [aorta]AORTA_EXTRA_LOCAL_IPS not set.
+I1201 21:11:52.105481 99424 discovery.cc:266] [aorta]local_publisher_ips_ empty.
+I1201 21:11:52.105485 99424 config.cc:124] [aorta]ip match, ip:127.0.0.1
+I1201 21:11:52.105486 99424 config.cc:124] [aorta]ip match, ip:172.20.10.2
+I1201 21:11:52.105489 99424 discovery.cc:275] [aorta]default emplace ip:10.42.1.11
+I1201 21:11:52.105489 99424 centralized_discovery.cc:55] [aorta]lease_ttl_:15
+I1201 21:11:52.105774 99424 aorta_component.cpp:561] [cosine_internal][AortaComponent] aorta create domain success. uri:http://10.42.1.101:2379
+I1201 21:11:52.105801 99424 aorta_component.cpp:447] [cosine_internal][AortaComponent] aorta domain created node: python3.10_S1 , domain_uri:http://10.42.1.101:2379
+I1201 21:11:52.105803 99424 aorta_component.cpp:126] [cosine_internal][AortaComponent] aorta component init success. node:python3.10_S1, uri:http://10.42.1.101:2379, locator_kind(1:shm,2:tcp,3:udp):2, locator_ip:10.42.1.11, locator_port:0, aorta_dispatcher_thread_num:6
+I1201 21:11:52.105865 99492 processor.cpp:40] [cosine_internal]processor_tid: 99492
+I1201 21:11:52.105873 99495 executor_impl.cc:91] [aorta]aorta-dispatch0 start spinning
+I1201 21:11:52.105921 99496 executor_impl.cc:91] [aorta]aorta-dispatch1 start spinning
+I1201 21:11:52.105924 99497 executor_impl.cc:91] [aorta]aorta-dispatch2 start spinning
+I1201 21:11:52.105926 99499 executor_impl.cc:91] [aorta]aorta-dispatch4 start spinning
+I1201 21:11:52.105934 99498 executor_impl.cc:91] [aorta]aorta-dispatch3 start spinning
+I1201 21:11:52.105937 99500 executor_impl.cc:91] [aorta]aorta-dispatch5 start spinning
+I1201 21:11:52.110430 99424 node_impl.cc:616] [aorta]Created Client for Service /gdk/config_service, uid:5e26bc01-0aa9-4bfd-bb00-a2e8cc495bd6-519830475201435545 topic_uid:-1
+I1201 21:11:52.110435 99424 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /gdk/config_service with req type: /gdk/config_service_req and res type: /gdk/config_service_res
+I1201 21:11:52.110436 99424 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /gdk/config_service with middleware: aorta
+I1201 21:11:52.110453 99424 node_impl.cc:616] [aorta]Created Client for Service /gdk/camera_conf_service, uid:8a350acc-dff1-426e-9c3e-1d84676dfb93-11138036430348969529 topic_uid:-1
+I1201 21:11:52.110455 99424 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /gdk/camera_conf_service with req type: /gdk/camera_conf_service_req and res type: /gdk/camera_conf_service_res
+I1201 21:11:52.110455 99424 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /gdk/camera_conf_service with middleware: aorta
+I1201 21:11:52.110462 99502 executor_impl.cc:188] [aorta]aorta-task0 start spinning
+I1201 21:11:52.119871 99494 centralized_discovery.cc:1110] [aorta]poll thread: revision:3005
+I1201 21:11:52.119886 99494 centralized_discovery.cc:1123] [aorta]inotify_fd_:12 inotify_watch_:-1 inotify_watch_path:/home/agi/app/conf/aorta/function
+I1201 21:11:52.120774 99494 centralized_discovery.cc:615] [aorta]grant lease for node python3.10_S1 lease_id = 7587899280236537092
+I1201 21:11:52.121359 99494 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1201 21:11:52.121639 99501 tcp_client.cc:43] [aorta][Client][/gdk/config_service]Receive new channel to 10.42.1.101:35849
+I1201 21:11:52.121659 99494 client_impl.cc:87] [aorta][Client][/gdk/config_service]Connect to 10.42.1.101:35849 successfully
+I1201 21:11:52.122248 99494 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1201 21:11:52.122596 99501 tcp_client.cc:43] [aorta][Client][/gdk/camera_conf_service]Receive new channel to 10.42.1.101:34545
+I1201 21:11:52.122604 99494 client_impl.cc:87] [aorta][Client][/gdk/camera_conf_service]Connect to 10.42.1.101:34545 successfully
+I1201 21:11:52.123246 99494 watch_state.cc:54] [aorta]watch connect success.
+I1201 21:11:52.124642 99494 centralized_discovery.cc:1615] [aorta]recv watch response created.
+I1201 21:11:52.125635 99424 client_impl.cc:31] [aorta][Client][/gdk/config_service]The tcp client is connected!
+I1201 21:11:52.125669 99424 client_impl.cc:31] [aorta][Client][/gdk/camera_conf_service]The tcp client is connected!
+I1201 21:11:52.125694 99424 cosine_bus_manager.cpp:604] [cosine_internal][CosineBusManager] create default subscriber. topic name:/camera/head_color
+I1201 21:11:52.125701 99424 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/camera/head_colorhttp://10.42.1.101:2379
+I1201 21:11:52.125722 99424 dynamic_object.cpp:521] [cosine_internal][DynamicObject] open  success.
+I1201 21:11:52.125738 99424 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___camera__head_color, type CosineDataPacket, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 0, enable_event_sync_subscriber 1], buffer id = 1
+I1201 21:11:52.125746 99424 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___camera__head_color, type:CosineDataPacket, size:5
+I1201 21:11:52.125764 99424 node_impl.cc:344] [aorta]CreateSubscriber topic:/camera/head_color, uid:c4499734-97ef-4b77-bfbc-2993f7689063-2515219504367417955 topic_uid:-1
+I1201 21:11:52.125828 99424 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/camera/head_color, type:CosineDataPacket, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1201 21:11:52.125833 99424 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/camera/head_color, uri:
+I1201 21:11:52.125836 99494 centralized_discovery.cc:733] [aorta]subscriber uid:c4499734-97ef-4b77-bfbc-2993f7689063-2515219504367417955 topic:/camera/head_color
+I1201 21:11:52.126572 99494 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1201 21:11:52.126705 99503 tcp_subscriber.cc:127] [aorta]subscriber connect to publisher success, topic /camera/head_color, local 10.42.1.11:37463, peer 10.42.1.101:40373
+W1201 21:11:52.137049 99503 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1796130712136ms. sqn:167800 pub_ts:0.000000000 tcp size:62876 
+W1201 21:11:52.169940 99503 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1796130712169ms. sqn:167801 pub_ts:0.000000000 tcp size:60426 
+W1201 21:11:52.203258 99503 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1796130712203ms. sqn:167802 pub_ts:0.000000000 tcp size:63053 
+W1201 21:11:52.236955 99503 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1796130712236ms. sqn:167803 pub_ts:0.000000000 tcp size:63257 
+W1201 21:11:52.271385 99503 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1796130712271ms. sqn:167804 pub_ts:0.000000000 tcp size:60430 
+W1201 21:11:52.303458 99503 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1796130712303ms. sqn:167805 pub_ts:0.000000000 tcp size:63091 
+W1201 21:11:52.469964 99503 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1796130712469ms. sqn:167810 pub_ts:0.000000000 tcp size:61168 
+W1201 21:11:59.136229 99503 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1796130719136ms. sqn:168010 pub_ts:0.000000000 tcp size:58600 
+W1201 21:12:05.803228 99503 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1796130725803ms. sqn:168210 pub_ts:0.000000000 tcp size:65318 
+W1201 21:12:12.469538 99503 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1796130732469ms. sqn:168410 pub_ts:0.000000000 tcp size:62167 
+W1201 21:12:19.136353 99503 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1796130739136ms. sqn:168610 pub_ts:0.000000000 tcp size:62544 
+I1201 21:12:20.474249 99424 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___camera__head_color release.
+I1201 21:12:20.474261 99424 dynamic_object.cpp:503] [cosine_internal][DynamicObject] close  success.
+I1201 21:12:20.474263 99424 dynamic_object_manager.cpp:58] [cosine_internal][DynamicObject] bus_buffer___camera__head_color erase so[]
+I1201 21:12:20.474267 99424 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:c4499734-97ef-4b77-bfbc-2993f7689063-2515219504367417955
+I1201 21:12:20.474530 99503 communicator_manager.cc:46] [aorta]sub-loop2379-0 exit
+I1201 21:12:20.474646 99424 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/camera/head_colorhttp://10.42.1.101:2379 release.
+I1201 21:12:20.474653 99424 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /camera/head_color
+I1201 21:12:20.474653 99424 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1201 21:12:20.474654 99424 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1201 21:12:20.474671 99424 cosine_bus_manager.cpp:374] [cosine_internal][CosineBusManager] release.
+I1201 21:12:20.474676 99424 scheduler.cpp:144] [cosine_internal]Shutdown: Stopping 1 processor threads
+I1201 21:12:20.474678 99424 processor.cpp:73] [cosine_internal]processor 99492 stopping... waiting for thread to join...
+I1201 21:12:20.474687 99492 processor.cpp:60] [cosine_internal]processor_tid: 99492 stopped
+I1201 21:12:20.474709 99424 scheduler.cpp:148] [cosine_internal]Shutdown: All processor threads stopped
+I1201 21:12:20.474710 99424 scheduler.cpp:161] [cosine_internal]Shutdown: Force releasing locks for 0 coroutines
+I1201 21:12:20.474712 99424 aorta_component.cpp:140] [cosine_internal][AortaComponent] release.
+I1201 21:12:20.474732 99502 executor_impl.cc:197] [aorta]aorta-task0 stop spinning
+I1201 21:12:20.474766 99500 executor_impl.cc:184] [aorta]aorta-dispatch5 stop spinning
+I1201 21:12:20.474766 99499 executor_impl.cc:184] [aorta]aorta-dispatch4 stop spinning
+I1201 21:12:20.474782 99497 executor_impl.cc:184] [aorta]aorta-dispatch2 stop spinning
+I1201 21:12:20.474808 99495 executor_impl.cc:184] [aorta]aorta-dispatch0 stop spinning
+I1201 21:12:20.474810 99496 executor_impl.cc:184] [aorta]aorta-dispatch1 stop spinning
+I1201 21:12:20.474885 99498 executor_impl.cc:184] [aorta]aorta-dispatch3 stop spinning
+I1201 21:12:20.474941 99424 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/GDK
+I1201 21:12:20.474948 99424 sensors.cpp:111] [GDK]Camera destructor
+I1201 21:12:20.739437 99424 aorta_component.cpp:140] [cosine_internal][AortaComponent] release.
+I1201 21:12:20.739449 99424 aorta_component.cpp:35] [cosine_internal][AortaComponent] destruct. aorta_map_ size:0 ,aorta_callback_info_map_ size:0
+I1201 21:12:20.739451 99424 aorta_resource_loader.cpp:31] [cosine_internal][AortaResourceLoader] destruct.
+I1201 21:12:20.739454 99424 dynamic_object.cpp:505] [cosine_internal][DynamicObject] keeping libdynamic_aorta.so loaded for safety (detached mode).
+I1201 21:12:20.739461 99424 cosine_bus_manager.cpp:228] [cosine_internal][CosineBusManager] destruct.
