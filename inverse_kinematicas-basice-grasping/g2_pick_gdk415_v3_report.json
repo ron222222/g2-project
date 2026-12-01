@@ -1,0 +1,89 @@
+{
+  "program": "90_g2_pick_wait_until_product_stable_full_yolo_gdk415_ultra_teaching_zh_v3_fixed.py",
+  "gdk_target_version": "4.1.5",
+  "migration_validation_state": "STATIC_CHECKED_ONLY_O10_T2_NOT_REAL_MOTION_VALIDATED",
+  "right_end_model_expected": "o10_t2",
+  "enable_right_o10_grip_commands": false,
+  "right_o10_command_profile": "GDK_4.1.5_DOCUMENT_TYPICAL_OPEN_GRIP_NOT_PRODUCT_CALIBRATED",
+  "cycle_count": 1,
+  "enable_real_motion": false,
+  "enable_angle_alignment": true,
+  "enable_xy_and_pregrasp": true,
+  "enable_gripper_and_pick": true,
+  "qt_font": {
+    "created": true,
+    "linked": 22,
+    "error": null
+  },
+  "cycles": [],
+  "joint_stages": [],
+  "cartesian_stages": [],
+  "status": "DRY_RUN_PASS",
+  "gdk_app_version": "genie_g02_rb_2.4.1_b4e085d5_2026-09-15-22-34-09_thor",
+  "robot_aid": "G2A0004C400172",
+  "startup_whole_body_status": {
+    "left_arm_error": 0,
+    "right_arm_error": 0,
+    "left_arm_estop": false,
+    "right_arm_estop": false,
+    "left_end_error": 0,
+    "right_end_error": 0,
+    "left_end_model": "o10_t2",
+    "right_end_model": "o10_t2",
+    "waist_error": 0,
+    "neck_error": 0,
+    "chassis_error": 0
+  },
+  "startup_right_o10_state": {
+    "controlled": true,
+    "names": [
+      "idx71_hand_r_thumb_roll_joint",
+      "idx72_hand_r_thumb_abad_joint",
+      "idx73_hand_r_thumb_mcp_joint",
+      "idx76_hand_r_index_abad_joint",
+      "idx77_hand_r_index_pip_joint",
+      "idx79_hand_r_middle_pip_joint",
+      "idx81_hand_r_ring_abad_joint",
+      "idx82_hand_r_ring_pip_joint",
+      "idx84_hand_r_pinky_abad_joint",
+      "idx85_hand_r_pinky_pip_joint"
+    ],
+    "raw_names": [
+      "idx71_hand_r_thumb_roll_joint",
+      "idx72_hand_r_thumb_abad_joint",
+      "idx73_hand_r_thumb_mcp_joint",
+      "idx76_hand_r_index_abad_joint",
+      "idx77_hand_r_index_pip_joint ",
+      "idx79_hand_r_middle_pip_joint",
+      "idx81_hand_r_ring_abad_joint",
+      "idx82_hand_r_ring_pip_joint",
+      "idx84_hand_r_pinky_abad_joint",
+      "idx85_hand_r_pinky_pip_joint"
+    ],
+    "name_whitespace_normalized": true,
+    "positions": [
+      0.005656738281250004,
+      -0.81026611328125,
+      0.8361786072400419,
+      -0.076328125,
+      1.294574902277834,
+      1.4039613448571746,
+      0.07171875000000001,
+      1.395660551505186,
+      0.09198486328125,
+      1.4263943399346004
+    ],
+    "velocities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

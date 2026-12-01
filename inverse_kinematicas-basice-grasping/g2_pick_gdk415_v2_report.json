@@ -1,0 +1,36 @@
+{
+  "program": "90_g2_pick_wait_until_product_stable_full_yolo_gdk415_ultra_teaching_zh_v2.py",
+  "gdk_target_version": "4.1.5",
+  "migration_validation_state": "STATIC_CHECKED_ONLY",
+  "cycle_count": 1,
+  "enable_real_motion": false,
+  "enable_angle_alignment": true,
+  "enable_xy_and_pregrasp": true,
+  "enable_gripper_and_pick": true,
+  "qt_font": {
+    "created": true,
+    "linked": 22,
+    "error": null
+  },
+  "cycles": [],
+  "joint_stages": [],
+  "cartesian_stages": [],
+  "status": "ERROR",
+  "gdk_app_version": "genie_g02_rb_2.4.1_b4e085d5_2026-09-15-22-34-09_thor",
+  "robot_aid": "G2A0004C400172",
+  "startup_whole_body_status": {
+    "left_arm_error": 0,
+    "right_arm_error": 0,
+    "left_arm_estop": false,
+    "right_arm_estop": false,
+    "left_end_error": 0,
+    "right_end_error": 0,
+    "left_end_model": "o10_t2",
+    "right_end_model": "o10_t2",
+    "waist_error": 0,
+    "neck_error": 0,
+    "chassis_error": 0
+  },
+  "error": "右末端型号与夹爪命令不匹配: 实际='o10_t2', 期望包含='omnipicker'",
+  "failed_cycle_index": null
+}

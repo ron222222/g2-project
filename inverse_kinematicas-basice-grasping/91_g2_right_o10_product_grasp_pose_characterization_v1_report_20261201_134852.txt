@@ -1,0 +1,315 @@
+================================================================================================================
+91 G2 RIGHT O10 PRODUCT-GRASP POSE CHARACTERIZATION v1
+================================================================================================================
+script      : /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/91_g2_right_o10_product_grasp_pose_characterization_v1.py
+timestamp   : 2026-12-01T13:48:52
+mode        : INTERACTIVE
+scope       : five baseline-anchored product-pose probes + confirmed restore
+operator    : one pose at a time; restore required before another pose
+motion arm  : READ ONLY (default)
+pose status : characterization candidates only; no product grasp is pre-verified
+start policy: non-restore live-to-captured max<=0.010000 rad
+command caps: pose<=0.035000 rad; restore<=0.050000 rad
+sampling    : adaptive 1.25-2.50s @ 0.050s
+SDK truth   : GDK_SDK_4.1.5.md | SHA256 e952f9d0c383c468b7384c46274b12d3059827c2c95ecb0506082a48c49df90d
+================================================================================================================
+[SOURCE CONTROL-PATH AUDIT]
+================================================================================================================
+status : PASS
+source SHA256 : 12b8e6779d4039df55b377fc28c3d0791ae1c5d4ae9f59984d3ab2d14c0ab238
+One explicit robot.move_ee_pos(payload) call site; no other control API calls.
+Runtime: read-only by default; one non-retried call per confirmation; ten-command total budget.
+================================================================================================================
+[LIVE GDK SESSION]
+================================================================================================================
+GDK initialized : PASS (<GDKRes.kSuccess: 0>)
+Robot created : PASS (agibot_gdk.agibot_gdk.Robot)
+================================================================================================================
+[IMMUTABLE SESSION BASELINE CAPTURE - READ ONLY]
+================================================================================================================
+capture attempt 1/10: PASS (10 names, 10 states)
+================================================================================================================
+[BASELINE CAPTURE GATES]
+================================================================================================================
+PASS | capture controlled | controlled=True
+PASS | capture name count | actual=10
+PASS | capture state count | actual=10
+PASS | capture exact SDK joint order | exact
+PASS | capture raw names are strings | ['idx71_hand_r_thumb_roll_joint', 'idx72_hand_r_thumb_abad_joint', 'idx73_hand_r_thumb_mcp_joint', 'idx76_hand_r_index_abad_joint', 'idx77_hand_r_index_pip_joint ', 'idx79_hand_r_middle_pip_joint', 'idx81_hand_r_ring_abad_joint', 'idx82_hand_r_ring_pip_joint', 'idx84_hand_r_pinky_abad_joint', 'idx85_hand_r_pinky_pip_joint']
+PASS | capture normalized names non-empty | ['idx71_hand_r_thumb_roll_joint', 'idx72_hand_r_thumb_abad_joint', 'idx73_hand_r_thumb_mcp_joint', 'idx76_hand_r_index_abad_joint', 'idx77_hand_r_index_pip_joint', 'idx79_hand_r_middle_pip_joint', 'idx81_hand_r_ring_abad_joint', 'idx82_hand_r_ring_pip_joint', 'idx84_hand_r_pinky_abad_joint', 'idx85_hand_r_pinky_pip_joint']
+PASS | capture edge whitespace normalized only | normalized raw edge whitespace: ['idx71_hand_r_thumb_roll_joint', 'idx72_hand_r_thumb_abad_joint', 'idx73_hand_r_thumb_mcp_joint', 'idx76_hand_r_index_abad_joint', 'idx77_hand_r_index_pip_joint ', 'idx79_hand_r_middle_pip_joint', 'idx81_hand_r_ring_abad_joint', 'idx82_hand_r_ring_pip_joint', 'idx84_hand_r_pinky_abad_joint', 'idx85_hand_r_pinky_pip_joint']
+PASS | capture no left-hand mix | right-only
+PASS | capture unique normalized names | unique=10
+PASS | capture finite positions/velocities | 10 finite positions + 10 finite velocities
+PASS | capture all joints enabled and error-free | enable=True and err_code=0 for all 10
+PASS | capture hand is still | max_abs_velocity=0.000000 rad/s; limit=0.050000
+PASS | capture current positions within SDK limits | all within limits
+PASS | capture motion status sample 01 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000179 m/s, max_angular=0.001051 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | capture motion status sample 02 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000352 m/s, max_angular=0.000958 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | capture motion status sample 03 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000721 m/s, max_angular=0.001355 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | capture documented motion-mode values | modes=[1, 1, 1], labels=['SERVO', 'SERVO', 'SERVO']
+PASS | capture control_mode binding exposure consistent | control_modes=[3, 3, 3]
+PASS | capture exposed control_mode contract | values=[3, 3, 3], labels=['JOINT_IMPEDANCE', 'JOINT_IMPEDANCE', 'JOINT_IMPEDANCE']
+PASS | capture motion status stable across samples | modes=[1, 1, 1], control_modes=[3, 3, 3]
+PASS | capture normal idle-SERVO status | modes=[1, 1, 1]; GDK 4.1.5: 0=STOP, 1=SERVO, 2=PLANNING; 91 requires stable mode=1 while physical-stillness and source-concurrency gates pass
+PASS | capture control_mode informational value | values=[3, 3, 3], labels=['JOINT_IMPEDANCE', 'JOINT_IMPEDANCE', 'JOINT_IMPEDANCE']; no value is forced and set_control_mode() is forbidden
+PASS | capture motion-status frame set stable | frame_names=[['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body'], ['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body'], ['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body']]
+PASS | capture nested twist/vector runtime types recorded | samples=[['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z'], ['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z'], ['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']]
+PASS | capture robot frames physically still | max_linear=0.000721 m/s (limit=0.020000); max_angular=0.001355 rad/s (limit=0.050000)
+PASS | capture motion status error-free | error_codes=[0, 0, 0], error_messages=['', '', '']
+PASS | capture no reported collision pairs | collision_pairs_1=[[], [], []], collision_pairs_2=[[], [], []]
+gate verdict : PASS
+idx | joint name                              | captured position(rad)
+  0 | idx71_hand_r_thumb_roll_joint           | +0.002287597656
+  1 | idx72_hand_r_thumb_abad_joint           | -0.804077148437
+  2 | idx73_hand_r_thumb_mcp_joint            | +0.836178607240
+  3 | idx76_hand_r_index_abad_joint           | -0.076328125000
+  4 | idx77_hand_r_index_pip_joint            | +1.294574902278
+  5 | idx79_hand_r_middle_pip_joint           | +1.403479403227
+  6 | idx81_hand_r_ring_abad_joint            | +0.071179199219
+  7 | idx82_hand_r_ring_pip_joint             | +1.395660551505
+  8 | idx84_hand_r_pinky_abad_joint           | +0.091567382813
+  9 | idx85_hand_r_pinky_pip_joint            | +1.426394339935
+baseline capture disposition: PASS
+================================================================================================================
+[91 v1 PRODUCT-GRASP POSE MENU]
+================================================================================================================
+[1] Current HOLD / compare live state with immutable captured baseline (no command)
+[2] Product OPEN probe: thumb opens slightly; four PIPs -0.020 rad                 | BLOCKED: --enable-motion not set
+[3] Product PREGRASP probe: small thumb/finger closing offsets                     | BLOCKED: --enable-motion not set
+[4] Product MILD_GRASP probe: medium thumb/finger closing offsets                  | BLOCKED: --enable-motion not set
+[5] Product GRASP probe: largest v1 offsets; no force/retention claim              | BLOCKED: --enable-motion not set
+[6] Product RELEASE probe: thumb/fingers move toward open                          | BLOCKED: --enable-motion not set
+[7] Restore immutable captured baseline                                            | BLOCKED: --enable-motion not set
+[S] Show live pose summary (no command)
+[0] Finish session and write outputs
+active pose : NONE / captured baseline expected
+motion mode : READ ONLY
+command latch: READY
+================================================================================================================
+[CURRENT HOLD / READ-ONLY COMPARISON]
+================================================================================================================
+read-only attempt 1/10: PASS (10 names, 10 states)
+================================================================================================================
+[READ-ONLY GATES]
+================================================================================================================
+PASS | read-only controlled | controlled=True
+PASS | read-only name count | actual=10
+PASS | read-only state count | actual=10
+PASS | read-only exact SDK joint order | exact
+PASS | read-only raw names are strings | ['idx71_hand_r_thumb_roll_joint', 'idx72_hand_r_thumb_abad_joint', 'idx73_hand_r_thumb_mcp_joint', 'idx76_hand_r_index_abad_joint', 'idx77_hand_r_index_pip_joint ', 'idx79_hand_r_middle_pip_joint', 'idx81_hand_r_ring_abad_joint', 'idx82_hand_r_ring_pip_joint', 'idx84_hand_r_pinky_abad_joint', 'idx85_hand_r_pinky_pip_joint']
+PASS | read-only normalized names non-empty | ['idx71_hand_r_thumb_roll_joint', 'idx72_hand_r_thumb_abad_joint', 'idx73_hand_r_thumb_mcp_joint', 'idx76_hand_r_index_abad_joint', 'idx77_hand_r_index_pip_joint', 'idx79_hand_r_middle_pip_joint', 'idx81_hand_r_ring_abad_joint', 'idx82_hand_r_ring_pip_joint', 'idx84_hand_r_pinky_abad_joint', 'idx85_hand_r_pinky_pip_joint']
+PASS | read-only edge whitespace normalized only | normalized raw edge whitespace: ['idx71_hand_r_thumb_roll_joint', 'idx72_hand_r_thumb_abad_joint', 'idx73_hand_r_thumb_mcp_joint', 'idx76_hand_r_index_abad_joint', 'idx77_hand_r_index_pip_joint ', 'idx79_hand_r_middle_pip_joint', 'idx81_hand_r_ring_abad_joint', 'idx82_hand_r_ring_pip_joint', 'idx84_hand_r_pinky_abad_joint', 'idx85_hand_r_pinky_pip_joint']
+PASS | read-only no left-hand mix | right-only
+PASS | read-only unique normalized names | unique=10
+PASS | read-only finite positions/velocities | 10 finite positions + 10 finite velocities
+PASS | read-only all joints enabled and error-free | enable=True and err_code=0 for all 10
+PASS | read-only hand is still | max_abs_velocity=0.000000 rad/s; limit=0.050000
+PASS | read-only current positions within SDK limits | all within limits
+PASS | read-only motion status sample 01 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000651 m/s, max_angular=0.001414 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | read-only motion status sample 02 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000251 m/s, max_angular=0.000854 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | read-only motion status sample 03 readable | type=agibot_gdk.agibot_gdk.MotionControlStatus, mode=1(SERVO), control_mode=3, control_mode_label=JOINT_IMPEDANCE, frames=4, max_linear=0.000263 m/s, max_angular=0.000820 rad/s, twist_types=['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']
+PASS | read-only documented motion-mode values | modes=[1, 1, 1], labels=['SERVO', 'SERVO', 'SERVO']
+PASS | read-only control_mode binding exposure consistent | control_modes=[3, 3, 3]
+PASS | read-only exposed control_mode contract | values=[3, 3, 3], labels=['JOINT_IMPEDANCE', 'JOINT_IMPEDANCE', 'JOINT_IMPEDANCE']
+PASS | read-only motion status stable across samples | modes=[1, 1, 1], control_modes=[3, 3, 3]
+PASS | read-only normal idle-SERVO status | modes=[1, 1, 1]; GDK 4.1.5: 0=STOP, 1=SERVO, 2=PLANNING; 91 requires stable mode=1 while physical-stillness and source-concurrency gates pass
+PASS | read-only control_mode informational value | values=[3, 3, 3], labels=['JOINT_IMPEDANCE', 'JOINT_IMPEDANCE', 'JOINT_IMPEDANCE']; no value is forced and set_control_mode() is forbidden
+PASS | read-only motion-status frame set stable | frame_names=[['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body'], ['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body'], ['arm_l_end_link', 'arm_r_end_link', 'left_tool0_body', 'right_tool0_body']]
+PASS | read-only nested twist/vector runtime types recorded | samples=[['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z'], ['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z'], ['twists[0]:type=agibot_gdk.agibot_gdk.Twist; twists[0].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[0].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[1]:type=agibot_gdk.agibot_gdk.Twist; twists[1].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[1].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[2]:type=agibot_gdk.agibot_gdk.Twist; twists[2].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[2].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z', 'twists[3]:type=agibot_gdk.agibot_gdk.Twist; twists[3].linear:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z; twists[3].angular:type=agibot_gdk.agibot_gdk.Vector3,access=attributes:x/y/z']]
+PASS | read-only robot frames physically still | max_linear=0.000651 m/s (limit=0.020000); max_angular=0.001414 rad/s (limit=0.050000)
+PASS | read-only motion status error-free | error_codes=[0, 0, 0], error_messages=['', '', '']
+PASS | read-only no reported collision pairs | collision_pairs_1=[[], [], []], collision_pairs_2=[[], [], []]
+gate verdict : PASS
+idx | joint name | captured(rad) | live(rad) | drift(rad) | velocity(rad/s)
+  0 | idx71_hand_r_thumb_roll_joint | +0.002287597656 | +0.002287597656 | +0.000000000000 | +0.000000000
+  1 | idx72_hand_r_thumb_abad_joint | -0.804077148437 | -0.804077148437 | +0.000000000000 | +0.000000000
+  2 | idx73_hand_r_thumb_mcp_joint | +0.836178607240 | +0.836178607240 | +0.000000000000 | +0.000000000
+  3 | idx76_hand_r_index_abad_joint | -0.076328125000 | -0.076328125000 | +0.000000000000 | +0.000000000
+  4 | idx77_hand_r_index_pip_joint | +1.294574902278 | +1.294574902278 | +0.000000000000 | +0.000000000
+  5 | idx79_hand_r_middle_pip_joint | +1.403479403227 | +1.403479403227 | +0.000000000000 | +0.000000000
+  6 | idx81_hand_r_ring_abad_joint | +0.071179199219 | +0.071179199219 | +0.000000000000 | +0.000000000
+  7 | idx82_hand_r_ring_pip_joint | +1.395660551505 | +1.395660551505 | +0.000000000000 | +0.000000000
+  8 | idx84_hand_r_pinky_abad_joint | +0.091567382813 | +0.091567382813 | +0.000000000000 | +0.000000000
+  9 | idx85_hand_r_pinky_pip_joint | +1.426394339935 | +1.426394339935 | +0.000000000000 | +0.000000000
+read-only disposition: PASS
+================================================================================================================
+[91 v1 PRODUCT-GRASP POSE MENU]
+================================================================================================================
+[1] Current HOLD / compare live state with immutable captured baseline (no command)
+[2] Product OPEN probe: thumb opens slightly; four PIPs -0.020 rad                 | BLOCKED: --enable-motion not set
+[3] Product PREGRASP probe: small thumb/finger closing offsets                     | BLOCKED: --enable-motion not set
+[4] Product MILD_GRASP probe: medium thumb/finger closing offsets                  | BLOCKED: --enable-motion not set
+[5] Product GRASP probe: largest v1 offsets; no force/retention claim              | BLOCKED: --enable-motion not set
+[6] Product RELEASE probe: thumb/fingers move toward open                          | BLOCKED: --enable-motion not set
+[7] Restore immutable captured baseline                                            | BLOCKED: --enable-motion not set
+[S] Show live pose summary (no command)
+[0] Finish session and write outputs
+active pose : NONE / captured baseline expected
+motion mode : READ ONLY
+command latch: READY
+READ-ONLY MODE: restart with --enable-motion to make pose actions reachable; no command sent.
+================================================================================================================
+[91 v1 PRODUCT-GRASP POSE MENU]
+================================================================================================================
+[1] Current HOLD / compare live state with immutable captured baseline (no command)
+[2] Product OPEN probe: thumb opens slightly; four PIPs -0.020 rad                 | BLOCKED: --enable-motion not set
+[3] Product PREGRASP probe: small thumb/finger closing offsets                     | BLOCKED: --enable-motion not set
+[4] Product MILD_GRASP probe: medium thumb/finger closing offsets                  | BLOCKED: --enable-motion not set
+[5] Product GRASP probe: largest v1 offsets; no force/retention claim              | BLOCKED: --enable-motion not set
+[6] Product RELEASE probe: thumb/fingers move toward open                          | BLOCKED: --enable-motion not set
+[7] Restore immutable captured baseline                                            | BLOCKED: --enable-motion not set
+[S] Show live pose summary (no command)
+[0] Finish session and write outputs
+active pose : NONE / captured baseline expected
+motion mode : READ ONLY
+command latch: READY
+READ-ONLY MODE: restart with --enable-motion to make pose actions reachable; no command sent.
+================================================================================================================
+[91 v1 PRODUCT-GRASP POSE MENU]
+================================================================================================================
+[1] Current HOLD / compare live state with immutable captured baseline (no command)
+[2] Product OPEN probe: thumb opens slightly; four PIPs -0.020 rad                 | BLOCKED: --enable-motion not set
+[3] Product PREGRASP probe: small thumb/finger closing offsets                     | BLOCKED: --enable-motion not set
+[4] Product MILD_GRASP probe: medium thumb/finger closing offsets                  | BLOCKED: --enable-motion not set
+[5] Product GRASP probe: largest v1 offsets; no force/retention claim              | BLOCKED: --enable-motion not set
+[6] Product RELEASE probe: thumb/fingers move toward open                          | BLOCKED: --enable-motion not set
+[7] Restore immutable captured baseline                                            | BLOCKED: --enable-motion not set
+[S] Show live pose summary (no command)
+[0] Finish session and write outputs
+active pose : NONE / captured baseline expected
+motion mode : READ ONLY
+command latch: READY
+READ-ONLY MODE: restart with --enable-motion to make pose actions reachable; no command sent.
+================================================================================================================
+[91 v1 PRODUCT-GRASP POSE MENU]
+================================================================================================================
+[1] Current HOLD / compare live state with immutable captured baseline (no command)
+[2] Product OPEN probe: thumb opens slightly; four PIPs -0.020 rad                 | BLOCKED: --enable-motion not set
+[3] Product PREGRASP probe: small thumb/finger closing offsets                     | BLOCKED: --enable-motion not set
+[4] Product MILD_GRASP probe: medium thumb/finger closing offsets                  | BLOCKED: --enable-motion not set
+[5] Product GRASP probe: largest v1 offsets; no force/retention claim              | BLOCKED: --enable-motion not set
+[6] Product RELEASE probe: thumb/fingers move toward open                          | BLOCKED: --enable-motion not set
+[7] Restore immutable captured baseline                                            | BLOCKED: --enable-motion not set
+[S] Show live pose summary (no command)
+[0] Finish session and write outputs
+active pose : NONE / captured baseline expected
+motion mode : READ ONLY
+command latch: READY
+READ-ONLY MODE: restart with --enable-motion to make pose actions reachable; no command sent.
+================================================================================================================
+[91 v1 PRODUCT-GRASP POSE MENU]
+================================================================================================================
+[1] Current HOLD / compare live state with immutable captured baseline (no command)
+[2] Product OPEN probe: thumb opens slightly; four PIPs -0.020 rad                 | BLOCKED: --enable-motion not set
+[3] Product PREGRASP probe: small thumb/finger closing offsets                     | BLOCKED: --enable-motion not set
+[4] Product MILD_GRASP probe: medium thumb/finger closing offsets                  | BLOCKED: --enable-motion not set
+[5] Product GRASP probe: largest v1 offsets; no force/retention claim              | BLOCKED: --enable-motion not set
+[6] Product RELEASE probe: thumb/fingers move toward open                          | BLOCKED: --enable-motion not set
+[7] Restore immutable captured baseline                                            | BLOCKED: --enable-motion not set
+[S] Show live pose summary (no command)
+[0] Finish session and write outputs
+active pose : NONE / captured baseline expected
+motion mode : READ ONLY
+command latch: READY
+READ-ONLY MODE: restart with --enable-motion to make pose actions reachable; no command sent.
+================================================================================================================
+[91 v1 PRODUCT-GRASP POSE MENU]
+================================================================================================================
+[1] Current HOLD / compare live state with immutable captured baseline (no command)
+[2] Product OPEN probe: thumb opens slightly; four PIPs -0.020 rad                 | BLOCKED: --enable-motion not set
+[3] Product PREGRASP probe: small thumb/finger closing offsets                     | BLOCKED: --enable-motion not set
+[4] Product MILD_GRASP probe: medium thumb/finger closing offsets                  | BLOCKED: --enable-motion not set
+[5] Product GRASP probe: largest v1 offsets; no force/retention claim              | BLOCKED: --enable-motion not set
+[6] Product RELEASE probe: thumb/fingers move toward open                          | BLOCKED: --enable-motion not set
+[7] Restore immutable captured baseline                                            | BLOCKED: --enable-motion not set
+[S] Show live pose summary (no command)
+[0] Finish session and write outputs
+active pose : NONE / captured baseline expected
+motion mode : READ ONLY
+command latch: READY
+READ-ONLY MODE: restart with --enable-motion to make pose actions reachable; no command sent.
+================================================================================================================
+[91 v1 PRODUCT-GRASP POSE MENU]
+================================================================================================================
+[1] Current HOLD / compare live state with immutable captured baseline (no command)
+[2] Product OPEN probe: thumb opens slightly; four PIPs -0.020 rad                 | BLOCKED: --enable-motion not set
+[3] Product PREGRASP probe: small thumb/finger closing offsets                     | BLOCKED: --enable-motion not set
+[4] Product MILD_GRASP probe: medium thumb/finger closing offsets                  | BLOCKED: --enable-motion not set
+[5] Product GRASP probe: largest v1 offsets; no force/retention claim              | BLOCKED: --enable-motion not set
+[6] Product RELEASE probe: thumb/fingers move toward open                          | BLOCKED: --enable-motion not set
+[7] Restore immutable captured baseline                                            | BLOCKED: --enable-motion not set
+[S] Show live pose summary (no command)
+[0] Finish session and write outputs
+active pose : NONE / captured baseline expected
+motion mode : READ ONLY
+command latch: READY
+Invalid menu choice; no command sent.
+================================================================================================================
+[91 v1 PRODUCT-GRASP POSE MENU]
+================================================================================================================
+[1] Current HOLD / compare live state with immutable captured baseline (no command)
+[2] Product OPEN probe: thumb opens slightly; four PIPs -0.020 rad                 | BLOCKED: --enable-motion not set
+[3] Product PREGRASP probe: small thumb/finger closing offsets                     | BLOCKED: --enable-motion not set
+[4] Product MILD_GRASP probe: medium thumb/finger closing offsets                  | BLOCKED: --enable-motion not set
+[5] Product GRASP probe: largest v1 offsets; no force/retention claim              | BLOCKED: --enable-motion not set
+[6] Product RELEASE probe: thumb/fingers move toward open                          | BLOCKED: --enable-motion not set
+[7] Restore immutable captured baseline                                            | BLOCKED: --enable-motion not set
+[S] Show live pose summary (no command)
+[0] Finish session and write outputs
+active pose : NONE / captured baseline expected
+motion mode : READ ONLY
+command latch: READY
+================================================================================================================
+[91 v1 LIVE POSE SUMMARY]
+================================================================================================================
+key | action                         | state/result
+----------------------------------------------------------------------------------------------------------------
+  2 | PRODUCT_OPEN                   | AVAILABLE
+  3 | PRODUCT_PREGRASP               | AVAILABLE
+  4 | PRODUCT_MILD_GRASP             | AVAILABLE
+  5 | PRODUCT_GRASP                  | AVAILABLE
+  6 | PRODUCT_RELEASE                | AVAILABLE
+  7 | RESTORE_CAPTURED_BASELINE      | AVAILABLE
+================================================================================================================
+[91 v1 PRODUCT-GRASP POSE MENU]
+================================================================================================================
+[1] Current HOLD / compare live state with immutable captured baseline (no command)
+[2] Product OPEN probe: thumb opens slightly; four PIPs -0.020 rad                 | BLOCKED: --enable-motion not set
+[3] Product PREGRASP probe: small thumb/finger closing offsets                     | BLOCKED: --enable-motion not set
+[4] Product MILD_GRASP probe: medium thumb/finger closing offsets                  | BLOCKED: --enable-motion not set
+[5] Product GRASP probe: largest v1 offsets; no force/retention claim              | BLOCKED: --enable-motion not set
+[6] Product RELEASE probe: thumb/fingers move toward open                          | BLOCKED: --enable-motion not set
+[7] Restore immutable captured baseline                                            | BLOCKED: --enable-motion not set
+[S] Show live pose summary (no command)
+[0] Finish session and write outputs
+active pose : NONE / captured baseline expected
+motion mode : READ ONLY
+command latch: READY
+Session finish selected.
+GDK released : PASS (<GDKRes.kSuccess: 0>)
+================================================================================================================
+91 SESSION SUMMARY
+================================================================================================================
+commands transmitted : 0/10
+automatic commands/return : NONE
+active pose at finish : NONE
+command latch final : READY
+GDK initialized/released : PASS / PASS
+seq | action | transmitted | API | result | detail
+No pose action selected.
+================================================================================================================
+[91 v1 LIVE POSE SUMMARY]
+================================================================================================================
+key | action                         | state/result
+----------------------------------------------------------------------------------------------------------------
+  2 | PRODUCT_OPEN                   | AVAILABLE
+  3 | PRODUCT_PREGRASP               | AVAILABLE
+  4 | PRODUCT_MILD_GRASP             | AVAILABLE
+  5 | PRODUCT_GRASP                  | AVAILABLE
+  6 | PRODUCT_RELEASE                | AVAILABLE
+  7 | RESTORE_CAPTURED_BASELINE      | AVAILABLE
+Trace CSV path: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/91_g2_right_o10_product_grasp_pose_characterization_v1_trace_20261201_134852.csv
+Summary CSV path: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/91_g2_right_o10_product_grasp_pose_characterization_v1_summary_20261201_134852.csv
+Pose CSV path: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/91_g2_right_o10_product_grasp_pose_characterization_v1_poses_20261201_134852.csv
+Report path: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/91_g2_right_o10_product_grasp_pose_characterization_v1_report_20261201_134852.txt
