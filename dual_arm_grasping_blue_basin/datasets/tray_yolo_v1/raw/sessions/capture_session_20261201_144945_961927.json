@@ -1,0 +1,35 @@
+{
+  "program": "200_g2_tray_dataset_capture_v2",
+  "gdk_target_version": "4.1.5",
+  "safety_boundary": "READ_ONLY_CAMERA_ONLY_NO_MOTION",
+  "runtime": {
+    "python_executable": "/usr/bin/python3.10",
+    "python_version": "3.10.12",
+    "python_no_user_site": "1",
+    "python_path": "/home/isaac-workstation/.cache/agibot/app/gdk/lib",
+    "ld_library_path": "/home/isaac-workstation/.cache/agibot/app/lib:/home/isaac-workstation/.cache/agibot/app/gdk/build_dep/cpp/x86_64/lib",
+    "gdk_module_file": "/home/isaac-workstation/.cache/agibot/app/gdk/lib/agibot_gdk/__init__.py",
+    "expected_gdk_module_file": "/home/isaac-workstation/.cache/agibot/app/gdk/lib/agibot_gdk/__init__.py",
+    "bootstrap_marker": "1"
+  },
+  "started_at_utc": "2026-12-01T06:49:43.959472+00:00",
+  "ended_at_utc": "2026-12-01T06:49:45.961772+00:00",
+  "output_dir": "/home/isaac-workstation/g2-project/dual_arm_grasping_blue_basin/datasets/tray_yolo_v1/raw/images",
+  "settings": {
+    "image_format": "jpg",
+    "jpeg_quality": 95,
+    "burst_count": 10,
+    "burst_interval_s": 0.2,
+    "auto_interval_s": 0.0
+  },
+  "stats": {
+    "frames_received": 0,
+    "duplicate_frames_skipped": 0,
+    "camera_timeouts": 0,
+    "decode_errors": 0,
+    "images_saved": 0,
+    "tray_saved": 0,
+    "negative_saved": 0,
+    "save_errors": 0
+  }
+}
