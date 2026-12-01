@@ -1,7 +1,7 @@
 {
   "program": "201_g2_tray_dataset_prepare_v1",
-  "status": "validation",
-  "generated_at_utc": "2026-12-01T11:32:45.662096+00:00",
+  "status": "split_complete",
+  "generated_at_utc": "2026-12-01T12:18:24.163224+00:00",
   "class_names": {
     "0": "tray"
   },
@@ -12,677 +12,423 @@
   },
   "issues": [
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000048.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000048.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000095.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000095.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000122.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000122.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000123.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000123.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000124.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000124.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000128.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000128.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000129.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000129.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000130.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000130.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000131.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000131.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000136.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000136.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000137.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000137.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000138.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000138.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000139.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000139.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000140.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000140.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000141.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000141.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000142.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000142.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000146.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000146.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000147.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000147.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000148.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000148.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000149.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000149.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000150.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000150.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000151.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000151.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000152.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000152.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000153.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000153.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000157.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000157.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000158.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000158.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000159.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000159.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000160.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000160.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000161.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000161.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000166.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000166.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000167.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000167.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000168.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000168.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000169.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000169.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000170.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000170.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000171.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000171.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000172.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000172.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000173.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000173.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000174.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000174.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000175.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000175.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000176.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000176.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000177.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000177.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000178.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000178.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000179.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000179.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000180.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000180.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000181.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000181.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000182.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000182.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000183.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000183.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000184.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000184.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000185.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000185.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000186.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000186.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000187.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000187.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000188.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000188.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000189.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000189.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000190.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000190.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     },
     {
-      "severity": "ERROR",
+      "severity": "WARNING",
       "filename": "tray_000191.jpg",
-      "code": "LABEL_MISSING",
-      "detail": "Missing tray_000191.txt"
+      "code": "TRAY_EXCLUDED_LABEL_MISSING",
+      "detail": "Excluded from train/validation split; sample remains a Tray positive and is not a Negative"
     }
   ],
   "details": {
-    "total_images": 235,
-    "positive_images": 191,
-    "negative_images": 44,
-    "valid_positive_labels": 136,
-    "valid_negative_labels": 44,
-    "box_count": 136,
-    "issues": [
-      {
-        "severity": "ERROR",
-        "filename": "tray_000048.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000048.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000095.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000095.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000122.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000122.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000123.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000123.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000124.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000124.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000128.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000128.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000129.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000129.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000130.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000130.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000131.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000131.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000136.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000136.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000137.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000137.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000138.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000138.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000139.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000139.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000140.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000140.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000141.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000141.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000142.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000142.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000146.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000146.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000147.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000147.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000148.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000148.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000149.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000149.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000150.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000150.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000151.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000151.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000152.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000152.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000153.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000153.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000157.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000157.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000158.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000158.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000159.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000159.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000160.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000160.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000161.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000161.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000166.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000166.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000167.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000167.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000168.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000168.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000169.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000169.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000170.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000170.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000171.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000171.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000172.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000172.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000173.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000173.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000174.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000174.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000175.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000175.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000176.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000176.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000177.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000177.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000178.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000178.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000179.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000179.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000180.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000180.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000181.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000181.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000182.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000182.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000183.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000183.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000184.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000184.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000185.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000185.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000186.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000186.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000187.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000187.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000188.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000188.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000189.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000189.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000190.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000190.txt"
-      },
-      {
-        "severity": "ERROR",
-        "filename": "tray_000191.jpg",
-        "code": "LABEL_MISSING",
-        "detail": "Missing tray_000191.txt"
-      }
+    "program": "201_g2_tray_dataset_prepare_v1",
+    "created_at_utc": "2026-12-01T12:18:24.163121+00:00",
+    "class_names": {
+      "0": "tray"
+    },
+    "seed": 201,
+    "val_ratio_requested": 0.2,
+    "group_gap_s": 0.75,
+    "temporal_group_count": 25,
+    "eligible": {
+      "total": 180,
+      "tray": 136,
+      "negative": 44
+    },
+    "excluded": {
+      "total": 55,
+      "tray_missing_label": 55,
+      "negative": 0
+    },
+    "excluded_filenames": [
+      "tray_000048.jpg",
+      "tray_000095.jpg",
+      "tray_000122.jpg",
+      "tray_000123.jpg",
+      "tray_000124.jpg",
+      "tray_000128.jpg",
+      "tray_000129.jpg",
+      "tray_000130.jpg",
+      "tray_000131.jpg",
+      "tray_000136.jpg",
+      "tray_000137.jpg",
+      "tray_000138.jpg",
+      "tray_000139.jpg",
+      "tray_000140.jpg",
+      "tray_000141.jpg",
+      "tray_000142.jpg",
+      "tray_000146.jpg",
+      "tray_000147.jpg",
+      "tray_000148.jpg",
+      "tray_000149.jpg",
+      "tray_000150.jpg",
+      "tray_000151.jpg",
+      "tray_000152.jpg",
+      "tray_000153.jpg",
+      "tray_000157.jpg",
+      "tray_000158.jpg",
+      "tray_000159.jpg",
+      "tray_000160.jpg",
+      "tray_000161.jpg",
+      "tray_000166.jpg",
+      "tray_000167.jpg",
+      "tray_000168.jpg",
+      "tray_000169.jpg",
+      "tray_000170.jpg",
+      "tray_000171.jpg",
+      "tray_000172.jpg",
+      "tray_000173.jpg",
+      "tray_000174.jpg",
+      "tray_000175.jpg",
+      "tray_000176.jpg",
+      "tray_000177.jpg",
+      "tray_000178.jpg",
+      "tray_000179.jpg",
+      "tray_000180.jpg",
+      "tray_000181.jpg",
+      "tray_000182.jpg",
+      "tray_000183.jpg",
+      "tray_000184.jpg",
+      "tray_000185.jpg",
+      "tray_000186.jpg",
+      "tray_000187.jpg",
+      "tray_000188.jpg",
+      "tray_000189.jpg",
+      "tray_000190.jpg",
+      "tray_000191.jpg"
     ],
-    "ok": false,
-    "error_count": 55,
-    "warning_count": 0
+    "train": {
+      "total": 141,
+      "tray": 107,
+      "negative": 34
+    },
+    "val": {
+      "total": 39,
+      "tray": 29,
+      "negative": 10
+    },
+    "raw_is_immutable": true
   }
 }

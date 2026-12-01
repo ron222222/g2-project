@@ -1,0 +1,33 @@
+{
+  "program": "201_g2_tray_yolo_train_v1",
+  "generated_at_utc": "2026-12-01T12:29:45.055924+00:00",
+  "status": "PASS",
+  "dataset_yaml": "/home/isaac-workstation/g2-project/dual_arm_grasping_blue_basin/datasets/tray_yolo_v1/prepared/dataset.yaml",
+  "dataset_sha256": "1e2cfb3835538f21fbc8d9e5693e556584a741dfae51e05867348992a2bfa478",
+  "dataset": {
+    "train_images": 141,
+    "train_positive": 107,
+    "train_negative": 34,
+    "train_boxes": 107,
+    "val_images": 39,
+    "val_positive": 29,
+    "val_negative": 10,
+    "val_boxes": 29,
+    "duplicate_stems_across_splits": 0,
+    "errors": []
+  },
+  "runtime": {
+    "python_executable": "/usr/bin/python3",
+    "python_version": "3.10.12",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "program": "201_g2_tray_yolo_train_v1",
+    "safety_boundary": "OFFLINE_ML_ONLY_NO_GDK_NO_ROBOT_MOTION",
+    "torch_version": "2.14.0+cu130",
+    "cuda_available": true,
+    "cuda_device_count": 1,
+    "cuda_devices": [
+      "NVIDIA RTX PRO 5000 Blackwell"
+    ],
+    "ultralytics_version": "8.4.153"
+  }
+}

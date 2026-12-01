@@ -1,0 +1,26 @@
+{
+  "program": "201_g2_tray_yolo_train_v1",
+  "published_at_utc": "2026-12-01T12:31:50.816027+00:00",
+  "status": "PUBLISHED_FOR_201_LIVE_VALIDATION",
+  "source_candidate": "/home/isaac-workstation/g2-project/dual_arm_grasping_blue_basin/artifacts/training/201_tray_yolo/runs/tray_detector/weights/best.pt",
+  "source_candidate_report": "/home/isaac-workstation/g2-project/dual_arm_grasping_blue_basin/artifacts/training/201_tray_yolo/runs/tray_detector/weights/candidate_report.json",
+  "destination": "/home/isaac-workstation/g2-project/dual_arm_grasping_blue_basin/src/vision/201_yolo_detection/models/tray/best.pt",
+  "model_sha256": "5424ee035dd1d3485a66cd341117d0977240b963e677ec17ff8b1bb5e7d34ecc",
+  "previous_model_sha256": null,
+  "class_names": {
+    "0": "tray"
+  },
+  "metrics": {
+    "map50": 0.995,
+    "map50_95": 0.9286681607865818,
+    "precision": 0.9978853266402492,
+    "recall": 1.0
+  },
+  "required_thresholds": {
+    "map50": 0.95,
+    "map50_95": 0.85,
+    "precision": 0.95,
+    "recall": 0.95
+  },
+  "note": "Publication does not mean G2 live detection is VERIFIED."
+}

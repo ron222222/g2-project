@@ -1,0 +1,5 @@
+path: /home/isaac-workstation/g2-project/dual_arm_grasping_blue_basin/datasets/tray_yolo_v1/prepared
+train: images/train
+val: images/val
+names:
+  0: tray
