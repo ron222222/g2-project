@@ -1,4 +1,0 @@
-selection,action_id,label,is_restore,controlled_indices,offsets_rad,transmitted,operator_visibility,result,detail
-2,VERIFIED_PIP_OPEN,Verified four-PIP OPEN: indices 4/5/7/9 each -0.040 rad from baseline,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.04, -0.04, 0.0, -0.04, 0.0, -0.04)",1,VISIBLE,PASS,response and sample quality accepted
-3,PRODUCT_PREGRASP_PIP,Candidate PIP PREGRASP: indices 4/5/7/9 each -0.020 rad from baseline,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.02, -0.02, 0.0, -0.02, 0.0, -0.02)",1,EXPECTED_CLOSING_DIRECTION,PASS,response and sample quality accepted
-R,RESTORE_CAPTURED_BASELINE,Restore immutable captured baseline,1,"(0, 1, 2, 3, 4, 5, 6, 7, 8, 9)","(0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",1,NOT_RECORDED,BASELINE_RECOVERED,all ten final joints within 0.010000 rad of baseline; raw response=PARTIAL_RESPONSE: response observed but completion/target tolerance not accepted

@@ -1,0 +1,3 @@
+selection,action_id,label,is_restore,controlled_indices,offsets_rad,transmitted,operator_visibility,result,detail
+B,THUMB_OPEN_QUAL,Thumb-opening qualification: thumb MCP -0.060 rad only,0,"(2,)","(0.0, 0.0, -0.06, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",1,VISIBLE_SAFE_THUMB_OPEN,PASS,response and sample quality accepted
+O01,OPEN_STAGE_01,"OPEN stage 01/14: PIPs -0.040 rad, thumb MCP -0.060 rad from captured baseline",0,"(2, 4, 5, 7, 9)","(0.0, 0.0, -0.06, 0.0, -0.04, -0.04, 0.0, -0.04, 0.0, -0.04)",0,NOT_RECORDED,HARD_BLOCK,pre-execution gates failed (HARD_BLOCK)

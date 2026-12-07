@@ -1,0 +1,6 @@
+﻿Mode: APPLY
+Project: C:\Users\lzhang295\OneDrive - kochind.com\OpEx\创新中心\具身智能\G2_Project\inverse_kinematicas-basice-grasping
+Selected: 141
+Moved verified: 141
+Manifest: C:\Users\lzhang295\OneDrive - kochind.com\OpEx\创新中心\具身智能\G2_Project\inverse_kinematicas-basice-grasping\reports\_organization\migration_APPLY_20261207_092439_179.csv
+No Python/MD/models/datasets moved.

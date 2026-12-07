@@ -1,7 +1,0 @@
-selection,action_id,label,is_restore,controlled_indices,offsets_rad,transmitted,result,detail
-2,PRODUCT_OPEN,Product OPEN probe: thumb opens slightly; four PIPs -0.020 rad,0,"(0, 1, 2, 4, 5, 7, 9)","(-0.01, 0.02, -0.02, 0.0, -0.02, -0.02, 0.0, -0.02, 0.0, -0.02)",0,,
-3,PRODUCT_PREGRASP,Product PREGRASP probe: small thumb/finger closing offsets,0,"(0, 1, 2, 4, 5, 7, 9)","(0.01, -0.015, 0.015, 0.0, 0.01, 0.01, 0.0, 0.01, 0.0, 0.01)",0,,
-4,PRODUCT_MILD_GRASP,Product MILD_GRASP probe: medium thumb/finger closing offsets,0,"(0, 1, 2, 4, 5, 7, 9)","(0.02, -0.025, 0.025, 0.0, 0.02, 0.02, 0.0, 0.02, 0.0, 0.02)",0,,
-5,PRODUCT_GRASP,Product GRASP probe: largest v1 offsets; no force/retention claim,0,"(0, 1, 2, 4, 5, 7, 9)","(0.03, -0.034, 0.034, 0.0, 0.03, 0.03, 0.0, 0.03, 0.0, 0.03)",0,,
-6,PRODUCT_RELEASE,Product RELEASE probe: thumb/fingers move toward open,0,"(0, 1, 2, 4, 5, 7, 9)","(-0.015, 0.03, -0.03, 0.0, -0.03, -0.03, 0.0, -0.03, 0.0, -0.03)",0,,
-7,RESTORE_CAPTURED_BASELINE,Restore immutable captured baseline,1,"(0, 1, 2, 3, 4, 5, 6, 7, 8, 9)","(0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",0,,

@@ -1,4 +1,0 @@
-selection,action_id,label,is_restore,controlled_indices,offsets_rad,transmitted,operator_visibility,result,detail
-OPEN01,OPEN_STAGE_01,OPEN stage 01/14: four PIPs -0.040 rad from startup; thumb MCP/Roll/ABAD held at fresh live readback,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.04, -0.04, 0.0, -0.04, 0.0, -0.04)",1,VISIBLE_SAFE_OPENING,PASS,response and sample quality accepted
-OPEN02,OPEN_STAGE_02,OPEN stage 02/14: four PIPs -0.080 rad from startup; thumb MCP/Roll/ABAD held at fresh live readback,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.08, -0.08, 0.0, -0.08, 0.0, -0.08)",1,VISIBLE_SAFE_OPENING,PASS,response and sample quality accepted
-OPEN03,OPEN_STAGE_03,OPEN stage 03/14: four PIPs -0.160 rad from startup; thumb MCP/Roll/ABAD held at fresh live readback,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.16, -0.16, 0.0, -0.16, 0.0, -0.16)",0,NOT_RECORDED,HARD_BLOCK,pre-execution gates failed (HARD_BLOCK)

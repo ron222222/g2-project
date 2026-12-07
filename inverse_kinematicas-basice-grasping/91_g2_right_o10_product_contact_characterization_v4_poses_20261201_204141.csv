@@ -1,6 +1,0 @@
-selection,action_id,label,is_restore,controlled_indices,offsets_rad,transmitted,operator_visibility,result,detail
-2,VERIFIED_PIP_OPEN,Verified four-PIP OPEN: indices 4/5/7/9 each -0.040 rad from baseline,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.04, -0.04, 0.0, -0.04, 0.0, -0.04)",1,VISIBLE,PASS,response and sample quality accepted
-3,VERIFIED_PIP_PREGRASP,Verified four-PIP PREGRASP: indices 4/5/7/9 each -0.020 rad from baseline,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.02, -0.02, 0.0, -0.02, 0.0, -0.02)",1,EXPECTED_CLOSING_DIRECTION,PASS,response and sample quality accepted
-4,PRODUCT_CONTACT_L1_PIP,Supported-product CONTACT L1: indices 4/5/7/9 each -0.010 rad from baseline,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.01, -0.01, 0.0, -0.01, 0.0, -0.01)",1,GENTLE_EVEN_CONTACT,PASS,response and sample quality accepted
-5,PRODUCT_RELEASE_OPEN,Product release: return indices 4/5/7/9 to verified OPEN -0.040 rad,0,"(4, 5, 7, 9)","(0.0, 0.0, 0.0, 0.0, -0.04, -0.04, 0.0, -0.04, 0.0, -0.04)",1,RELEASE_OPEN_CONFIRMED,PASS,response and sample quality accepted
-R,RESTORE_CAPTURED_BASELINE,Restore immutable captured baseline,1,"(0, 1, 2, 3, 4, 5, 6, 7, 8, 9)","(0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)",0,,,
