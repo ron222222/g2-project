@@ -1,0 +1,3295 @@
+{
+  "program": "203_g2_tray_camera_to_base_v3_stable",
+  "stage": 203,
+  "mode": "coordinate_chain_diagnosis",
+  "created_at_utc": "2026-12-07T06:01:44.089Z",
+  "session_started_at_utc": "2026-12-07T06:00:46.673Z",
+  "session_ended_at_utc": "2026-12-07T06:01:44.076Z",
+  "stop_reason": "operator_q_or_escape",
+  "status": "COMPLETE",
+  "diagnosis_only": true,
+  "authoritative_base_xyz": false,
+  "safety_boundary": "READ_ONLY_CAMERA_AND_TF_QUERY; NO_ROBOT_ARM_O10_BASE_HEAD_MOTION",
+  "gdk_target_version": "4.1.5",
+  "gdk_runtime": {
+    "python_executable": "/usr/bin/python3.10",
+    "python_version": "3.10.12",
+    "python_no_user_site": "1",
+    "python_path": "/home/isaac-workstation/.cache/agibot/app/gdk/lib:/home/isaac-workstation/.local/lib/python3.10/site-packages",
+    "ld_library_path": "/home/isaac-workstation/.local/lib/python3.10/site-packages/cv2/../../lib64:/home/isaac-workstation/.cache/agibot/app/lib:/home/isaac-workstation/.cache/agibot/app/gdk/build_dep/cpp/x86_64/lib",
+    "locator_ip": "10.42.1.11",
+    "aorta_discovery_uri": "http://10.42.1.101:2379",
+    "aorta_dispatcher_thread_num": "6",
+    "gdk_module_file": "/home/isaac-workstation/.cache/agibot/app/gdk/lib/agibot_gdk/__init__.py",
+    "expected_gdk_module_file": "/home/isaac-workstation/.cache/agibot/app/gdk/lib/agibot_gdk/__init__.py",
+    "bootstrap_marker": "1"
+  },
+  "head_pitch_joint_function": "head pitch (look-up/look-down)",
+  "head_angle_prerequisite_deg": 19.99,
+  "model_path": "/home/isaac-workstation/g2-project/dual_arm_grasping_blue_basin/src/vision/201_yolo_detection/models/tray/best.pt",
+  "instructions": {
+    "A": "Do not touch the tray. Wait until the window shows STABLE_READY, then press A.",
+    "B": "Move 76 mm toward image bottom, release the tray completely, wait for STABLE_READY, then press B.",
+    "C": "Move 76 mm toward image left, release the tray completely, wait for STABLE_READY, then press C.",
+    "stop": "Press Q or ESC after C."
+  },
+  "configuration": {
+    "expected_distance_mm": 76.0,
+    "minimum_matched_samples": 20,
+    "phase_window_samples": 30,
+    "registration_search_radius_px": 64,
+    "registration_patch_radius_px": 3,
+    "max_registration_residual_px": 3.0,
+    "confidence_threshold": 0.5,
+    "tf_query_mode": "frame",
+    "target_frame": "base_link",
+    "continuous_stability_gate": {
+      "required_consecutive_frames": 30,
+      "minimum_window_duration_s": 0.5,
+      "maximum_frame_gap_ms": 500.0,
+      "center_pixel": {
+        "maximum_component_std_px": 1.5,
+        "maximum_component_range_px": 5.0,
+        "maximum_first_last_median_shift_px": 3.0
+      },
+      "depth": {
+        "maximum_std_m": 0.005,
+        "maximum_range_m": 0.015,
+        "maximum_first_last_median_shift_m": 0.006
+      },
+      "camera_xyz": {
+        "maximum_component_std_m": 0.005,
+        "maximum_component_range_m": 0.015,
+        "maximum_first_last_median_shift_m": 0.008
+      },
+      "base_xyz": {
+        "maximum_component_std_m": 0.005,
+        "maximum_component_range_m": 0.015,
+        "maximum_first_last_median_shift_m": 0.008
+      },
+      "single_frame_movement_reset": {
+        "center_pixel_euclidean_px": 4.0,
+        "depth_m": 0.02,
+        "camera_xyz_euclidean_m": 0.025,
+        "base_xyz_euclidean_m": 0.025
+      },
+      "reference_implementation": {
+        "program": "90_g2_pick_wait_until_product_stable_full_yolo_gdk415_ultra_teaching_zh.py",
+        "reused_principles": [
+          "consecutive accepted windows; a failed/invalid sample clears accumulation",
+          "population standard deviation for spatial stability",
+          "median as the locked position estimator",
+          "15 mm depth/range ceiling",
+          "5 mm XYZ component standard-deviation ceiling"
+        ],
+        "stage203_strengthening": "The original three-batch gate is expanded to one contiguous multi-frame window and independently checks center_pixel, depth, camera_xyz and base_xyz."
+      },
+      "gdk_4_1_5_contract": {
+        "depth_intrinsics": "Camera.get_camera_intrinsic(CameraType.kHeadDepth)",
+        "depth_to_color": "TF.get_tf_from_sensor(SensorExtrinsicType.kHeadDepthToHeadColor)",
+        "camera_to_head": "TF.get_tf_from_sensor(SensorExtrinsicType.kHeadRGBDToHeadLink3)",
+        "live_tf": "TF.lookup_transform[_latest](target, source)"
+      }
+    }
+  },
+  "calibration_chain": {
+    "status": "SDK_CHAIN_ACCEPTED_FOR_PROVISIONAL_LIVE",
+    "conversion_ready": true,
+    "accepted_for_live": true,
+    "camera_data_frame": "kHeadDepth_optical_candidate",
+    "sensor_extrinsic_type": "kHeadRGBDToHeadLink3",
+    "bridge_frame": "head_link3",
+    "target_frame": "base_link",
+    "sensor_translation": [
+      0.10518844689262008,
+      0.02997555471109951,
+      0.10191330313504277
+    ],
+    "sensor_rotation_xyzw": [
+      0.5959568332871479,
+      -0.5999809008289229,
+      0.38295992334981055,
+      -0.37175269818358575
+    ],
+    "sensor_quaternion_norm": 1.0,
+    "related_live_frames": [
+      "arm_base_link",
+      "base_link",
+      "hand_l_base_link",
+      "hand_l_camera_link",
+      "hand_r_base_link",
+      "hand_r_camera_link",
+      "head_base_link",
+      "head_link1",
+      "head_link2",
+      "head_link3"
+    ],
+    "warnings": [
+      "The SDK enum names the source HeadRGBD, not explicitly HeadDepth optical.",
+      "Base XYZ remains a calibration candidate until a physical target check passes."
+    ]
+  },
+  "depth_intrinsics_fx_fy_cx_cy": [
+    312.66094970703125,
+    312.66094970703125,
+    318.5,
+    201.0
+  ],
+  "color_intrinsics_fx_fy_cx_cy": [
+    305.39959716796875,
+    305.43890380859375,
+    319.7518005371094,
+    198.2154541015625
+  ],
+  "color_distortion": [
+    -0.02986832708120346,
+    0.03359176591038704,
+    -0.00018379176617600024,
+    -9.040781878866255e-05,
+    -0.011995755136013031,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "depth_to_color_factory_extrinsic": {
+    "enum": "kHeadDepthToHeadColor",
+    "translation_m": [
+      -0.02380638313293457,
+      -0.0003015312254428864,
+      0.00011423567682504654
+    ],
+    "rotation_xyzw": [
+      -0.00042882018182050993,
+      -0.0009958432348193044,
+      0.007045611525157044,
+      0.9999745915610756
+    ],
+    "raw_quaternion_norm": 0.9999999999999999,
+    "direction_used": "HeadDepth_to_HeadColor"
+  },
+  "phase_marks": [
+    {
+      "phase": "A",
+      "marked_at_utc": "2026-12-07T06:00:58.260Z",
+      "captured_samples": 30,
+      "valid_frames_since_previous_mark": 250,
+      "invalid_frames_since_previous_mark": 0,
+      "first_frame_timestamp_ns": 1796623257186646435,
+      "last_frame_timestamp_ns": 1796623258153326703,
+      "sampling_time_window": {
+        "first_frame_timestamp_ns": 1796623257186646435,
+        "last_frame_timestamp_ns": 1796623258153326703,
+        "start_utc": "2026-12-07T06:00:57.186Z",
+        "end_utc": "2026-12-07T06:00:58.153Z",
+        "duration_s": 0.966680268,
+        "maximum_inter_frame_gap_ms": 34.21048
+      },
+      "stability_assessment": {
+        "status": "STABLE_READY",
+        "stable": true,
+        "reasons": [],
+        "consecutive_valid_frames": 30,
+        "required_consecutive_frames": 30,
+        "time_window": {
+          "first_frame_timestamp_ns": 1796623257186646435,
+          "last_frame_timestamp_ns": 1796623258153326703,
+          "start_utc": "2026-12-07T06:00:57.186Z",
+          "end_utc": "2026-12-07T06:00:58.153Z",
+          "duration_s": 0.966680268,
+          "maximum_inter_frame_gap_ms": 34.21048
+        },
+        "metrics": {
+          "center_pixel": {
+            "statistics": {
+              "labels": [
+                "u",
+                "v"
+              ],
+              "mean": [
+                338.96666666666664,
+                131.06666666666666
+              ],
+              "median": [
+                339.0,
+                131.0
+              ],
+              "std_population": [
+                0.17950549357115014,
+                0.24944382578492943
+              ],
+              "minimum": [
+                338.0,
+                131.0
+              ],
+              "maximum": [
+                339.0,
+                132.0
+              ],
+              "range": [
+                1.0,
+                1.0
+              ]
+            },
+            "first_last_median_shift": [
+              0.0,
+              0.0
+            ]
+          },
+          "depth": {
+            "statistics": {
+              "mean": 1.2738000000000003,
+              "median": 1.2730000000000001,
+              "std_population": 0.0024549270186029213,
+              "minimum": 1.27,
+              "maximum": 1.281,
+              "range": 0.010999999999999899
+            },
+            "first_last_median_shift_m": 0.001000000000000112
+          },
+          "camera_xyz": {
+            "statistics": {
+              "labels": [
+                "x",
+                "y",
+                "z"
+              ],
+              "mean": [
+                0.1037530697828742,
+                -0.28083871709043606,
+                1.2738000000000003
+              ],
+              "median": [
+                0.10382332693103181,
+                -0.2809337081663214,
+                1.2730000000000001
+              ],
+              "std_population": [
+                0.0007965240377409335,
+                0.0011668483661980988,
+                0.0024549270186029213
+              ],
+              "minimum": [
+                0.09959510463068143,
+                -0.2826991988696447,
+                1.27
+              ],
+              "maximum": [
+                0.1044757908866078,
+                -0.2766447171642261,
+                1.281
+              ],
+              "range": [
+                0.0048806862559263725,
+                0.006054481705418557,
+                0.010999999999999899
+              ]
+            },
+            "first_last_median_shift_m": [
+              8.155799444700684e-05,
+              -0.00022068633791544334,
+              0.001000000000000112
+            ]
+          },
+          "base_xyz": {
+            "statistics": {
+              "labels": [
+                "x",
+                "y",
+                "z"
+              ],
+              "mean": [
+                1.6857941563775947,
+                -0.09368042297839524,
+                -1.0580709556259553
+              ],
+              "median": [
+                1.6850059243280548,
+                -0.0937371717290399,
+                -1.057899406254801
+              ],
+              "std_population": [
+                0.002494671874861397,
+                0.0008143708126357562,
+                0.0010658633755634358
+              ],
+              "minimum": [
+                1.681960579737326,
+                -0.0945146279831806,
+                -1.0620732529477677
+              ],
+              "maximum": [
+                1.6931268432366642,
+                -0.08947827776586083,
+                -1.0569049694848
+              ],
+              "range": [
+                0.011166263499338136,
+                0.005036350217319768,
+                0.0051682834629676044
+              ]
+            },
+            "first_last_median_shift_m": [
+              0.0010151148635764162,
+              -9.71820317675759e-05,
+              0.00012430459625001333
+            ]
+          }
+        }
+      }
+    },
+    {
+      "phase": "B",
+      "marked_at_utc": "2026-12-07T06:01:13.755Z",
+      "captured_samples": 30,
+      "valid_frames_since_previous_mark": 459,
+      "invalid_frames_since_previous_mark": 0,
+      "first_frame_timestamp_ns": 1796623272653538115,
+      "last_frame_timestamp_ns": 1796623273686640951,
+      "sampling_time_window": {
+        "first_frame_timestamp_ns": 1796623272653538115,
+        "last_frame_timestamp_ns": 1796623273686640951,
+        "start_utc": "2026-12-07T06:01:12.653Z",
+        "end_utc": "2026-12-07T06:01:13.686Z",
+        "duration_s": 1.033102836,
+        "maximum_inter_frame_gap_ms": 66.77254
+      },
+      "stability_assessment": {
+        "status": "STABLE_READY",
+        "stable": true,
+        "reasons": [],
+        "consecutive_valid_frames": 30,
+        "required_consecutive_frames": 30,
+        "time_window": {
+          "first_frame_timestamp_ns": 1796623272653538115,
+          "last_frame_timestamp_ns": 1796623273686640951,
+          "start_utc": "2026-12-07T06:01:12.653Z",
+          "end_utc": "2026-12-07T06:01:13.686Z",
+          "duration_s": 1.033102836,
+          "maximum_inter_frame_gap_ms": 66.77254
+        },
+        "metrics": {
+          "center_pixel": {
+            "statistics": {
+              "labels": [
+                "u",
+                "v"
+              ],
+              "mean": [
+                342.06666666666666,
+                146.0
+              ],
+              "median": [
+                342.0,
+                146.0
+              ],
+              "std_population": [
+                0.24944382578492943,
+                0.0
+              ],
+              "minimum": [
+                342.0,
+                146.0
+              ],
+              "maximum": [
+                343.0,
+                146.0
+              ],
+              "range": [
+                1.0,
+                0.0
+              ]
+            },
+            "first_last_median_shift": [
+              0.0,
+              0.0
+            ]
+          },
+          "depth": {
+            "statistics": {
+              "mean": 1.2059,
+              "median": 1.206,
+              "std_population": 0.0028676354952004235,
+              "minimum": 1.2,
+              "maximum": 1.211,
+              "range": 0.01100000000000012
+            },
+            "first_last_median_shift_m": -0.0020000000000000018
+          },
+          "camera_xyz": {
+            "statistics": {
+              "labels": [
+                "x",
+                "y",
+                "z"
+              ],
+              "mean": [
+                0.1101784004865723,
+                -0.20827225165476296,
+                1.2059
+              ],
+              "median": [
+                0.10997615798269525,
+                -0.20828952275946938,
+                1.206
+              ],
+              "std_population": [
+                0.000974896479435742,
+                0.0004952723289746384,
+                0.0028676354952004235
+              ],
+              "minimum": [
+                0.1093836631406832,
+                -0.2091530779947906,
+                1.2
+              ],
+              "maximum": [
+                0.11378779484082123,
+                -0.20725325647708395,
+                1.211
+              ],
+              "range": [
+                0.0044041317001380365,
+                0.0018998215177066513,
+                0.01100000000000012
+              ]
+            },
+            "first_last_median_shift_m": [
+              -0.00018230610523445323,
+              0.0003454220941284669,
+              -0.0020000000000000018
+            ]
+          },
+          "base_xyz": {
+            "statistics": {
+              "labels": [
+                "x",
+                "y",
+                "z"
+              ],
+              "mean": [
+                1.6110487158822655,
+                -0.09925311143960575,
+                -1.1239197169014277
+              ],
+              "median": [
+                1.6111538675493091,
+                -0.09906038391592291,
+                -1.1239134041206085
+              ],
+              "std_population": [
+                0.0028987025411816147,
+                0.0009841768756818975,
+                0.00021902194848398007
+              ],
+              "minimum": [
+                1.6050916499184549,
+                -0.1028635750502621,
+                -1.1243724259985322
+              ],
+              "maximum": [
+                1.6162057155750211,
+                -0.09836520480189413,
+                -1.1235308858890054
+              ],
+              "range": [
+                0.011114065656566252,
+                0.004498370248367967,
+                0.0008415401095267505
+              ]
+            },
+            "first_last_median_shift_m": [
+              -0.002082511028637546,
+              0.0002139012658549655,
+              -0.00015300729264122737
+            ]
+          }
+        }
+      }
+    },
+    {
+      "phase": "C",
+      "marked_at_utc": "2026-12-07T06:01:34.505Z",
+      "captured_samples": 30,
+      "valid_frames_since_previous_mark": 616,
+      "invalid_frames_since_previous_mark": 0,
+      "first_frame_timestamp_ns": 1796623293453835091,
+      "last_frame_timestamp_ns": 1796623294419968635,
+      "sampling_time_window": {
+        "first_frame_timestamp_ns": 1796623293453835091,
+        "last_frame_timestamp_ns": 1796623294419968635,
+        "start_utc": "2026-12-07T06:01:33.453Z",
+        "end_utc": "2026-12-07T06:01:34.419Z",
+        "duration_s": 0.966133544,
+        "maximum_inter_frame_gap_ms": 34.62496
+      },
+      "stability_assessment": {
+        "status": "STABLE_READY",
+        "stable": true,
+        "reasons": [],
+        "consecutive_valid_frames": 30,
+        "required_consecutive_frames": 30,
+        "time_window": {
+          "first_frame_timestamp_ns": 1796623293453835091,
+          "last_frame_timestamp_ns": 1796623294419968635,
+          "start_utc": "2026-12-07T06:01:33.453Z",
+          "end_utc": "2026-12-07T06:01:34.419Z",
+          "duration_s": 0.966133544,
+          "maximum_inter_frame_gap_ms": 34.62496
+        },
+        "metrics": {
+          "center_pixel": {
+            "statistics": {
+              "labels": [
+                "u",
+                "v"
+              ],
+              "mean": [
+                317.3,
+                147.96666666666667
+              ],
+              "median": [
+                317.0,
+                148.0
+              ],
+              "std_population": [
+                0.458257569495584,
+                0.17950549357115014
+              ],
+              "minimum": [
+                317.0,
+                147.0
+              ],
+              "maximum": [
+                318.0,
+                148.0
+              ],
+              "range": [
+                1.0,
+                1.0
+              ]
+            },
+            "first_last_median_shift": [
+              0.0,
+              0.0
+            ]
+          },
+          "depth": {
+            "statistics": {
+              "mean": 1.1929333333333332,
+              "median": 1.193,
+              "std_population": 0.001504068556357129,
+              "minimum": 1.19,
+              "maximum": 1.196,
+              "range": 0.006000000000000005
+            },
+            "first_last_median_shift_m": 0.0009999999999998899
+          },
+          "camera_xyz": {
+            "statistics": {
+              "labels": [
+                "x",
+                "y",
+                "z"
+              ],
+              "mean": [
+                0.014498452730497983,
+                -0.19852942958870598,
+                1.1929333333333332
+              ],
+              "median": [
+                0.01336591603113787,
+                -0.19841300954957378,
+                1.193
+              ],
+              "std_population": [
+                0.0017471816885630805,
+                0.000814940273925325,
+                0.001504068556357129
+              ],
+              "minimum": [
+                0.013332333327542046,
+                -0.20273718243162653,
+                1.19
+              ],
+              "maximum": [
+                0.01721353435740225,
+                -0.19791406652472154,
+                1.196
+              ],
+              "range": [
+                0.0038812010298602036,
+                0.0048231159069049845,
+                0.006000000000000005
+              ]
+            },
+            "first_last_median_shift_m": [
+              0.0,
+              -0.00016631434161740177,
+              0.0009999999999998899
+            ]
+          },
+          "base_xyz": {
+            "statistics": {
+              "labels": [
+                "x",
+                "y",
+                "z"
+              ],
+              "mean": [
+                1.5987409511123358,
+                -0.0034090759810875143,
+                -1.1328723267027527
+              ],
+              "median": [
+                1.5988144468027017,
+                -0.00229405413869466,
+                -1.1329906232248241
+              ],
+              "std_population": [
+                0.0015485601976102218,
+                0.0017450063716621853,
+                0.0007320572398205199
+              ],
+              "minimum": [
+                1.595720385567821,
+                -0.00615884890276679,
+                -1.1331899019201739
+              ],
+              "maximum": [
+                1.6021533491854014,
+                -0.0022129747194740736,
+                -1.1289639274214047
+              ],
+              "range": [
+                0.0064329636175803895,
+                0.003945874183292716,
+                0.004225974498769158
+              ]
+            },
+            "first_last_median_shift_m": [
+              0.0009498791409854324,
+              0.0,
+              6.972024005236221e-05
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "phase_lock_rejections": [],
+  "stability_reset_events": [
+    {
+      "at_utc": "2026-12-07T06:00:58.260Z",
+      "reason": "phase_locked",
+      "discarded_samples": 30,
+      "detail": {
+        "phase": "A"
+      }
+    },
+    {
+      "at_utc": "2026-12-07T06:01:13.755Z",
+      "reason": "phase_locked",
+      "discarded_samples": 30,
+      "detail": {
+        "phase": "B"
+      }
+    },
+    {
+      "at_utc": "2026-12-07T06:01:29.151Z",
+      "reason": "movement_step_detected",
+      "discarded_samples": 30,
+      "detail": {
+        "center_step_px": 4.123105625617661,
+        "depth_step_m": 0.0040000000000000036,
+        "camera_xyz_step_m": 0.016678750116333643,
+        "base_xyz_step_m": 0.016678750116333668
+      }
+    },
+    {
+      "at_utc": "2026-12-07T06:01:34.505Z",
+      "reason": "phase_locked",
+      "discarded_samples": 30,
+      "detail": {
+        "phase": "C"
+      }
+    }
+  ],
+  "phases": {
+    "A": {
+      "marked": true,
+      "accepted_matched_samples": 30,
+      "meets_minimum_samples": true,
+      "mark": {
+        "phase": "A",
+        "marked_at_utc": "2026-12-07T06:00:58.260Z",
+        "captured_samples": 30,
+        "valid_frames_since_previous_mark": 250,
+        "invalid_frames_since_previous_mark": 0,
+        "first_frame_timestamp_ns": 1796623257186646435,
+        "last_frame_timestamp_ns": 1796623258153326703,
+        "sampling_time_window": {
+          "first_frame_timestamp_ns": 1796623257186646435,
+          "last_frame_timestamp_ns": 1796623258153326703,
+          "start_utc": "2026-12-07T06:00:57.186Z",
+          "end_utc": "2026-12-07T06:00:58.153Z",
+          "duration_s": 0.966680268,
+          "maximum_inter_frame_gap_ms": 34.21048
+        },
+        "stability_assessment": {
+          "status": "STABLE_READY",
+          "stable": true,
+          "reasons": [],
+          "consecutive_valid_frames": 30,
+          "required_consecutive_frames": 30,
+          "time_window": {
+            "first_frame_timestamp_ns": 1796623257186646435,
+            "last_frame_timestamp_ns": 1796623258153326703,
+            "start_utc": "2026-12-07T06:00:57.186Z",
+            "end_utc": "2026-12-07T06:00:58.153Z",
+            "duration_s": 0.966680268,
+            "maximum_inter_frame_gap_ms": 34.21048
+          },
+          "metrics": {
+            "center_pixel": {
+              "statistics": {
+                "labels": [
+                  "u",
+                  "v"
+                ],
+                "mean": [
+                  338.96666666666664,
+                  131.06666666666666
+                ],
+                "median": [
+                  339.0,
+                  131.0
+                ],
+                "std_population": [
+                  0.17950549357115014,
+                  0.24944382578492943
+                ],
+                "minimum": [
+                  338.0,
+                  131.0
+                ],
+                "maximum": [
+                  339.0,
+                  132.0
+                ],
+                "range": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "first_last_median_shift": [
+                0.0,
+                0.0
+              ]
+            },
+            "depth": {
+              "statistics": {
+                "mean": 1.2738000000000003,
+                "median": 1.2730000000000001,
+                "std_population": 0.0024549270186029213,
+                "minimum": 1.27,
+                "maximum": 1.281,
+                "range": 0.010999999999999899
+              },
+              "first_last_median_shift_m": 0.001000000000000112
+            },
+            "camera_xyz": {
+              "statistics": {
+                "labels": [
+                  "x",
+                  "y",
+                  "z"
+                ],
+                "mean": [
+                  0.1037530697828742,
+                  -0.28083871709043606,
+                  1.2738000000000003
+                ],
+                "median": [
+                  0.10382332693103181,
+                  -0.2809337081663214,
+                  1.2730000000000001
+                ],
+                "std_population": [
+                  0.0007965240377409335,
+                  0.0011668483661980988,
+                  0.0024549270186029213
+                ],
+                "minimum": [
+                  0.09959510463068143,
+                  -0.2826991988696447,
+                  1.27
+                ],
+                "maximum": [
+                  0.1044757908866078,
+                  -0.2766447171642261,
+                  1.281
+                ],
+                "range": [
+                  0.0048806862559263725,
+                  0.006054481705418557,
+                  0.010999999999999899
+                ]
+              },
+              "first_last_median_shift_m": [
+                8.155799444700684e-05,
+                -0.00022068633791544334,
+                0.001000000000000112
+              ]
+            },
+            "base_xyz": {
+              "statistics": {
+                "labels": [
+                  "x",
+                  "y",
+                  "z"
+                ],
+                "mean": [
+                  1.6857941563775947,
+                  -0.09368042297839524,
+                  -1.0580709556259553
+                ],
+                "median": [
+                  1.6850059243280548,
+                  -0.0937371717290399,
+                  -1.057899406254801
+                ],
+                "std_population": [
+                  0.002494671874861397,
+                  0.0008143708126357562,
+                  0.0010658633755634358
+                ],
+                "minimum": [
+                  1.681960579737326,
+                  -0.0945146279831806,
+                  -1.0620732529477677
+                ],
+                "maximum": [
+                  1.6931268432366642,
+                  -0.08947827776586083,
+                  -1.0569049694848
+                ],
+                "range": [
+                  0.011166263499338136,
+                  0.005036350217319768,
+                  0.0051682834629676044
+                ]
+              },
+              "first_last_median_shift_m": [
+                0.0010151148635764162,
+                -9.71820317675759e-05,
+                0.00012430459625001333
+              ]
+            }
+          }
+        }
+      },
+      "sampling_time_window": {
+        "first_frame_timestamp_ns": 1796623257186646435,
+        "last_frame_timestamp_ns": 1796623258153326703,
+        "start_utc": "2026-12-07T06:00:57.186Z",
+        "end_utc": "2026-12-07T06:00:58.153Z",
+        "duration_s": 0.966680268,
+        "maximum_inter_frame_gap_ms": 34.21048
+      },
+      "stability_assessment_at_lock": {
+        "status": "STABLE_READY",
+        "stable": true,
+        "reasons": [],
+        "consecutive_valid_frames": 30,
+        "required_consecutive_frames": 30,
+        "time_window": {
+          "first_frame_timestamp_ns": 1796623257186646435,
+          "last_frame_timestamp_ns": 1796623258153326703,
+          "start_utc": "2026-12-07T06:00:57.186Z",
+          "end_utc": "2026-12-07T06:00:58.153Z",
+          "duration_s": 0.966680268,
+          "maximum_inter_frame_gap_ms": 34.21048
+        },
+        "metrics": {
+          "center_pixel": {
+            "statistics": {
+              "labels": [
+                "u",
+                "v"
+              ],
+              "mean": [
+                338.96666666666664,
+                131.06666666666666
+              ],
+              "median": [
+                339.0,
+                131.0
+              ],
+              "std_population": [
+                0.17950549357115014,
+                0.24944382578492943
+              ],
+              "minimum": [
+                338.0,
+                131.0
+              ],
+              "maximum": [
+                339.0,
+                132.0
+              ],
+              "range": [
+                1.0,
+                1.0
+              ]
+            },
+            "first_last_median_shift": [
+              0.0,
+              0.0
+            ]
+          },
+          "depth": {
+            "statistics": {
+              "mean": 1.2738000000000003,
+              "median": 1.2730000000000001,
+              "std_population": 0.0024549270186029213,
+              "minimum": 1.27,
+              "maximum": 1.281,
+              "range": 0.010999999999999899
+            },
+            "first_last_median_shift_m": 0.001000000000000112
+          },
+          "camera_xyz": {
+            "statistics": {
+              "labels": [
+                "x",
+                "y",
+                "z"
+              ],
+              "mean": [
+                0.1037530697828742,
+                -0.28083871709043606,
+                1.2738000000000003
+              ],
+              "median": [
+                0.10382332693103181,
+                -0.2809337081663214,
+                1.2730000000000001
+              ],
+              "std_population": [
+                0.0007965240377409335,
+                0.0011668483661980988,
+                0.0024549270186029213
+              ],
+              "minimum": [
+                0.09959510463068143,
+                -0.2826991988696447,
+                1.27
+              ],
+              "maximum": [
+                0.1044757908866078,
+                -0.2766447171642261,
+                1.281
+              ],
+              "range": [
+                0.0048806862559263725,
+                0.006054481705418557,
+                0.010999999999999899
+              ]
+            },
+            "first_last_median_shift_m": [
+              8.155799444700684e-05,
+              -0.00022068633791544334,
+              0.001000000000000112
+            ]
+          },
+          "base_xyz": {
+            "statistics": {
+              "labels": [
+                "x",
+                "y",
+                "z"
+              ],
+              "mean": [
+                1.6857941563775947,
+                -0.09368042297839524,
+                -1.0580709556259553
+              ],
+              "median": [
+                1.6850059243280548,
+                -0.0937371717290399,
+                -1.057899406254801
+              ],
+              "std_population": [
+                0.002494671874861397,
+                0.0008143708126357562,
+                0.0010658633755634358
+              ],
+              "minimum": [
+                1.681960579737326,
+                -0.0945146279831806,
+                -1.0620732529477677
+              ],
+              "maximum": [
+                1.6931268432366642,
+                -0.08947827776586083,
+                -1.0569049694848
+              ],
+              "range": [
+                0.011166263499338136,
+                0.005036350217319768,
+                0.0051682834629676044
+              ]
+            },
+            "first_last_median_shift_m": [
+              0.0010151148635764162,
+              -9.71820317675759e-05,
+              0.00012430459625001333
+            ]
+          }
+        }
+      },
+      "statistics": {
+        "confidence": {
+          "mean": 0.9026429494222005,
+          "median": 0.9030926823616028,
+          "std_population": 0.0021586580929466794,
+          "minimum": 0.8975666165351868,
+          "maximum": 0.9060094952583313,
+          "range": 0.008442878723144531
+        },
+        "center_rgb_px": {
+          "labels": [
+            "u",
+            "v"
+          ],
+          "mean": [
+            338.96666666666664,
+            131.06666666666666
+          ],
+          "median": [
+            339.0,
+            131.0
+          ],
+          "std_population": [
+            0.17950549357115014,
+            0.24944382578492943
+          ],
+          "minimum": [
+            338.0,
+            131.0
+          ],
+          "maximum": [
+            339.0,
+            132.0
+          ],
+          "range": [
+            1.0,
+            1.0
+          ]
+        },
+        "scaled_depth_pixel": {
+          "labels": [
+            "u",
+            "v"
+          ],
+          "mean": [
+            338.96666666666664,
+            131.06666666666666
+          ],
+          "median": [
+            339.0,
+            131.0
+          ],
+          "std_population": [
+            0.17950549357115014,
+            0.24944382578492943
+          ],
+          "minimum": [
+            338.0,
+            131.0
+          ],
+          "maximum": [
+            339.0,
+            132.0
+          ],
+          "range": [
+            1.0,
+            1.0
+          ]
+        },
+        "registered_depth_pixel": {
+          "labels": [
+            "u",
+            "v"
+          ],
+          "mean": [
+            343.96666666666664,
+            132.06666666666666
+          ],
+          "median": [
+            344.0,
+            132.0
+          ],
+          "std_population": [
+            0.17950549357115014,
+            0.24944382578492943
+          ],
+          "minimum": [
+            343.0,
+            132.0
+          ],
+          "maximum": [
+            344.0,
+            133.0
+          ],
+          "range": [
+            1.0,
+            1.0
+          ]
+        },
+        "depth_pixel_delta_registered_minus_scaled": {
+          "labels": [
+            "du",
+            "dv"
+          ],
+          "mean": [
+            5.0,
+            1.0
+          ],
+          "median": [
+            5.0,
+            1.0
+          ],
+          "std_population": [
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            5.0,
+            1.0
+          ],
+          "maximum": [
+            5.0,
+            1.0
+          ],
+          "range": [
+            0.0,
+            0.0
+          ]
+        },
+        "registration_residual_px": {
+          "mean": 0.5327583417064938,
+          "median": 0.5333068541141734,
+          "std_population": 0.00896453061780112,
+          "minimum": 0.5008571314023545,
+          "maximum": 0.5511459790021128,
+          "range": 0.05028884759975827
+        },
+        "legacy_depth_m": {
+          "mean": 1.2793666666666668,
+          "median": 1.2790000000000001,
+          "std_population": 0.004370227555733071,
+          "minimum": 1.272,
+          "maximum": 1.29,
+          "range": 0.018000000000000016
+        },
+        "registered_depth_m": {
+          "mean": 1.2738000000000003,
+          "median": 1.2730000000000001,
+          "std_population": 0.0024549270186029213,
+          "minimum": 1.27,
+          "maximum": 1.281,
+          "range": 0.010999999999999899
+        },
+        "legacy_depth_valid_ratio": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std_population": 0.0,
+          "minimum": 1.0,
+          "maximum": 1.0,
+          "range": 0.0
+        },
+        "legacy_depth_mad_m": {
+          "mean": 0.016699999999999982,
+          "median": 0.016999999999999904,
+          "std_population": 0.0020840665376453873,
+          "minimum": 0.0129999999999999,
+          "maximum": 0.02200000000000002,
+          "range": 0.009000000000000119
+        },
+        "registered_depth_valid_ratio": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std_population": 0.0,
+          "minimum": 1.0,
+          "maximum": 1.0,
+          "range": 0.0
+        },
+        "registered_depth_mad_m": {
+          "mean": 0.005933333333333331,
+          "median": 0.005999999999999894,
+          "std_population": 0.0017499206331208633,
+          "minimum": 0.0030000000000001137,
+          "maximum": 0.010000000000000009,
+          "range": 0.006999999999999895
+        },
+        "legacy_camera_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.08374764002732708,
+            -0.2861587503988018,
+            1.2793666666666668
+          ],
+          "median": [
+            0.08385920923149542,
+            -0.28634851932705757,
+            1.2790000000000001
+          ],
+          "std_population": [
+            0.0008639553003399463,
+            0.0015884605912170136,
+            0.004370227555733071
+          ],
+          "minimum": [
+            0.07933194095150604,
+            -0.2888112509240846,
+            1.272
+          ],
+          "maximum": [
+            0.08458043777062478,
+            -0.2809337081663214,
+            1.29
+          ],
+          "range": [
+            0.0052484968191187364,
+            0.0078775427577632,
+            0.018000000000000016
+          ]
+        },
+        "registered_camera_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.1037530697828742,
+            -0.28083871709043606,
+            1.2738000000000003
+          ],
+          "median": [
+            0.10382332693103181,
+            -0.2809337081663214,
+            1.2730000000000001
+          ],
+          "std_population": [
+            0.0007965240377409335,
+            0.0011668483661980988,
+            0.0024549270186029213
+          ],
+          "minimum": [
+            0.09959510463068143,
+            -0.2826991988696447,
+            1.27
+          ],
+          "maximum": [
+            0.1044757908866078,
+            -0.2766447171642261,
+            1.281
+          ],
+          "range": [
+            0.0048806862559263725,
+            0.006054481705418557,
+            0.010999999999999899
+          ]
+        },
+        "legacy_base_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            1.6921648400538805,
+            -0.07374995152700575,
+            -1.0534127962141184
+          ],
+          "median": [
+            1.6918163137387072,
+            -0.07385478501267645,
+            -1.0531881994069094
+          ],
+          "std_population": [
+            0.00446213939115127,
+            0.0009059724302716918,
+            0.001279468916874089
+          ],
+          "minimum": [
+            1.684771725151299,
+            -0.07474777464282621,
+            -1.0580053549317403
+          ],
+          "maximum": [
+            1.7029887669976398,
+            -0.0692187910855425,
+            -1.051786744726208
+          ],
+          "range": [
+            0.018217041846340765,
+            0.0055289835572837065,
+            0.006218610205532382
+          ]
+        },
+        "registered_base_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            1.6857941563775947,
+            -0.09368042297839524,
+            -1.0580709556259553
+          ],
+          "median": [
+            1.6850059243280548,
+            -0.0937371717290399,
+            -1.057899406254801
+          ],
+          "std_population": [
+            0.002494671874861397,
+            0.0008143708126357562,
+            0.0010658633755634358
+          ],
+          "minimum": [
+            1.681960579737326,
+            -0.0945146279831806,
+            -1.0620732529477677
+          ],
+          "maximum": [
+            1.6931268432366642,
+            -0.08947827776586083,
+            -1.0569049694848
+          ],
+          "range": [
+            0.011166263499338136,
+            0.005036350217319768,
+            0.0051682834629676044
+          ]
+        },
+        "sync_delta_ms": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std_population": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "range": 0.0
+        },
+        "tf_age_ms": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std_population": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "range": 0.0
+        },
+        "bridge_tf_translation_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.328757407363662,
+            0.0,
+            -1.3478737268575633
+          ],
+          "median": [
+            0.328757407363662,
+            -0.0,
+            -1.3478737268575633
+          ],
+          "std_population": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            0.328757407363662,
+            -0.0,
+            -1.3478737268575633
+          ],
+          "maximum": [
+            0.328757407363662,
+            -0.0,
+            -1.3478737268575633
+          ],
+          "range": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_tf_rotation_xyzw": {
+          "labels": [
+            "x",
+            "y",
+            "z",
+            "w"
+          ],
+          "mean": [
+            0.0,
+            -0.17357756858038048,
+            0.0,
+            0.9848202006893051
+          ],
+          "median": [
+            -0.0,
+            -0.17357756858038048,
+            -0.0,
+            0.9848202006893052
+          ],
+          "std_population": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            -0.0,
+            -0.17357756858038048,
+            -0.0,
+            0.9848202006893052
+          ],
+          "maximum": [
+            -0.0,
+            -0.17357756858038048,
+            -0.0,
+            0.9848202006893052
+          ],
+          "range": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "composed_tf_translation_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.3927647029955359,
+            0.02997555471109951,
+            -1.2161391572811968
+          ],
+          "median": [
+            0.3927647029955359,
+            0.02997555471109951,
+            -1.2161391572811968
+          ],
+          "std_population": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            0.3927647029955359,
+            0.02997555471109951,
+            -1.2161391572811968
+          ],
+          "maximum": [
+            0.3927647029955359,
+            0.02997555471109951,
+            -1.2161391572811968
+          ],
+          "range": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "B": {
+      "marked": true,
+      "accepted_matched_samples": 30,
+      "meets_minimum_samples": true,
+      "mark": {
+        "phase": "B",
+        "marked_at_utc": "2026-12-07T06:01:13.755Z",
+        "captured_samples": 30,
+        "valid_frames_since_previous_mark": 459,
+        "invalid_frames_since_previous_mark": 0,
+        "first_frame_timestamp_ns": 1796623272653538115,
+        "last_frame_timestamp_ns": 1796623273686640951,
+        "sampling_time_window": {
+          "first_frame_timestamp_ns": 1796623272653538115,
+          "last_frame_timestamp_ns": 1796623273686640951,
+          "start_utc": "2026-12-07T06:01:12.653Z",
+          "end_utc": "2026-12-07T06:01:13.686Z",
+          "duration_s": 1.033102836,
+          "maximum_inter_frame_gap_ms": 66.77254
+        },
+        "stability_assessment": {
+          "status": "STABLE_READY",
+          "stable": true,
+          "reasons": [],
+          "consecutive_valid_frames": 30,
+          "required_consecutive_frames": 30,
+          "time_window": {
+            "first_frame_timestamp_ns": 1796623272653538115,
+            "last_frame_timestamp_ns": 1796623273686640951,
+            "start_utc": "2026-12-07T06:01:12.653Z",
+            "end_utc": "2026-12-07T06:01:13.686Z",
+            "duration_s": 1.033102836,
+            "maximum_inter_frame_gap_ms": 66.77254
+          },
+          "metrics": {
+            "center_pixel": {
+              "statistics": {
+                "labels": [
+                  "u",
+                  "v"
+                ],
+                "mean": [
+                  342.06666666666666,
+                  146.0
+                ],
+                "median": [
+                  342.0,
+                  146.0
+                ],
+                "std_population": [
+                  0.24944382578492943,
+                  0.0
+                ],
+                "minimum": [
+                  342.0,
+                  146.0
+                ],
+                "maximum": [
+                  343.0,
+                  146.0
+                ],
+                "range": [
+                  1.0,
+                  0.0
+                ]
+              },
+              "first_last_median_shift": [
+                0.0,
+                0.0
+              ]
+            },
+            "depth": {
+              "statistics": {
+                "mean": 1.2059,
+                "median": 1.206,
+                "std_population": 0.0028676354952004235,
+                "minimum": 1.2,
+                "maximum": 1.211,
+                "range": 0.01100000000000012
+              },
+              "first_last_median_shift_m": -0.0020000000000000018
+            },
+            "camera_xyz": {
+              "statistics": {
+                "labels": [
+                  "x",
+                  "y",
+                  "z"
+                ],
+                "mean": [
+                  0.1101784004865723,
+                  -0.20827225165476296,
+                  1.2059
+                ],
+                "median": [
+                  0.10997615798269525,
+                  -0.20828952275946938,
+                  1.206
+                ],
+                "std_population": [
+                  0.000974896479435742,
+                  0.0004952723289746384,
+                  0.0028676354952004235
+                ],
+                "minimum": [
+                  0.1093836631406832,
+                  -0.2091530779947906,
+                  1.2
+                ],
+                "maximum": [
+                  0.11378779484082123,
+                  -0.20725325647708395,
+                  1.211
+                ],
+                "range": [
+                  0.0044041317001380365,
+                  0.0018998215177066513,
+                  0.01100000000000012
+                ]
+              },
+              "first_last_median_shift_m": [
+                -0.00018230610523445323,
+                0.0003454220941284669,
+                -0.0020000000000000018
+              ]
+            },
+            "base_xyz": {
+              "statistics": {
+                "labels": [
+                  "x",
+                  "y",
+                  "z"
+                ],
+                "mean": [
+                  1.6110487158822655,
+                  -0.09925311143960575,
+                  -1.1239197169014277
+                ],
+                "median": [
+                  1.6111538675493091,
+                  -0.09906038391592291,
+                  -1.1239134041206085
+                ],
+                "std_population": [
+                  0.0028987025411816147,
+                  0.0009841768756818975,
+                  0.00021902194848398007
+                ],
+                "minimum": [
+                  1.6050916499184549,
+                  -0.1028635750502621,
+                  -1.1243724259985322
+                ],
+                "maximum": [
+                  1.6162057155750211,
+                  -0.09836520480189413,
+                  -1.1235308858890054
+                ],
+                "range": [
+                  0.011114065656566252,
+                  0.004498370248367967,
+                  0.0008415401095267505
+                ]
+              },
+              "first_last_median_shift_m": [
+                -0.002082511028637546,
+                0.0002139012658549655,
+                -0.00015300729264122737
+              ]
+            }
+          }
+        }
+      },
+      "sampling_time_window": {
+        "first_frame_timestamp_ns": 1796623272653538115,
+        "last_frame_timestamp_ns": 1796623273686640951,
+        "start_utc": "2026-12-07T06:01:12.653Z",
+        "end_utc": "2026-12-07T06:01:13.686Z",
+        "duration_s": 1.033102836,
+        "maximum_inter_frame_gap_ms": 66.77254
+      },
+      "stability_assessment_at_lock": {
+        "status": "STABLE_READY",
+        "stable": true,
+        "reasons": [],
+        "consecutive_valid_frames": 30,
+        "required_consecutive_frames": 30,
+        "time_window": {
+          "first_frame_timestamp_ns": 1796623272653538115,
+          "last_frame_timestamp_ns": 1796623273686640951,
+          "start_utc": "2026-12-07T06:01:12.653Z",
+          "end_utc": "2026-12-07T06:01:13.686Z",
+          "duration_s": 1.033102836,
+          "maximum_inter_frame_gap_ms": 66.77254
+        },
+        "metrics": {
+          "center_pixel": {
+            "statistics": {
+              "labels": [
+                "u",
+                "v"
+              ],
+              "mean": [
+                342.06666666666666,
+                146.0
+              ],
+              "median": [
+                342.0,
+                146.0
+              ],
+              "std_population": [
+                0.24944382578492943,
+                0.0
+              ],
+              "minimum": [
+                342.0,
+                146.0
+              ],
+              "maximum": [
+                343.0,
+                146.0
+              ],
+              "range": [
+                1.0,
+                0.0
+              ]
+            },
+            "first_last_median_shift": [
+              0.0,
+              0.0
+            ]
+          },
+          "depth": {
+            "statistics": {
+              "mean": 1.2059,
+              "median": 1.206,
+              "std_population": 0.0028676354952004235,
+              "minimum": 1.2,
+              "maximum": 1.211,
+              "range": 0.01100000000000012
+            },
+            "first_last_median_shift_m": -0.0020000000000000018
+          },
+          "camera_xyz": {
+            "statistics": {
+              "labels": [
+                "x",
+                "y",
+                "z"
+              ],
+              "mean": [
+                0.1101784004865723,
+                -0.20827225165476296,
+                1.2059
+              ],
+              "median": [
+                0.10997615798269525,
+                -0.20828952275946938,
+                1.206
+              ],
+              "std_population": [
+                0.000974896479435742,
+                0.0004952723289746384,
+                0.0028676354952004235
+              ],
+              "minimum": [
+                0.1093836631406832,
+                -0.2091530779947906,
+                1.2
+              ],
+              "maximum": [
+                0.11378779484082123,
+                -0.20725325647708395,
+                1.211
+              ],
+              "range": [
+                0.0044041317001380365,
+                0.0018998215177066513,
+                0.01100000000000012
+              ]
+            },
+            "first_last_median_shift_m": [
+              -0.00018230610523445323,
+              0.0003454220941284669,
+              -0.0020000000000000018
+            ]
+          },
+          "base_xyz": {
+            "statistics": {
+              "labels": [
+                "x",
+                "y",
+                "z"
+              ],
+              "mean": [
+                1.6110487158822655,
+                -0.09925311143960575,
+                -1.1239197169014277
+              ],
+              "median": [
+                1.6111538675493091,
+                -0.09906038391592291,
+                -1.1239134041206085
+              ],
+              "std_population": [
+                0.0028987025411816147,
+                0.0009841768756818975,
+                0.00021902194848398007
+              ],
+              "minimum": [
+                1.6050916499184549,
+                -0.1028635750502621,
+                -1.1243724259985322
+              ],
+              "maximum": [
+                1.6162057155750211,
+                -0.09836520480189413,
+                -1.1235308858890054
+              ],
+              "range": [
+                0.011114065656566252,
+                0.004498370248367967,
+                0.0008415401095267505
+              ]
+            },
+            "first_last_median_shift_m": [
+              -0.002082511028637546,
+              0.0002139012658549655,
+              -0.00015300729264122737
+            ]
+          }
+        }
+      },
+      "statistics": {
+        "confidence": {
+          "mean": 0.9269659260908762,
+          "median": 0.9272775053977966,
+          "std_population": 0.0021113637199474252,
+          "minimum": 0.922420859336853,
+          "maximum": 0.9304295778274536,
+          "range": 0.008008718490600586
+        },
+        "center_rgb_px": {
+          "labels": [
+            "u",
+            "v"
+          ],
+          "mean": [
+            342.06666666666666,
+            146.0
+          ],
+          "median": [
+            342.0,
+            146.0
+          ],
+          "std_population": [
+            0.24944382578492943,
+            0.0
+          ],
+          "minimum": [
+            342.0,
+            146.0
+          ],
+          "maximum": [
+            343.0,
+            146.0
+          ],
+          "range": [
+            1.0,
+            0.0
+          ]
+        },
+        "scaled_depth_pixel": {
+          "labels": [
+            "u",
+            "v"
+          ],
+          "mean": [
+            342.06666666666666,
+            146.0
+          ],
+          "median": [
+            342.0,
+            146.0
+          ],
+          "std_population": [
+            0.24944382578492943,
+            0.0
+          ],
+          "minimum": [
+            342.0,
+            146.0
+          ],
+          "maximum": [
+            343.0,
+            146.0
+          ],
+          "range": [
+            1.0,
+            0.0
+          ]
+        },
+        "registered_depth_pixel": {
+          "labels": [
+            "u",
+            "v"
+          ],
+          "mean": [
+            347.06666666666666,
+            147.0
+          ],
+          "median": [
+            347.0,
+            147.0
+          ],
+          "std_population": [
+            0.24944382578492943,
+            0.0
+          ],
+          "minimum": [
+            347.0,
+            147.0
+          ],
+          "maximum": [
+            348.0,
+            147.0
+          ],
+          "range": [
+            1.0,
+            0.0
+          ]
+        },
+        "depth_pixel_delta_registered_minus_scaled": {
+          "labels": [
+            "du",
+            "dv"
+          ],
+          "mean": [
+            5.0,
+            1.0
+          ],
+          "median": [
+            5.0,
+            1.0
+          ],
+          "std_population": [
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            5.0,
+            1.0
+          ],
+          "maximum": [
+            5.0,
+            1.0
+          ],
+          "range": [
+            0.0,
+            0.0
+          ]
+        },
+        "registration_residual_px": {
+          "mean": 0.35732224010602104,
+          "median": 0.35675404154232127,
+          "std_population": 0.018177267411125273,
+          "minimum": 0.31944614369604385,
+          "maximum": 0.39467537448150875,
+          "range": 0.0752292307854649
+        },
+        "legacy_depth_m": {
+          "mean": 1.2089666666666665,
+          "median": 1.209,
+          "std_population": 0.0011396880664852472,
+          "minimum": 1.205,
+          "maximum": 1.211,
+          "range": 0.006000000000000005
+        },
+        "registered_depth_m": {
+          "mean": 1.2059,
+          "median": 1.206,
+          "std_population": 0.0028676354952004235,
+          "minimum": 1.2,
+          "maximum": 1.211,
+          "range": 0.01100000000000012
+        },
+        "legacy_depth_valid_ratio": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std_population": 0.0,
+          "minimum": 1.0,
+          "maximum": 1.0,
+          "range": 0.0
+        },
+        "legacy_depth_mad_m": {
+          "mean": 0.014566666666666712,
+          "median": 0.014000000000000012,
+          "std_population": 0.0008825468196582404,
+          "minimum": 0.013000000000000123,
+          "maximum": 0.016999999999999904,
+          "range": 0.0039999999999997815
+        },
+        "registered_depth_valid_ratio": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std_population": 0.0,
+          "minimum": 1.0,
+          "maximum": 1.0,
+          "range": 0.0
+        },
+        "registered_depth_mad_m": {
+          "mean": 0.008900000000000003,
+          "median": 0.008999999999999897,
+          "std_population": 0.001135781669160049,
+          "minimum": 0.006000000000000005,
+          "maximum": 0.01200000000000001,
+          "range": 0.006000000000000005
+        },
+        "legacy_camera_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.09112538686617849,
+            -0.2126686006966074,
+            1.2089666666666665
+          ],
+          "median": [
+            0.09086999840121407,
+            -0.21267446434326698,
+            1.209
+          ],
+          "std_population": [
+            0.0009793625654838907,
+            0.00020048184372056585,
+            0.0011396880664852472
+          ],
+          "minimum": [
+            0.09056935324521337,
+            -0.21302628314284228,
+            1.205
+          ],
+          "maximum": [
+            0.0948151664855425,
+            -0.21197082674411638,
+            1.211
+          ],
+          "range": [
+            0.004245813240329133,
+            0.0010554563987258958,
+            0.006000000000000005
+          ]
+        },
+        "registered_camera_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.1101784004865723,
+            -0.20827225165476296,
+            1.2059
+          ],
+          "median": [
+            0.10997615798269525,
+            -0.20828952275946938,
+            1.206
+          ],
+          "std_population": [
+            0.000974896479435742,
+            0.0004952723289746384,
+            0.0028676354952004235
+          ],
+          "minimum": [
+            0.1093836631406832,
+            -0.2091530779947906,
+            1.2
+          ],
+          "maximum": [
+            0.11378779484082123,
+            -0.20725325647708395,
+            1.211
+          ],
+          "range": [
+            0.0044041317001380365,
+            0.0018998215177066513,
+            0.01100000000000012
+          ]
+        },
+        "legacy_base_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            1.6148278186973417,
+            -0.08023718815621493,
+            -1.1199369162593718
+          ],
+          "median": [
+            1.6148656465235869,
+            -0.07998236253223266,
+            -1.119935605372741
+          ],
+          "std_population": [
+            0.0011503165327970022,
+            0.0009831758237474563,
+            9.148807132157317e-05
+          ],
+          "minimum": [
+            1.6108219160925663,
+            -0.08394277005651542,
+            -1.1202540212410967
+          ],
+          "maximum": [
+            1.6168875117390973,
+            -0.0796185646257204,
+            -1.1197763974385633
+          ],
+          "range": [
+            0.006065595646530975,
+            0.004324205430795022,
+            0.0004776238025334667
+          ]
+        },
+        "registered_base_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            1.6110487158822655,
+            -0.09925311143960575,
+            -1.1239197169014277
+          ],
+          "median": [
+            1.6111538675493091,
+            -0.09906038391592291,
+            -1.1239134041206085
+          ],
+          "std_population": [
+            0.0028987025411816147,
+            0.0009841768756818975,
+            0.00021902194848398007
+          ],
+          "minimum": [
+            1.6050916499184549,
+            -0.1028635750502621,
+            -1.1243724259985322
+          ],
+          "maximum": [
+            1.6162057155750211,
+            -0.09836520480189413,
+            -1.1235308858890054
+          ],
+          "range": [
+            0.011114065656566252,
+            0.004498370248367967,
+            0.0008415401095267505
+          ]
+        },
+        "sync_delta_ms": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std_population": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "range": 0.0
+        },
+        "tf_age_ms": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std_population": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "range": 0.0
+        },
+        "bridge_tf_translation_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.3286282005133954,
+            0.0,
+            -1.3479052349021805
+          ],
+          "median": [
+            0.3286282005133954,
+            -0.0,
+            -1.3479052349021805
+          ],
+          "std_population": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            0.3286282005133954,
+            -0.0,
+            -1.3479052349021805
+          ],
+          "maximum": [
+            0.3286282005133954,
+            -0.0,
+            -1.3479052349021805
+          ],
+          "range": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_tf_rotation_xyzw": {
+          "labels": [
+            "x",
+            "y",
+            "z",
+            "w"
+          ],
+          "mean": [
+            0.0,
+            -0.17353036661933913,
+            0.0,
+            0.9848285190128065
+          ],
+          "median": [
+            -0.0,
+            -0.17353036661933913,
+            -0.0,
+            0.9848285190128065
+          ],
+          "std_population": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            -0.0,
+            -0.17353036661933913,
+            -0.0,
+            0.9848285190128065
+          ],
+          "maximum": [
+            -0.0,
+            -0.17353036661933913,
+            -0.0,
+            0.9848285190128065
+          ],
+          "range": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "composed_tf_translation_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.39264812374762426,
+            0.02997555471109951,
+            -1.2161768015832493
+          ],
+          "median": [
+            0.39264812374762426,
+            0.02997555471109951,
+            -1.2161768015832493
+          ],
+          "std_population": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            0.39264812374762426,
+            0.02997555471109951,
+            -1.2161768015832493
+          ],
+          "maximum": [
+            0.39264812374762426,
+            0.02997555471109951,
+            -1.2161768015832493
+          ],
+          "range": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "C": {
+      "marked": true,
+      "accepted_matched_samples": 30,
+      "meets_minimum_samples": true,
+      "mark": {
+        "phase": "C",
+        "marked_at_utc": "2026-12-07T06:01:34.505Z",
+        "captured_samples": 30,
+        "valid_frames_since_previous_mark": 616,
+        "invalid_frames_since_previous_mark": 0,
+        "first_frame_timestamp_ns": 1796623293453835091,
+        "last_frame_timestamp_ns": 1796623294419968635,
+        "sampling_time_window": {
+          "first_frame_timestamp_ns": 1796623293453835091,
+          "last_frame_timestamp_ns": 1796623294419968635,
+          "start_utc": "2026-12-07T06:01:33.453Z",
+          "end_utc": "2026-12-07T06:01:34.419Z",
+          "duration_s": 0.966133544,
+          "maximum_inter_frame_gap_ms": 34.62496
+        },
+        "stability_assessment": {
+          "status": "STABLE_READY",
+          "stable": true,
+          "reasons": [],
+          "consecutive_valid_frames": 30,
+          "required_consecutive_frames": 30,
+          "time_window": {
+            "first_frame_timestamp_ns": 1796623293453835091,
+            "last_frame_timestamp_ns": 1796623294419968635,
+            "start_utc": "2026-12-07T06:01:33.453Z",
+            "end_utc": "2026-12-07T06:01:34.419Z",
+            "duration_s": 0.966133544,
+            "maximum_inter_frame_gap_ms": 34.62496
+          },
+          "metrics": {
+            "center_pixel": {
+              "statistics": {
+                "labels": [
+                  "u",
+                  "v"
+                ],
+                "mean": [
+                  317.3,
+                  147.96666666666667
+                ],
+                "median": [
+                  317.0,
+                  148.0
+                ],
+                "std_population": [
+                  0.458257569495584,
+                  0.17950549357115014
+                ],
+                "minimum": [
+                  317.0,
+                  147.0
+                ],
+                "maximum": [
+                  318.0,
+                  148.0
+                ],
+                "range": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "first_last_median_shift": [
+                0.0,
+                0.0
+              ]
+            },
+            "depth": {
+              "statistics": {
+                "mean": 1.1929333333333332,
+                "median": 1.193,
+                "std_population": 0.001504068556357129,
+                "minimum": 1.19,
+                "maximum": 1.196,
+                "range": 0.006000000000000005
+              },
+              "first_last_median_shift_m": 0.0009999999999998899
+            },
+            "camera_xyz": {
+              "statistics": {
+                "labels": [
+                  "x",
+                  "y",
+                  "z"
+                ],
+                "mean": [
+                  0.014498452730497983,
+                  -0.19852942958870598,
+                  1.1929333333333332
+                ],
+                "median": [
+                  0.01336591603113787,
+                  -0.19841300954957378,
+                  1.193
+                ],
+                "std_population": [
+                  0.0017471816885630805,
+                  0.000814940273925325,
+                  0.001504068556357129
+                ],
+                "minimum": [
+                  0.013332333327542046,
+                  -0.20273718243162653,
+                  1.19
+                ],
+                "maximum": [
+                  0.01721353435740225,
+                  -0.19791406652472154,
+                  1.196
+                ],
+                "range": [
+                  0.0038812010298602036,
+                  0.0048231159069049845,
+                  0.006000000000000005
+                ]
+              },
+              "first_last_median_shift_m": [
+                0.0,
+                -0.00016631434161740177,
+                0.0009999999999998899
+              ]
+            },
+            "base_xyz": {
+              "statistics": {
+                "labels": [
+                  "x",
+                  "y",
+                  "z"
+                ],
+                "mean": [
+                  1.5987409511123358,
+                  -0.0034090759810875143,
+                  -1.1328723267027527
+                ],
+                "median": [
+                  1.5988144468027017,
+                  -0.00229405413869466,
+                  -1.1329906232248241
+                ],
+                "std_population": [
+                  0.0015485601976102218,
+                  0.0017450063716621853,
+                  0.0007320572398205199
+                ],
+                "minimum": [
+                  1.595720385567821,
+                  -0.00615884890276679,
+                  -1.1331899019201739
+                ],
+                "maximum": [
+                  1.6021533491854014,
+                  -0.0022129747194740736,
+                  -1.1289639274214047
+                ],
+                "range": [
+                  0.0064329636175803895,
+                  0.003945874183292716,
+                  0.004225974498769158
+                ]
+              },
+              "first_last_median_shift_m": [
+                0.0009498791409854324,
+                0.0,
+                6.972024005236221e-05
+              ]
+            }
+          }
+        }
+      },
+      "sampling_time_window": {
+        "first_frame_timestamp_ns": 1796623293453835091,
+        "last_frame_timestamp_ns": 1796623294419968635,
+        "start_utc": "2026-12-07T06:01:33.453Z",
+        "end_utc": "2026-12-07T06:01:34.419Z",
+        "duration_s": 0.966133544,
+        "maximum_inter_frame_gap_ms": 34.62496
+      },
+      "stability_assessment_at_lock": {
+        "status": "STABLE_READY",
+        "stable": true,
+        "reasons": [],
+        "consecutive_valid_frames": 30,
+        "required_consecutive_frames": 30,
+        "time_window": {
+          "first_frame_timestamp_ns": 1796623293453835091,
+          "last_frame_timestamp_ns": 1796623294419968635,
+          "start_utc": "2026-12-07T06:01:33.453Z",
+          "end_utc": "2026-12-07T06:01:34.419Z",
+          "duration_s": 0.966133544,
+          "maximum_inter_frame_gap_ms": 34.62496
+        },
+        "metrics": {
+          "center_pixel": {
+            "statistics": {
+              "labels": [
+                "u",
+                "v"
+              ],
+              "mean": [
+                317.3,
+                147.96666666666667
+              ],
+              "median": [
+                317.0,
+                148.0
+              ],
+              "std_population": [
+                0.458257569495584,
+                0.17950549357115014
+              ],
+              "minimum": [
+                317.0,
+                147.0
+              ],
+              "maximum": [
+                318.0,
+                148.0
+              ],
+              "range": [
+                1.0,
+                1.0
+              ]
+            },
+            "first_last_median_shift": [
+              0.0,
+              0.0
+            ]
+          },
+          "depth": {
+            "statistics": {
+              "mean": 1.1929333333333332,
+              "median": 1.193,
+              "std_population": 0.001504068556357129,
+              "minimum": 1.19,
+              "maximum": 1.196,
+              "range": 0.006000000000000005
+            },
+            "first_last_median_shift_m": 0.0009999999999998899
+          },
+          "camera_xyz": {
+            "statistics": {
+              "labels": [
+                "x",
+                "y",
+                "z"
+              ],
+              "mean": [
+                0.014498452730497983,
+                -0.19852942958870598,
+                1.1929333333333332
+              ],
+              "median": [
+                0.01336591603113787,
+                -0.19841300954957378,
+                1.193
+              ],
+              "std_population": [
+                0.0017471816885630805,
+                0.000814940273925325,
+                0.001504068556357129
+              ],
+              "minimum": [
+                0.013332333327542046,
+                -0.20273718243162653,
+                1.19
+              ],
+              "maximum": [
+                0.01721353435740225,
+                -0.19791406652472154,
+                1.196
+              ],
+              "range": [
+                0.0038812010298602036,
+                0.0048231159069049845,
+                0.006000000000000005
+              ]
+            },
+            "first_last_median_shift_m": [
+              0.0,
+              -0.00016631434161740177,
+              0.0009999999999998899
+            ]
+          },
+          "base_xyz": {
+            "statistics": {
+              "labels": [
+                "x",
+                "y",
+                "z"
+              ],
+              "mean": [
+                1.5987409511123358,
+                -0.0034090759810875143,
+                -1.1328723267027527
+              ],
+              "median": [
+                1.5988144468027017,
+                -0.00229405413869466,
+                -1.1329906232248241
+              ],
+              "std_population": [
+                0.0015485601976102218,
+                0.0017450063716621853,
+                0.0007320572398205199
+              ],
+              "minimum": [
+                1.595720385567821,
+                -0.00615884890276679,
+                -1.1331899019201739
+              ],
+              "maximum": [
+                1.6021533491854014,
+                -0.0022129747194740736,
+                -1.1289639274214047
+              ],
+              "range": [
+                0.0064329636175803895,
+                0.003945874183292716,
+                0.004225974498769158
+              ]
+            },
+            "first_last_median_shift_m": [
+              0.0009498791409854324,
+              0.0,
+              6.972024005236221e-05
+            ]
+          }
+        }
+      },
+      "statistics": {
+        "confidence": {
+          "mean": 0.9242087046305338,
+          "median": 0.9244409203529358,
+          "std_population": 0.0022797218546335703,
+          "minimum": 0.918295681476593,
+          "maximum": 0.9281538128852844,
+          "range": 0.009858131408691406
+        },
+        "center_rgb_px": {
+          "labels": [
+            "u",
+            "v"
+          ],
+          "mean": [
+            317.3,
+            147.96666666666667
+          ],
+          "median": [
+            317.0,
+            148.0
+          ],
+          "std_population": [
+            0.458257569495584,
+            0.17950549357115014
+          ],
+          "minimum": [
+            317.0,
+            147.0
+          ],
+          "maximum": [
+            318.0,
+            148.0
+          ],
+          "range": [
+            1.0,
+            1.0
+          ]
+        },
+        "scaled_depth_pixel": {
+          "labels": [
+            "u",
+            "v"
+          ],
+          "mean": [
+            317.3,
+            147.96666666666667
+          ],
+          "median": [
+            317.0,
+            148.0
+          ],
+          "std_population": [
+            0.458257569495584,
+            0.17950549357115014
+          ],
+          "minimum": [
+            317.0,
+            147.0
+          ],
+          "maximum": [
+            318.0,
+            148.0
+          ],
+          "range": [
+            1.0,
+            1.0
+          ]
+        },
+        "registered_depth_pixel": {
+          "labels": [
+            "u",
+            "v"
+          ],
+          "mean": [
+            322.3,
+            148.96666666666667
+          ],
+          "median": [
+            322.0,
+            149.0
+          ],
+          "std_population": [
+            0.458257569495584,
+            0.17950549357115014
+          ],
+          "minimum": [
+            322.0,
+            148.0
+          ],
+          "maximum": [
+            323.0,
+            149.0
+          ],
+          "range": [
+            1.0,
+            1.0
+          ]
+        },
+        "depth_pixel_delta_registered_minus_scaled": {
+          "labels": [
+            "du",
+            "dv"
+          ],
+          "mean": [
+            5.0,
+            1.0
+          ],
+          "median": [
+            5.0,
+            1.0
+          ],
+          "std_population": [
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            5.0,
+            1.0
+          ],
+          "maximum": [
+            5.0,
+            1.0
+          ],
+          "range": [
+            0.0,
+            0.0
+          ]
+        },
+        "registration_residual_px": {
+          "mean": 0.34393675797592754,
+          "median": 0.34985404000643355,
+          "std_population": 0.013131198726057693,
+          "minimum": 0.31675458761136993,
+          "maximum": 0.35773397989723593,
+          "range": 0.040979392285866
+        },
+        "legacy_depth_m": {
+          "mean": 1.1961333333333333,
+          "median": 1.196,
+          "std_population": 0.0017074997966487566,
+          "minimum": 1.194,
+          "maximum": 1.203,
+          "range": 0.009000000000000119
+        },
+        "registered_depth_m": {
+          "mean": 1.1929333333333332,
+          "median": 1.193,
+          "std_population": 0.001504068556357129,
+          "minimum": 1.19,
+          "maximum": 1.196,
+          "range": 0.006000000000000005
+        },
+        "legacy_depth_valid_ratio": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std_population": 0.0,
+          "minimum": 1.0,
+          "maximum": 1.0,
+          "range": 0.0
+        },
+        "legacy_depth_mad_m": {
+          "mean": 0.014733333333333347,
+          "median": 0.014000000000000012,
+          "std_population": 0.0016918103387266,
+          "minimum": 0.01200000000000001,
+          "maximum": 0.018000000000000016,
+          "range": 0.006000000000000005
+        },
+        "registered_depth_valid_ratio": {
+          "mean": 1.0,
+          "median": 1.0,
+          "std_population": 0.0,
+          "minimum": 1.0,
+          "maximum": 1.0,
+          "range": 0.0
+        },
+        "registered_depth_mad_m": {
+          "mean": 0.005266666666666664,
+          "median": 0.00550000000000006,
+          "std_population": 0.001412641340027793,
+          "minimum": 0.0029999999999998916,
+          "maximum": 0.008000000000000007,
+          "range": 0.0050000000000001155
+        },
+        "legacy_camera_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            -0.004590808887427836,
+            -0.2028880380684141,
+            1.1961333333333333
+          ],
+          "median": [
+            -0.005735446021258191,
+            -0.20273718243162653,
+            1.196
+          ],
+          "std_population": [
+            0.001753180866326106,
+            0.0009270233167108411,
+            0.0017074997966487566
+          ],
+          "minimum": [
+            -0.0057570349021412205,
+            -0.20777138961827668,
+            1.194
+          ],
+          "maximum": [
+            -0.0019094165758768383,
+            -0.20239815704294487,
+            1.203
+          ],
+          "range": [
+            0.0038476183262643824,
+            0.0053732325753318155,
+            0.009000000000000119
+          ]
+        },
+        "registered_camera_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.014498452730497983,
+            -0.19852942958870598,
+            1.1929333333333332
+          ],
+          "median": [
+            0.01336591603113787,
+            -0.19841300954957378,
+            1.193
+          ],
+          "std_population": [
+            0.0017471816885630805,
+            0.000814940273925325,
+            0.001504068556357129
+          ],
+          "minimum": [
+            0.013332333327542046,
+            -0.20273718243162653,
+            1.19
+          ],
+          "maximum": [
+            0.01721353435740225,
+            -0.19791406652472154,
+            1.196
+          ],
+          "range": [
+            0.0038812010298602036,
+            0.0048231159069049845,
+            0.006000000000000005
+          ]
+        },
+        "legacy_base_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            1.6026497138999647,
+            0.015640760548208687,
+            -1.1289400654354744
+          ],
+          "median": [
+            1.6025209068707256,
+            0.01678927584927468,
+            -1.12908341084182
+          ],
+          "std_population": [
+            0.001777440980433888,
+            0.001752102060156883,
+            0.0007870278693929033
+          ],
+          "minimum": [
+            1.600436551063346,
+            0.012879053141083511,
+            -1.1292091713609005
+          ],
+          "maximum": [
+            1.6099096852901675,
+            0.016800301166048782,
+            -1.124723798293687
+          ],
+          "range": [
+            0.0094731342268215,
+            0.003921248024965272,
+            0.004485373067213416
+          ]
+        },
+        "registered_base_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            1.5987409511123358,
+            -0.0034090759810875143,
+            -1.1328723267027527
+          ],
+          "median": [
+            1.5988144468027017,
+            -0.00229405413869466,
+            -1.1329906232248241
+          ],
+          "std_population": [
+            0.0015485601976102218,
+            0.0017450063716621853,
+            0.0007320572398205199
+          ],
+          "minimum": [
+            1.595720385567821,
+            -0.00615884890276679,
+            -1.1331899019201739
+          ],
+          "maximum": [
+            1.6021533491854014,
+            -0.0022129747194740736,
+            -1.1289639274214047
+          ],
+          "range": [
+            0.0064329636175803895,
+            0.003945874183292716,
+            0.004225974498769158
+          ]
+        },
+        "sync_delta_ms": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std_population": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "range": 0.0
+        },
+        "tf_age_ms": {
+          "mean": 0.0,
+          "median": 0.0,
+          "std_population": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "range": 0.0
+        },
+        "bridge_tf_translation_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.3286282005133954,
+            0.0,
+            -1.3479052349021805
+          ],
+          "median": [
+            0.3286282005133954,
+            -0.0,
+            -1.3479052349021805
+          ],
+          "std_population": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            0.3286282005133954,
+            -0.0,
+            -1.3479052349021805
+          ],
+          "maximum": [
+            0.3286282005133954,
+            -0.0,
+            -1.3479052349021805
+          ],
+          "range": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_tf_rotation_xyzw": {
+          "labels": [
+            "x",
+            "y",
+            "z",
+            "w"
+          ],
+          "mean": [
+            0.0,
+            -0.17353036661933913,
+            0.0,
+            0.9848285190128065
+          ],
+          "median": [
+            -0.0,
+            -0.17353036661933913,
+            -0.0,
+            0.9848285190128065
+          ],
+          "std_population": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            -0.0,
+            -0.17353036661933913,
+            -0.0,
+            0.9848285190128065
+          ],
+          "maximum": [
+            -0.0,
+            -0.17353036661933913,
+            -0.0,
+            0.9848285190128065
+          ],
+          "range": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "composed_tf_translation_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.39264812374762426,
+            0.02997555471109951,
+            -1.2161768015832493
+          ],
+          "median": [
+            0.39264812374762426,
+            0.02997555471109951,
+            -1.2161768015832493
+          ],
+          "std_population": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum": [
+            0.39264812374762426,
+            0.02997555471109951,
+            -1.2161768015832493
+          ],
+          "maximum": [
+            0.39264812374762426,
+            0.02997555471109951,
+            -1.2161768015832493
+          ],
+          "range": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "method_comparison": {
+    "A_to_B": {
+      "legacy_scaled_pixel": {
+        "available": true,
+        "method": "legacy",
+        "from_phase": "A",
+        "to_phase": "B",
+        "expected_motion": "76 mm toward image bottom",
+        "camera_vector_mm": [
+          7.37774683885141,
+          73.49014970219439,
+          -70.40000000000023
+        ],
+        "base_vector_mm": [
+          -77.33702135653874,
+          -6.487236629209178,
+          -66.52412004525333
+        ],
+        "camera_magnitude_mm": 102.03623499359999,
+        "base_magnitude_mm": 102.21818653830813,
+        "rigid_transform_magnitude_delta_mm": 0.18195154470815322,
+        "camera_scale_error": {
+          "expected_mm": 76.0,
+          "measured_mm": 102.03623499359999,
+          "scale_ratio": 1.3425820393894736,
+          "signed_error_mm": 26.03623499359999,
+          "absolute_error_mm": 26.03623499359999,
+          "signed_error_percent": 34.258203938947354,
+          "absolute_error_percent": 34.258203938947354
+        },
+        "base_scale_error": {
+          "expected_mm": 76.0,
+          "measured_mm": 102.21818653830813,
+          "scale_ratio": 1.3449761386619492,
+          "signed_error_mm": 26.21818653830813,
+          "absolute_error_mm": 26.21818653830813,
+          "signed_error_percent": 34.49761386619491,
+          "absolute_error_percent": 34.49761386619491
+        }
+      },
+      "registered_depth_to_color": {
+        "available": true,
+        "method": "registered",
+        "from_phase": "A",
+        "to_phase": "B",
+        "expected_motion": "76 mm toward image bottom",
+        "camera_vector_mm": [
+          6.425330703698107,
+          72.56646543567311,
+          -67.90000000000029
+        ],
+        "base_vector_mm": [
+          -74.74544049532916,
+          -5.5726884612105065,
+          -65.84876127547234
+        ],
+        "camera_magnitude_mm": 99.5870813935154,
+        "base_magnitude_mm": 99.76971029847009,
+        "rigid_transform_magnitude_delta_mm": 0.18262890495468476,
+        "camera_scale_error": {
+          "expected_mm": 76.0,
+          "measured_mm": 99.5870813935154,
+          "scale_ratio": 1.3103563341252027,
+          "signed_error_mm": 23.587081393515405,
+          "absolute_error_mm": 23.587081393515405,
+          "signed_error_percent": 31.03563341252027,
+          "absolute_error_percent": 31.03563341252027
+        },
+        "base_scale_error": {
+          "expected_mm": 76.0,
+          "measured_mm": 99.76971029847009,
+          "scale_ratio": 1.312759346032501,
+          "signed_error_mm": 23.769710298470088,
+          "absolute_error_mm": 23.769710298470088,
+          "signed_error_percent": 31.275934603250118,
+          "absolute_error_percent": 31.275934603250118
+        }
+      }
+    },
+    "B_to_C": {
+      "legacy_scaled_pixel": {
+        "available": true,
+        "method": "legacy",
+        "from_phase": "B",
+        "to_phase": "C",
+        "expected_motion": "76 mm toward image left",
+        "camera_vector_mm": [
+          -95.71619575360633,
+          9.780562628193296,
+          -12.833333333333252
+        ],
+        "base_vector_mm": [
+          -12.17810479737702,
+          95.87794870442362,
+          -9.003149176102676
+        ],
+        "camera_magnitude_mm": 97.06669861137311,
+        "base_magnitude_mm": 97.0666986113731,
+        "rigid_transform_magnitude_delta_mm": 1.3877787807814457e-14,
+        "camera_scale_error": {
+          "expected_mm": 76.0,
+          "measured_mm": 97.06669861137311,
+          "scale_ratio": 1.277193402781225,
+          "signed_error_mm": 21.066698611373113,
+          "absolute_error_mm": 21.066698611373113,
+          "signed_error_percent": 27.719340278122516,
+          "absolute_error_percent": 27.719340278122516
+        },
+        "base_scale_error": {
+          "expected_mm": 76.0,
+          "measured_mm": 97.0666986113731,
+          "scale_ratio": 1.277193402781225,
+          "signed_error_mm": 21.0666986113731,
+          "absolute_error_mm": 21.0666986113731,
+          "signed_error_percent": 27.719340278122502,
+          "absolute_error_percent": 27.719340278122502
+        }
+      },
+      "registered_depth_to_color": {
+        "available": true,
+        "method": "registered",
+        "from_phase": "B",
+        "to_phase": "C",
+        "expected_motion": "76 mm toward image left",
+        "camera_vector_mm": [
+          -95.67994775607433,
+          9.742822066056977,
+          -12.966666666666793
+        ],
+        "base_vector_mm": [
+          -12.307764769929674,
+          95.84403545851823,
+          -8.952609801325062
+        ],
+        "camera_magnitude_mm": 97.04488357899353,
+        "base_magnitude_mm": 97.0448835789935,
+        "rigid_transform_magnitude_delta_mm": 2.7755575615628914e-14,
+        "camera_scale_error": {
+          "expected_mm": 76.0,
+          "measured_mm": 97.04488357899353,
+          "scale_ratio": 1.2769063628814938,
+          "signed_error_mm": 21.044883578993534,
+          "absolute_error_mm": 21.044883578993534,
+          "signed_error_percent": 27.69063628814939,
+          "absolute_error_percent": 27.69063628814939
+        },
+        "base_scale_error": {
+          "expected_mm": 76.0,
+          "measured_mm": 97.0448835789935,
+          "scale_ratio": 1.2769063628814934,
+          "signed_error_mm": 21.044883578993506,
+          "absolute_error_mm": 21.044883578993506,
+          "signed_error_percent": 27.69063628814935,
+          "absolute_error_percent": 27.69063628814935
+        }
+      }
+    }
+  },
+  "diagnostic_evidence": [
+    "B_to_C/legacy_scaled_pixel: camera and base displacement magnitudes agree within 0.000000 mm; rigid TF is not the source of scale change.",
+    "B_to_C/registered_depth_to_color: camera and base displacement magnitudes agree within 0.000000 mm; rigid TF is not the source of scale change."
+  ],
+  "interpretation_notes": [
+    "legacy_scaled_pixel reproduces v2 proportional RGB-to-depth pixel scaling.",
+    "registered_depth_to_color searches HeadDepth points and reprojects them with kHeadDepthToHeadColor into HeadColor.",
+    "A rigid transform preserves displacement magnitude; matching camera/base magnitudes localize scale error upstream of Camera-to-Base TF.",
+    "A/B/C can lock only when the entire contiguous window is STABLE_READY; movement and invalid frames are excluded.",
+    "PHASE_NOT_STABLE attempts are retained in phase_lock_rejections and never become phase data.",
+    "This report is diagnostic evidence only and cannot authorize robot motion or mark base XYZ authoritative."
+  ]
+}
