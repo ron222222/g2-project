@@ -1,0 +1,38 @@
+{
+  "program": "92_g2_right_o10_product_prepare_contract_v5.py",
+  "contract": "G2_RIGHT_O10_PRODUCT_PREPARE_READ_ONLY_V5",
+  "checks": {
+    "joint_order": false,
+    "vectors": false,
+    "live_source": false,
+    "fresh_state": false,
+    "enabled": false,
+    "error_free": false,
+    "collision_free": false,
+    "motion_idle": false,
+    "operator_clearance_confirmed": false,
+    "thumb_mcp_prepare": false,
+    "thumb_abad_baseline_drift": false,
+    "target_contract_approved": false,
+    "four_pip_pose_match": false
+  },
+  "status": "HARD_BLOCKED",
+  "verification": "READ_ONLY_CONTRACT_EVALUATION",
+  "may_issue_motion": false,
+  "may_start_arm_approach": false,
+  "missing": [
+    "joint_order",
+    "vectors",
+    "live_source",
+    "fresh_state",
+    "enabled",
+    "error_free",
+    "collision_free",
+    "motion_idle",
+    "operator_clearance_confirmed",
+    "thumb_mcp_prepare",
+    "thumb_abad_baseline_drift",
+    "target_contract_approved",
+    "four_pip_pose_match"
+  ]
+}

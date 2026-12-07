@@ -1,0 +1,350 @@
+{
+  "program": "203_g2_tray_camera_to_base_v3",
+  "stage": 203,
+  "mode": "probe",
+  "created_at_utc": "2026-12-07T03:38:29.024747Z",
+  "safety_boundary": "READ_ONLY_CAMERA_AND_TF_QUERY; NO_ROBOT_ARM_O10_BASE_HEAD_MOTION",
+  "gdk_target_version": "4.1.5",
+  "gdk_runtime": {
+    "python_executable": "/usr/bin/python3.10",
+    "python_version": "3.10.12",
+    "python_no_user_site": "1",
+    "python_path": "/home/isaac-workstation/.cache/agibot/app/gdk/lib:/home/isaac-workstation/.local/lib/python3.10/site-packages",
+    "ld_library_path": "/home/isaac-workstation/.local/lib/python3.10/site-packages/cv2/../../lib64:/home/isaac-workstation/.cache/agibot/app/lib:/home/isaac-workstation/.cache/agibot/app/gdk/build_dep/cpp/x86_64/lib",
+    "locator_ip": "10.42.1.11",
+    "aorta_discovery_uri": "http://10.42.1.101:2379",
+    "aorta_dispatcher_thread_num": "6",
+    "gdk_module_file": "/home/isaac-workstation/.cache/agibot/app/gdk/lib/agibot_gdk/__init__.py",
+    "expected_gdk_module_file": "/home/isaac-workstation/.cache/agibot/app/gdk/lib/agibot_gdk/__init__.py",
+    "bootstrap_marker": "1"
+  },
+  "sdk_evidence": {
+    "camera_intrinsic_api": "Camera.get_camera_intrinsic(CameraType)",
+    "sensor_extrinsic_api": "TF.get_tf_from_sensor(SensorExtrinsicType)",
+    "live_tf_api": "TF.lookup_transform[_latest](target, source)",
+    "primary_enum": "kHeadRGBDToHeadLink3",
+    "bridge_frame": "head_link3"
+  },
+  "camera_intrinsics": {
+    "kHeadDepth": {
+      "available": true,
+      "camera_type": "kHeadDepth",
+      "intrinsic_fx_fy_cx_cy": [
+        312.66094970703125,
+        312.66094970703125,
+        318.5,
+        201.0
+      ],
+      "distortion": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "kHeadColor": {
+      "available": true,
+      "camera_type": "kHeadColor",
+      "intrinsic_fx_fy_cx_cy": [
+        305.39959716796875,
+        305.43890380859375,
+        319.7518005371094,
+        198.2154541015625
+      ],
+      "distortion": [
+        -0.02986832708120346,
+        0.03359176591038704,
+        -0.00018379176617600024,
+        -9.040781878866255e-05,
+        -0.011995755136013031,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "live_tf": {
+    "frame_count": 87,
+    "all_frames": [
+      "arm_base_link",
+      "arm_l_end_link",
+      "arm_l_link1",
+      "arm_l_link2",
+      "arm_l_link3",
+      "arm_l_link4",
+      "arm_l_link5",
+      "arm_l_link6",
+      "arm_l_link7",
+      "arm_r_end_link",
+      "arm_r_link1",
+      "arm_r_link2",
+      "arm_r_link3",
+      "arm_r_link4",
+      "arm_r_link5",
+      "arm_r_link6",
+      "arm_r_link7",
+      "base_link",
+      "body_link1",
+      "body_link2",
+      "body_link3",
+      "body_link4",
+      "body_link5",
+      "chassis_link",
+      "chassis_lwheel_front_link1",
+      "chassis_lwheel_front_link2",
+      "chassis_lwheel_rear_link1",
+      "chassis_lwheel_rear_link2",
+      "chassis_rwheel_front_link1",
+      "chassis_rwheel_front_link2",
+      "chassis_rwheel_rear_link1",
+      "chassis_rwheel_rear_link2",
+      "hand_l_base_link",
+      "hand_l_camera_link",
+      "hand_l_index_abad_link",
+      "hand_l_index_dip_link",
+      "hand_l_index_pip_link",
+      "hand_l_index_tip",
+      "hand_l_middle_abad_link",
+      "hand_l_middle_dip_link",
+      "hand_l_middle_pip_link",
+      "hand_l_middle_tip",
+      "hand_l_pinky_abad_link",
+      "hand_l_pinky_dip_link",
+      "hand_l_pinky_pip_link",
+      "hand_l_pinky_tip",
+      "hand_l_ring_abad_link",
+      "hand_l_ring_dip_link",
+      "hand_l_ring_pip_link",
+      "hand_l_ring_tip",
+      "hand_l_thumb_abad_link",
+      "hand_l_thumb_dip_link",
+      "hand_l_thumb_mcp_link",
+      "hand_l_thumb_pip_link",
+      "hand_l_thumb_roll_link",
+      "hand_l_thumb_tip",
+      "hand_r_base_link",
+      "hand_r_camera_link",
+      "hand_r_index_abad_link",
+      "hand_r_index_dip_link",
+      "hand_r_index_pip_link",
+      "hand_r_index_tip",
+      "hand_r_middle_abad_link",
+      "hand_r_middle_dip_link",
+      "hand_r_middle_pip_link",
+      "hand_r_middle_tip",
+      "hand_r_pinky_abad_link",
+      "hand_r_pinky_dip_link",
+      "hand_r_pinky_pip_link",
+      "hand_r_pinky_tip",
+      "hand_r_ring_abad_link",
+      "hand_r_ring_dip_link",
+      "hand_r_ring_pip_link",
+      "hand_r_ring_tip",
+      "hand_r_thumb_abad_link",
+      "hand_r_thumb_dip_link",
+      "hand_r_thumb_mcp_link",
+      "hand_r_thumb_pip_link",
+      "hand_r_thumb_roll_link",
+      "hand_r_thumb_tip",
+      "head_base_link",
+      "head_link1",
+      "head_link2",
+      "head_link3",
+      "left_tool0_body",
+      "odom",
+      "right_tool0_body"
+    ],
+    "related_frames": [
+      "arm_base_link",
+      "base_link",
+      "hand_l_base_link",
+      "hand_l_camera_link",
+      "hand_r_base_link",
+      "hand_r_camera_link",
+      "head_base_link",
+      "head_link1",
+      "head_link2",
+      "head_link3"
+    ],
+    "bridge_to_target_latest": {
+      "available": true,
+      "source_frame": "head_link3",
+      "target_frame": "base_link",
+      "timestamp_ns": 1796614709003987735,
+      "translation_m": [
+        0.3286282005133954,
+        -0.0,
+        -1.3479052349021805
+      ],
+      "rotation_xyzw": [
+        -0.0,
+        -0.17353036661933913,
+        -0.0,
+        0.9848285190128065
+      ],
+      "raw_quaternion_norm": 1.0
+    }
+  },
+  "sensor_extrinsics": {
+    "kHeadRGBDToHeadLink3": {
+      "available": true,
+      "enum": "kHeadRGBDToHeadLink3",
+      "translation_m": [
+        0.10518844689262008,
+        0.02997555471109951,
+        0.10191330313504277
+      ],
+      "rotation_xyzw": [
+        0.5959568332871479,
+        -0.5999809008289229,
+        0.38295992334981055,
+        -0.37175269818358575
+      ],
+      "raw_quaternion_norm": 1.0
+    },
+    "kHeadDepthToHeadColor": {
+      "available": true,
+      "enum": "kHeadDepthToHeadColor",
+      "translation_m": [
+        -0.02380638313293457,
+        -0.0003015312254428864,
+        0.00011423567682504654
+      ],
+      "rotation_xyzw": [
+        -0.00042882018182050993,
+        -0.0009958432348193044,
+        0.007045611525157044,
+        0.9999745915610756
+      ],
+      "raw_quaternion_norm": 0.9999999999999999
+    },
+    "kHeadLeftStereoToHeadLink3": {
+      "available": true,
+      "enum": "kHeadLeftStereoToHeadLink3",
+      "translation_m": [
+        0.08917932757941613,
+        0.0325732275092057,
+        -0.04586885143065311
+      ],
+      "rotation_xyzw": [
+        0.5537996124141734,
+        -0.5670718912249376,
+        0.42742413308866667,
+        -0.4347919846614998
+      ],
+      "raw_quaternion_norm": 0.9999999999999999
+    },
+    "kHeadRightStereoToHeadLink3": {
+      "available": true,
+      "enum": "kHeadRightStereoToHeadLink3",
+      "translation_m": [
+        0.08822514282395422,
+        -0.025972363916334656,
+        -0.045858414360095745
+      ],
+      "rotation_xyzw": [
+        0.5491234341696754,
+        -0.5721203758911718,
+        0.42771255652292467,
+        -0.4338245019918429
+      ],
+      "raw_quaternion_norm": 1.0
+    },
+    "kHeadLeftFisheyeToHeadLink3": {
+      "available": true,
+      "enum": "kHeadLeftFisheyeToHeadLink3",
+      "translation_m": [
+        0.05898619645220632,
+        0.08364849764539314,
+        0.012236278369243125
+      ],
+      "rotation_xyzw": [
+        -0.7577948645167542,
+        0.08502309880359454,
+        -0.06955818732388659,
+        0.6431793486719577
+      ],
+      "raw_quaternion_norm": 1.0
+    },
+    "kHeadRightFisheyeToHeadLink3": {
+      "available": true,
+      "enum": "kHeadRightFisheyeToHeadLink3",
+      "translation_m": [
+        0.04349770015875293,
+        -0.08737229294342852,
+        0.014533233070735063
+      ],
+      "rotation_xyzw": [
+        -0.0753891822346863,
+        0.7629337564112539,
+        -0.6392964988393478,
+        0.059569632380523055
+      ],
+      "raw_quaternion_norm": 1.0
+    },
+    "kHeadBackFisheyeToHeadLink3": {
+      "available": true,
+      "enum": "kHeadBackFisheyeToHeadLink3",
+      "translation_m": [
+        -0.09105906945563902,
+        0.0043191126449104444,
+        0.08597772348544597
+      ],
+      "rotation_xyzw": [
+        0.5428615361948305,
+        0.5421312479454713,
+        -0.4497651787688771,
+        -0.45728147402696606
+      ],
+      "raw_quaternion_norm": 1.0
+    }
+  },
+  "resolution": {
+    "status": "SDK_CHAIN_RESOLVED_REQUIRES_EXPLICIT_ACCEPTANCE",
+    "conversion_ready": true,
+    "accepted_for_live": false,
+    "camera_data_frame": "kHeadDepth_optical_candidate",
+    "sensor_extrinsic_type": "kHeadRGBDToHeadLink3",
+    "bridge_frame": "head_link3",
+    "target_frame": "base_link",
+    "sensor_translation": [
+      0.10518844689262008,
+      0.02997555471109951,
+      0.10191330313504277
+    ],
+    "sensor_rotation_xyzw": [
+      0.5959568332871479,
+      -0.5999809008289229,
+      0.38295992334981055,
+      -0.37175269818358575
+    ],
+    "sensor_quaternion_norm": 1.0,
+    "related_live_frames": [
+      "arm_base_link",
+      "base_link",
+      "hand_l_base_link",
+      "hand_l_camera_link",
+      "hand_r_base_link",
+      "hand_r_camera_link",
+      "head_base_link",
+      "head_link1",
+      "head_link2",
+      "head_link3"
+    ],
+    "warnings": [
+      "The SDK enum names the source HeadRGBD, not explicitly HeadDepth optical.",
+      "Base XYZ remains a calibration candidate until a physical target check passes."
+    ]
+  },
+  "decision": {
+    "candidate_chain": "kHeadDepth optical candidate -> SensorExtrinsicType.kHeadRGBDToHeadLink3 -> head_link3 -> live TF -> base_link",
+    "conversion_ready": true,
+    "accepted_for_live": false,
+    "authoritative_base_xyz": false,
+    "required_next_validation": "Place a measured target at a known location and verify axis signs, scale, and base_link XYZ before enabling downstream motion."
+  }
+}
