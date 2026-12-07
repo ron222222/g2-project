@@ -1,0 +1,762 @@
+{
+  "program": "203_g2_tray_camera_to_base_v2",
+  "stage": 203,
+  "mode": "live_physical_validation",
+  "created_at_utc": "2026-12-07T02:30:14.644Z",
+  "session_started_at_utc": "2026-12-07T02:29:41.608Z",
+  "session_ended_at_utc": "2026-12-07T02:30:14.643Z",
+  "stop_reason": "operator_q_or_escape",
+  "status": "COMPLETE",
+  "authoritative_base_xyz": false,
+  "safety_boundary": "READ_ONLY_CAMERA_AND_TF_QUERY; NO_ROBOT_ARM_O10_BASE_HEAD_MOTION",
+  "gdk_target_version": "4.1.5",
+  "gdk_runtime": {
+    "python_executable": "/usr/bin/python3.10",
+    "python_version": "3.10.12",
+    "python_no_user_site": "1",
+    "python_path": "/home/isaac-workstation/.cache/agibot/app/gdk/lib:/home/isaac-workstation/.local/lib/python3.10/site-packages",
+    "ld_library_path": "/home/isaac-workstation/.local/lib/python3.10/site-packages/cv2/../../lib64:/home/isaac-workstation/.cache/agibot/app/lib:/home/isaac-workstation/.cache/agibot/app/gdk/build_dep/cpp/x86_64/lib",
+    "locator_ip": "10.42.1.11",
+    "aorta_discovery_uri": "http://10.42.1.101:2379",
+    "aorta_dispatcher_thread_num": "6",
+    "gdk_module_file": "/home/isaac-workstation/.cache/agibot/app/gdk/lib/agibot_gdk/__init__.py",
+    "expected_gdk_module_file": "/home/isaac-workstation/.cache/agibot/app/gdk/lib/agibot_gdk/__init__.py",
+    "bootstrap_marker": "1"
+  },
+  "head_angle_prerequisite_deg": 23.99,
+  "model_path": "/home/isaac-workstation/g2-project/dual_arm_grasping_blue_basin/src/vision/201_yolo_detection/models/tray/best.pt",
+  "instructions": {
+    "A": "Hold the initial position stationary for 8-10 s, then press A to snapshot the recent stable window.",
+    "B": "Move 50 mm toward image bottom, hold stationary for 8-10 s, then press B.",
+    "C": "Move 50 mm toward image left, hold stationary for 8-10 s, then press C.",
+    "stop": "Press Q or ESC after C has collected enough samples."
+  },
+  "configuration": {
+    "expected_distance_mm": 50.0,
+    "minimum_phase_samples": 20,
+    "phase_window_samples": 30,
+    "standard_deviation": "population standard deviation (ddof=0)",
+    "tf_query_mode": "frame",
+    "target_frame": "base_link",
+    "confidence_threshold": 0.5
+  },
+  "calibration_chain": {
+    "status": "SDK_CHAIN_ACCEPTED_FOR_PROVISIONAL_LIVE",
+    "conversion_ready": true,
+    "accepted_for_live": true,
+    "camera_data_frame": "kHeadDepth_optical_candidate",
+    "sensor_extrinsic_type": "kHeadRGBDToHeadLink3",
+    "bridge_frame": "head_link3",
+    "target_frame": "base_link",
+    "sensor_translation": [
+      0.10518844689262008,
+      0.02997555471109951,
+      0.10191330313504277
+    ],
+    "sensor_rotation_xyzw": [
+      0.5959568332871479,
+      -0.5999809008289229,
+      0.38295992334981055,
+      -0.37175269818358575
+    ],
+    "sensor_quaternion_norm": 1.0,
+    "related_live_frames": [
+      "arm_base_link",
+      "base_link",
+      "hand_l_base_link",
+      "hand_l_camera_link",
+      "hand_r_base_link",
+      "hand_r_camera_link",
+      "head_base_link",
+      "head_link1",
+      "head_link2",
+      "head_link3"
+    ],
+    "warnings": [
+      "The SDK enum names the source HeadRGBD, not explicitly HeadDepth optical.",
+      "Base XYZ remains a calibration candidate until a physical target check passes."
+    ]
+  },
+  "phase_marks": [
+    {
+      "phase": "A",
+      "marked_at_utc": "2026-12-07T02:29:48.901Z",
+      "monotonic_s": 8041.571840507,
+      "captured_samples": 30,
+      "window_capacity_samples": 30,
+      "first_frame_timestamp_ns": 1796610587853792763,
+      "last_frame_timestamp_ns": 1796610588820647903
+    },
+    {
+      "phase": "B",
+      "marked_at_utc": "2026-12-07T02:29:59.300Z",
+      "monotonic_s": 8051.970347168,
+      "captured_samples": 30,
+      "window_capacity_samples": 30,
+      "first_frame_timestamp_ns": 1796610598253782931,
+      "last_frame_timestamp_ns": 1796610599220525435
+    },
+    {
+      "phase": "C",
+      "marked_at_utc": "2026-12-07T02:30:09.586Z",
+      "monotonic_s": 8062.257083769,
+      "captured_samples": 30,
+      "window_capacity_samples": 30,
+      "first_frame_timestamp_ns": 1796610608520521391,
+      "last_frame_timestamp_ns": 1796610609487145795
+    }
+  ],
+  "phases": {
+    "A": {
+      "marked": true,
+      "marked_at_utc": "2026-12-07T02:29:48.901Z",
+      "observed_frames": 122,
+      "valid_frames_observed": 122,
+      "accepted_samples": 30,
+      "rejected_frames": 0,
+      "acceptance_ratio": 1.0,
+      "meets_minimum_samples": true,
+      "first_frame_timestamp_ns": 1796610587853792763,
+      "last_frame_timestamp_ns": 1796610588820647903,
+      "statistics": {
+        "confidence": {
+          "mean": 0.929877781867981,
+          "std_population": 0.0024984988797052744,
+          "minimum": 0.9237957000732422,
+          "maximum": 0.9345871210098267
+        },
+        "center_rgb_px": {
+          "labels": [
+            "u",
+            "v"
+          ],
+          "mean": [
+            339.03333333333336,
+            135.63333333333333
+          ],
+          "std_population": [
+            0.31446603773522014,
+            0.4818944098266987
+          ],
+          "minimum": [
+            338.0,
+            135.0
+          ],
+          "maximum": [
+            340.0,
+            136.0
+          ]
+        },
+        "depth_m": {
+          "mean": 1.2627,
+          "std_population": 0.004204362813395943,
+          "minimum": 1.2530000000000001,
+          "maximum": 1.27
+        },
+        "camera_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.08292438403632088,
+            -0.26399182056689424,
+            1.2627
+          ],
+          "std_population": [
+            0.0012534309694811354,
+            0.002647222010494551,
+            0.004204362813395943
+          ],
+          "minimum": [
+            0.07895773368286685,
+            -0.26808592527637626,
+            1.2530000000000001
+          ],
+          "maximum": [
+            0.08698719819499215,
+            -0.2604898375582732,
+            1.27
+          ]
+        },
+        "base_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            1.6735682615914753,
+            -0.07273362361326775,
+            -1.073724884460559
+          ],
+          "std_population": [
+            0.0044024392848346795,
+            0.0012574511116582698,
+            0.0023006271492576618
+          ],
+          "minimum": [
+            1.6635910559420748,
+            -0.07682259604827064,
+            -1.0762865322913695
+          ],
+          "maximum": [
+            1.681220320798074,
+            -0.06880994065673224,
+            -1.0703463891416272
+          ]
+        },
+        "sync_delta_ms": {
+          "mean": 0.0,
+          "std_population": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "tf_age_ms": {
+          "mean": 0.0,
+          "std_population": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        }
+      }
+    },
+    "B": {
+      "marked": true,
+      "marked_at_utc": "2026-12-07T02:29:59.300Z",
+      "observed_frames": 310,
+      "valid_frames_observed": 310,
+      "accepted_samples": 30,
+      "rejected_frames": 0,
+      "acceptance_ratio": 1.0,
+      "meets_minimum_samples": true,
+      "first_frame_timestamp_ns": 1796610598253782931,
+      "last_frame_timestamp_ns": 1796610599220525435,
+      "statistics": {
+        "confidence": {
+          "mean": 0.9370820124944051,
+          "std_population": 0.0014986335155108123,
+          "minimum": 0.9334099292755127,
+          "maximum": 0.9396209716796875
+        },
+        "center_rgb_px": {
+          "labels": [
+            "u",
+            "v"
+          ],
+          "mean": [
+            342.76666666666665,
+            150.0
+          ],
+          "std_population": [
+            0.42295258468165065,
+            0.0
+          ],
+          "minimum": [
+            342.0,
+            150.0
+          ],
+          "maximum": [
+            343.0,
+            150.0
+          ]
+        },
+        "depth_m": {
+          "mean": 1.1916333333333333,
+          "std_population": 0.0011100550536897926,
+          "minimum": 1.188,
+          "maximum": 1.193
+        },
+        "camera_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            0.09248671239701999,
+            -0.19437444956572172,
+            1.1916333333333333
+          ],
+          "std_population": [
+            0.0016168864305742285,
+            0.00018106772780939726,
+            0.0011100550536897926
+          ],
+          "minimum": [
+            0.0894419339102107,
+            -0.19459737475054353,
+            1.188
+          ],
+          "maximum": [
+            0.0934830525762415,
+            -0.1937817948060735,
+            1.193
+          ]
+        },
+        "base_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            1.5960173232811603,
+            -0.08138005290662553,
+            -1.1361714921151669
+          ],
+          "std_population": [
+            0.0011202688032957632,
+            0.0016182318448852157,
+            7.51862900603324e-05
+          ],
+          "minimum": [
+            1.592334719317546,
+            -0.0823979073073953,
+            -1.1364105890842002
+          ],
+          "maximum": [
+            1.5974440337943467,
+            -0.07830982519365944,
+            -1.1360751896198904
+          ]
+        },
+        "sync_delta_ms": {
+          "mean": 0.0,
+          "std_population": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "tf_age_ms": {
+          "mean": 0.0,
+          "std_population": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        }
+      }
+    },
+    "C": {
+      "marked": true,
+      "marked_at_utc": "2026-12-07T02:30:09.586Z",
+      "observed_frames": 306,
+      "valid_frames_observed": 306,
+      "accepted_samples": 30,
+      "rejected_frames": 0,
+      "acceptance_ratio": 1.0,
+      "meets_minimum_samples": true,
+      "first_frame_timestamp_ns": 1796610608520521391,
+      "last_frame_timestamp_ns": 1796610609487145795,
+      "statistics": {
+        "confidence": {
+          "mean": 0.9208573838075002,
+          "std_population": 0.003003910760874905,
+          "minimum": 0.9150050282478333,
+          "maximum": 0.9284890294075012
+        },
+        "center_rgb_px": {
+          "labels": [
+            "u",
+            "v"
+          ],
+          "mean": [
+            316.73333333333335,
+            150.0
+          ],
+          "std_population": [
+            0.4422166387140533,
+            0.0
+          ],
+          "minimum": [
+            316.0,
+            150.0
+          ],
+          "maximum": [
+            317.0,
+            150.0
+          ]
+        },
+        "depth_m": {
+          "mean": 1.1905000000000001,
+          "std_population": 0.001335415041600689,
+          "minimum": 1.188,
+          "maximum": 1.193
+        },
+        "camera_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            -0.006726935365515847,
+            -0.19418958477830853,
+            1.1905000000000001
+          ],
+          "std_population": [
+            0.0016843607087904154,
+            0.00021782754509461482,
+            0.001335415041600689
+          ],
+          "minimum": [
+            -0.009539086997575663,
+            -0.19459737475054353,
+            1.188
+          ],
+          "maximum": [
+            -0.005699464553119809,
+            -0.1937817948060735,
+            1.193
+          ]
+        },
+        "base_xyz_m": {
+          "labels": [
+            "x",
+            "y",
+            "z"
+          ],
+          "mean": [
+            1.596351633487376,
+            0.017837485072725322,
+            -1.1369162785751792
+          ],
+          "std_population": [
+            0.0013518951420351864,
+            0.001682957855297593,
+            8.88006322392374e-05
+          ],
+          "minimum": [
+            1.593807922646692,
+            0.01680557911675221,
+            -1.1370971443085869
+          ],
+          "maximum": [
+            1.5989239262091264,
+            0.020648877930696606,
+            -1.13676447590382
+          ]
+        },
+        "sync_delta_ms": {
+          "mean": 0.0,
+          "std_population": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "tf_age_ms": {
+          "mean": 0.0,
+          "std_population": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        }
+      }
+    }
+  },
+  "displacements": {
+    "A_to_B": {
+      "available": true,
+      "from_phase": "A",
+      "to_phase": "B",
+      "expected_motion": "50 mm toward image bottom",
+      "center_rgb_displacement_px": {
+        "labels": [
+          "du",
+          "dv"
+        ],
+        "vector": [
+          3.7333333333332916,
+          14.366666666666674
+        ]
+      },
+      "camera_displacement": {
+        "labels": [
+          "dx",
+          "dy",
+          "dz"
+        ],
+        "vector_m": [
+          0.009562328360699104,
+          0.06961737100117252,
+          -0.07106666666666661
+        ],
+        "vector_mm": [
+          9.562328360699105,
+          69.61737100117251,
+          -71.0666666666666
+        ],
+        "magnitude_m": 0.09994242132299892,
+        "magnitude_mm": 99.94242132299892,
+        "dominant_component": {
+          "axis": "z",
+          "signed_m": -0.07106666666666661,
+          "signed_mm": -71.0666666666666,
+          "absolute_mm": 71.0666666666666,
+          "sign": "negative"
+        }
+      },
+      "base_displacement": {
+        "labels": [
+          "dx",
+          "dy",
+          "dz"
+        ],
+        "vector_m": [
+          -0.07755093831031501,
+          -0.00864642929335778,
+          -0.062446607654607966
+        ],
+        "vector_mm": [
+          -77.550938310315,
+          -8.64642929335778,
+          -62.446607654607966
+        ],
+        "magnitude_m": 0.09994242132299909,
+        "magnitude_mm": 99.9424213229991,
+        "dominant_component": {
+          "axis": "x",
+          "signed_m": -0.07755093831031501,
+          "signed_mm": -77.550938310315,
+          "absolute_mm": 77.550938310315,
+          "sign": "negative"
+        }
+      },
+      "distance_scale_error": {
+        "method": "Phase-mean displacement versus commanded distance; both Euclidean magnitude and absolute dominant-axis component are reported",
+        "camera_xyz_magnitude": {
+          "expected_mm": 50.0,
+          "measured_mm": 99.94242132299892,
+          "scale_ratio": 1.9988484264599784,
+          "signed_error_mm": 49.942421322998925,
+          "absolute_error_mm": 49.942421322998925,
+          "signed_error_percent": 99.88484264599785,
+          "absolute_error_percent": 99.88484264599785
+        },
+        "base_xyz_magnitude": {
+          "expected_mm": 50.0,
+          "measured_mm": 99.9424213229991,
+          "scale_ratio": 1.998848426459982,
+          "signed_error_mm": 49.942421322999095,
+          "absolute_error_mm": 49.942421322999095,
+          "signed_error_percent": 99.88484264599819,
+          "absolute_error_percent": 99.88484264599819
+        },
+        "camera_xyz_dominant_axis": {
+          "axis": "z",
+          "signed_m": -0.07106666666666661,
+          "signed_mm": -71.0666666666666,
+          "absolute_mm": 71.0666666666666,
+          "sign": "negative",
+          "expected_mm": 50.0,
+          "measured_mm": 71.0666666666666,
+          "scale_ratio": 1.4213333333333322,
+          "signed_error_mm": 21.066666666666606,
+          "absolute_error_mm": 21.066666666666606,
+          "signed_error_percent": 42.13333333333321,
+          "absolute_error_percent": 42.13333333333321
+        },
+        "base_xyz_dominant_axis": {
+          "axis": "x",
+          "signed_m": -0.07755093831031501,
+          "signed_mm": -77.550938310315,
+          "absolute_mm": 77.550938310315,
+          "sign": "negative",
+          "expected_mm": 50.0,
+          "measured_mm": 77.550938310315,
+          "scale_ratio": 1.5510187662063002,
+          "signed_error_mm": 27.550938310315004,
+          "absolute_error_mm": 27.550938310315004,
+          "signed_error_percent": 55.10187662063001,
+          "absolute_error_percent": 55.10187662063001
+        }
+      }
+    },
+    "B_to_C": {
+      "available": true,
+      "from_phase": "B",
+      "to_phase": "C",
+      "expected_motion": "50 mm toward image left",
+      "center_rgb_displacement_px": {
+        "labels": [
+          "du",
+          "dv"
+        ],
+        "vector": [
+          -26.033333333333303,
+          0.0
+        ]
+      },
+      "camera_displacement": {
+        "labels": [
+          "dx",
+          "dy",
+          "dz"
+        ],
+        "vector_m": [
+          -0.09921364776253583,
+          0.000184864787413197,
+          -0.0011333333333332085
+        ],
+        "vector_mm": [
+          -99.21364776253583,
+          0.184864787413197,
+          -1.1333333333332085
+        ],
+        "magnitude_m": 0.09922029289304984,
+        "magnitude_mm": 99.22029289304984,
+        "dominant_component": {
+          "axis": "x",
+          "signed_m": -0.09921364776253583,
+          "signed_mm": -99.21364776253583,
+          "absolute_mm": 99.21364776253583,
+          "sign": "negative"
+        }
+      },
+      "base_displacement": {
+        "labels": [
+          "dx",
+          "dy",
+          "dz"
+        ],
+        "vector_m": [
+          0.00033431020621566,
+          0.09921753797935086,
+          -0.0007447864600123033
+        ],
+        "vector_mm": [
+          0.33431020621566,
+          99.21753797935087,
+          -0.7447864600123033
+        ],
+        "magnitude_m": 0.09922089655344245,
+        "magnitude_mm": 99.22089655344244,
+        "dominant_component": {
+          "axis": "y",
+          "signed_m": 0.09921753797935086,
+          "signed_mm": 99.21753797935087,
+          "absolute_mm": 99.21753797935087,
+          "sign": "positive"
+        }
+      },
+      "distance_scale_error": {
+        "method": "Phase-mean displacement versus commanded distance; both Euclidean magnitude and absolute dominant-axis component are reported",
+        "camera_xyz_magnitude": {
+          "expected_mm": 50.0,
+          "measured_mm": 99.22029289304984,
+          "scale_ratio": 1.9844058578609969,
+          "signed_error_mm": 49.220292893049844,
+          "absolute_error_mm": 49.220292893049844,
+          "signed_error_percent": 98.44058578609969,
+          "absolute_error_percent": 98.44058578609969
+        },
+        "base_xyz_magnitude": {
+          "expected_mm": 50.0,
+          "measured_mm": 99.22089655344244,
+          "scale_ratio": 1.9844179310688488,
+          "signed_error_mm": 49.220896553442444,
+          "absolute_error_mm": 49.220896553442444,
+          "signed_error_percent": 98.44179310688489,
+          "absolute_error_percent": 98.44179310688489
+        },
+        "camera_xyz_dominant_axis": {
+          "axis": "x",
+          "signed_m": -0.09921364776253583,
+          "signed_mm": -99.21364776253583,
+          "absolute_mm": 99.21364776253583,
+          "sign": "negative",
+          "expected_mm": 50.0,
+          "measured_mm": 99.21364776253583,
+          "scale_ratio": 1.9842729552507166,
+          "signed_error_mm": 49.21364776253583,
+          "absolute_error_mm": 49.21364776253583,
+          "signed_error_percent": 98.42729552507166,
+          "absolute_error_percent": 98.42729552507166
+        },
+        "base_xyz_dominant_axis": {
+          "axis": "y",
+          "signed_m": 0.09921753797935086,
+          "signed_mm": 99.21753797935087,
+          "absolute_mm": 99.21753797935087,
+          "sign": "positive",
+          "expected_mm": 50.0,
+          "measured_mm": 99.21753797935087,
+          "scale_ratio": 1.9843507595870173,
+          "signed_error_mm": 49.217537979350865,
+          "absolute_error_mm": 49.217537979350865,
+          "signed_error_percent": 98.43507595870173,
+          "absolute_error_percent": 98.43507595870173
+        }
+      }
+    },
+    "A_to_C_total": {
+      "available": true,
+      "from_phase": "A",
+      "to_phase": "C",
+      "expected_motion": "combined two-step motion",
+      "center_rgb_displacement_px": {
+        "labels": [
+          "du",
+          "dv"
+        ],
+        "vector": [
+          -22.30000000000001,
+          14.366666666666674
+        ]
+      },
+      "camera_displacement": {
+        "labels": [
+          "dx",
+          "dy",
+          "dz"
+        ],
+        "vector_m": [
+          -0.08965131940183672,
+          0.06980223578858571,
+          -0.07219999999999982
+        ],
+        "vector_mm": [
+          -89.65131940183673,
+          69.80223578858572,
+          -72.19999999999982
+        ],
+        "magnitude_m": 0.1346200252249844,
+        "magnitude_mm": 134.6200252249844,
+        "dominant_component": {
+          "axis": "x",
+          "signed_m": -0.08965131940183672,
+          "signed_mm": -89.65131940183673,
+          "absolute_mm": 89.65131940183673,
+          "sign": "negative"
+        }
+      },
+      "base_displacement": {
+        "labels": [
+          "dx",
+          "dy",
+          "dz"
+        ],
+        "vector_m": [
+          -0.07721662810409935,
+          0.09057110868599308,
+          -0.06319139411462027
+        ],
+        "vector_mm": [
+          -77.21662810409936,
+          90.57110868599308,
+          -63.191394114620266
+        ],
+        "magnitude_m": 0.1347541675590259,
+        "magnitude_mm": 134.7541675590259,
+        "dominant_component": {
+          "axis": "y",
+          "signed_m": 0.09057110868599308,
+          "signed_mm": 90.57110868599308,
+          "absolute_mm": 90.57110868599308,
+          "sign": "positive"
+        }
+      }
+    }
+  },
+  "interpretation_notes": [
+    "Phase means use accepted detected/depth-valid/TF-valid frames only.",
+    "Positive signed_error_percent means the measured distance is larger than 50 mm.",
+    "This report validates a provisional SDK frame chain and does not authorize motion."
+  ]
+}
