@@ -1,0 +1,21 @@
+{
+  "program": "93_g2_yolo_o10_live_readonly_integration_v2.py",
+  "project": "g2_product_vision_grasp_o10",
+  "timestamp_utc": "2026-12-07T06:25:46.523504+00:00",
+  "mode": "LIVE_READ_ONLY_IF_VERIFIED_PROVIDER_AVAILABLE",
+  "status": "HARD_BLOCKED",
+  "verification": "CODE_EXISTS_NOT_VALIDATED",
+  "motion_commands_sent": 0,
+  "may_issue_motion": false,
+  "may_start_arm_approach": false,
+  "blockers": [
+    "O10_PRODUCT_PREPARE_TARGET_NOT_VERIFIED",
+    "O10_GRASP_RELEASE_NOT_VERIFIED",
+    "O10_TOOL_TCP_AND_APPROACH_CLEARANCE_NOT_VERIFIED",
+    "90_TO_93_LIVE_DATA_HANDOFF_NOT_VALIDATED"
+  ],
+  "live_provider_present": false,
+  "live_capture": null,
+  "prepare_contract": null,
+  "reason": "No verified 90/92 read-only provider is installed. Do not guess GDK interfaces or execute 90.main()."
+}
