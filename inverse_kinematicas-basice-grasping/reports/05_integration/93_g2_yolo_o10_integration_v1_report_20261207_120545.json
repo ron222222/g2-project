@@ -1,0 +1,128 @@
+{
+  "program": "93_g2_yolo_o10_product_grasp_integration_v1.py",
+  "project": "g2_product_vision_grasp_o10",
+  "time_utc": "2026-12-07T04:05:45.155982+00:00",
+  "mode": "OFFLINE_INTEGRATION_AUDIT",
+  "status": "HARD_BLOCKED",
+  "verification": "STATIC_INTEGRATION_AUDIT",
+  "real_robot_connected": false,
+  "motion_commands_sent": 0,
+  "may_issue_motion": false,
+  "may_start_arm_approach": false,
+  "baseline90": {
+    "exists": true,
+    "sha256": "fa079a3da2edf92032ce3026f76b229723c4729f9bdb35437cedd3c8dccd17a5",
+    "missing_functions": [],
+    "motion_switches": {
+      "ENABLE_RIGHT_O10_GRIP_COMMANDS": false,
+      "ENABLE_REAL_MOTION": false
+    }
+  },
+  "o10_contract92": {
+    "available": true,
+    "source_sha256": "59fc90e42653c5bfe8c028695b07b4dc42633dc469f72f1c6d5dd5da5945509a",
+    "empty_input_result": {
+      "program": "92_g2_right_o10_product_prepare_contract_v5.py",
+      "contract": "G2_RIGHT_O10_PRODUCT_PREPARE_READ_ONLY_V5",
+      "checks": {
+        "joint_order": false,
+        "vectors": false,
+        "live_source": false,
+        "fresh_state": false,
+        "enabled": false,
+        "error_free": false,
+        "collision_free": false,
+        "motion_idle": false,
+        "operator_clearance_confirmed": false,
+        "thumb_mcp_prepare": false,
+        "thumb_abad_baseline_drift": false,
+        "target_contract_approved": false,
+        "four_pip_pose_match": false
+      },
+      "status": "HARD_BLOCKED",
+      "verification": "READ_ONLY_CONTRACT_EVALUATION",
+      "may_issue_motion": false,
+      "may_start_arm_approach": false,
+      "missing": [
+        "joint_order",
+        "vectors",
+        "live_source",
+        "fresh_state",
+        "enabled",
+        "error_free",
+        "collision_free",
+        "motion_idle",
+        "operator_clearance_confirmed",
+        "thumb_mcp_prepare",
+        "thumb_abad_baseline_drift",
+        "target_contract_approved",
+        "four_pip_pose_match"
+      ]
+    },
+    "fail_closed": true
+  },
+  "stages": [
+    {
+      "stage": "YOLO_DETECTION",
+      "source": "90: detect_product / detect_product_batch",
+      "execution": "BLOCKED_NOT_EXECUTED"
+    },
+    {
+      "stage": "STABLE_DEPTH_TF",
+      "source": "90: stable detection, depth, camera to base",
+      "execution": "BLOCKED_NOT_EXECUTED"
+    },
+    {
+      "stage": "TARGET_PLANNING",
+      "source": "90: product, pregrasp, grasp target calculation",
+      "execution": "BLOCKED_NOT_EXECUTED"
+    },
+    {
+      "stage": "ARM_PREGRASP",
+      "source": "90: existing arm planner, locked",
+      "execution": "BLOCKED_NOT_EXECUTED"
+    },
+    {
+      "stage": "O10_PREPARE",
+      "source": "92: evaluate_prepare, read-only contract",
+      "execution": "BLOCKED_NOT_EXECUTED"
+    },
+    {
+      "stage": "ARM_APPROACH",
+      "source": "90: existing approach, locked",
+      "execution": "BLOCKED_NOT_EXECUTED"
+    },
+    {
+      "stage": "O10_GRASP",
+      "source": "O10: product grasp pose not yet verified",
+      "execution": "BLOCKED_NOT_EXECUTED"
+    },
+    {
+      "stage": "LIFT",
+      "source": "90: lift, locked",
+      "execution": "BLOCKED_NOT_EXECUTED"
+    },
+    {
+      "stage": "TRANSFER",
+      "source": "90: waist/transfer, locked",
+      "execution": "BLOCKED_NOT_EXECUTED"
+    },
+    {
+      "stage": "O10_RELEASE",
+      "source": "O10: release pose not yet verified",
+      "execution": "BLOCKED_NOT_EXECUTED"
+    },
+    {
+      "stage": "RETURN",
+      "source": "90: waypoint return, locked",
+      "execution": "BLOCKED_NOT_EXECUTED"
+    }
+  ],
+  "blockers": [
+    "O10_PRODUCT_PREPARE_TARGET_NOT_VERIFIED",
+    "O10_GRASP_RELEASE_NOT_VERIFIED",
+    "O10_TOOL_TCP_AND_APPROACH_CLEARANCE_NOT_VERIFIED",
+    "90_TO_93_LIVE_DATA_HANDOFF_NOT_VALIDATED"
+  ],
+  "next_boundary": "Validate 90-series live vision-to-plan output and 92-series real O10 readback in a read-only integrated session before any motion."
+}
