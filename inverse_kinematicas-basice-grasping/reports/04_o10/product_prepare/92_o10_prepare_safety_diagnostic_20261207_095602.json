@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-07T09:56:02.775593+08:00",
+  "program": "92_g2_right_o10_prepare_safety_diagnostic_v1.py",
+  "source_report": "/home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/91_g2_right_o10_product_prepare_pose_contract_v1_report_20261207_093516.txt",
+  "motion_enabled": false,
+  "gdk_called": false,
+  "thumb_abad_max_reported_drift_rad": 0.015678710938,
+  "existing_hard_stop_rad": 0.015,
+  "stage_03_blocked": true,
+  "interpretation": "Thumb ABAD drift exceeds existing gate; mechanical cause not proven.",
+  "verification": "READ_ONLY_REPORT_ANALYSIS",
+  "next_motion_allowed": false,
+  "status": "HARD_BLOCKED"
+}
