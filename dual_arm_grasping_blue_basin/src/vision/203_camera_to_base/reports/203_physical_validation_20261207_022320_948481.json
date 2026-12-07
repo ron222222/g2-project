@@ -1,0 +1,174 @@
+{
+  "program": "203_g2_tray_camera_to_base_v2",
+  "stage": 203,
+  "mode": "live_physical_validation",
+  "created_at_utc": "2026-12-07T02:23:20.948Z",
+  "session_started_at_utc": "2026-12-07T02:22:43.499Z",
+  "session_ended_at_utc": "2026-12-07T02:23:20.948Z",
+  "stop_reason": "signal_stop_requested",
+  "status": "INCOMPLETE",
+  "authoritative_base_xyz": false,
+  "safety_boundary": "READ_ONLY_CAMERA_AND_TF_QUERY; NO_ROBOT_ARM_O10_BASE_HEAD_MOTION",
+  "gdk_target_version": "4.1.5",
+  "gdk_runtime": {
+    "python_executable": "/usr/bin/python3.10",
+    "python_version": "3.10.12",
+    "python_no_user_site": "1",
+    "python_path": "/home/isaac-workstation/.cache/agibot/app/gdk/lib:/home/isaac-workstation/.local/lib/python3.10/site-packages",
+    "ld_library_path": "/home/isaac-workstation/.local/lib/python3.10/site-packages/cv2/../../lib64:/home/isaac-workstation/.cache/agibot/app/lib:/home/isaac-workstation/.cache/agibot/app/gdk/build_dep/cpp/x86_64/lib",
+    "locator_ip": "10.42.1.11",
+    "aorta_discovery_uri": "http://10.42.1.101:2379",
+    "aorta_dispatcher_thread_num": "6",
+    "gdk_module_file": "/home/isaac-workstation/.cache/agibot/app/gdk/lib/agibot_gdk/__init__.py",
+    "expected_gdk_module_file": "/home/isaac-workstation/.cache/agibot/app/gdk/lib/agibot_gdk/__init__.py",
+    "bootstrap_marker": "1"
+  },
+  "head_angle_prerequisite_deg": 23.99,
+  "model_path": "/home/isaac-workstation/g2-project/dual_arm_grasping_blue_basin/src/vision/201_yolo_detection/models/tray/best.pt",
+  "instructions": {
+    "A": "Hold the initial position stationary for 8-10 s, then press A to snapshot the recent stable window.",
+    "B": "Move 50 mm toward image bottom, hold stationary for 8-10 s, then press B.",
+    "C": "Move 50 mm toward image left, hold stationary for 8-10 s, then press C.",
+    "stop": "Press Q or ESC after C has collected enough samples."
+  },
+  "configuration": {
+    "expected_distance_mm": 50.0,
+    "minimum_phase_samples": 20,
+    "phase_window_samples": 30,
+    "standard_deviation": "population standard deviation (ddof=0)",
+    "tf_query_mode": "frame",
+    "target_frame": "base_link",
+    "confidence_threshold": 0.5
+  },
+  "calibration_chain": {
+    "status": "SDK_CHAIN_ACCEPTED_FOR_PROVISIONAL_LIVE",
+    "conversion_ready": true,
+    "accepted_for_live": true,
+    "camera_data_frame": "kHeadDepth_optical_candidate",
+    "sensor_extrinsic_type": "kHeadRGBDToHeadLink3",
+    "bridge_frame": "head_link3",
+    "target_frame": "base_link",
+    "sensor_translation": [
+      0.10518844689262008,
+      0.02997555471109951,
+      0.10191330313504277
+    ],
+    "sensor_rotation_xyzw": [
+      0.5959568332871479,
+      -0.5999809008289229,
+      0.38295992334981055,
+      -0.37175269818358575
+    ],
+    "sensor_quaternion_norm": 1.0,
+    "related_live_frames": [
+      "arm_base_link",
+      "base_link",
+      "hand_l_base_link",
+      "hand_l_camera_link",
+      "hand_r_base_link",
+      "hand_r_camera_link",
+      "head_base_link",
+      "head_link1",
+      "head_link2",
+      "head_link3"
+    ],
+    "warnings": [
+      "The SDK enum names the source HeadRGBD, not explicitly HeadDepth optical.",
+      "Base XYZ remains a calibration candidate until a physical target check passes."
+    ]
+  },
+  "phase_marks": [],
+  "phases": {
+    "A": {
+      "marked": false,
+      "marked_at_utc": null,
+      "observed_frames": 0,
+      "valid_frames_observed": 0,
+      "accepted_samples": 0,
+      "rejected_frames": 0,
+      "acceptance_ratio": null,
+      "meets_minimum_samples": false,
+      "first_frame_timestamp_ns": null,
+      "last_frame_timestamp_ns": null,
+      "statistics": {
+        "confidence": null,
+        "center_rgb_px": null,
+        "depth_m": null,
+        "camera_xyz_m": null,
+        "base_xyz_m": null,
+        "sync_delta_ms": null,
+        "tf_age_ms": null
+      }
+    },
+    "B": {
+      "marked": false,
+      "marked_at_utc": null,
+      "observed_frames": 0,
+      "valid_frames_observed": 0,
+      "accepted_samples": 0,
+      "rejected_frames": 0,
+      "acceptance_ratio": null,
+      "meets_minimum_samples": false,
+      "first_frame_timestamp_ns": null,
+      "last_frame_timestamp_ns": null,
+      "statistics": {
+        "confidence": null,
+        "center_rgb_px": null,
+        "depth_m": null,
+        "camera_xyz_m": null,
+        "base_xyz_m": null,
+        "sync_delta_ms": null,
+        "tf_age_ms": null
+      }
+    },
+    "C": {
+      "marked": false,
+      "marked_at_utc": null,
+      "observed_frames": 0,
+      "valid_frames_observed": 0,
+      "accepted_samples": 0,
+      "rejected_frames": 0,
+      "acceptance_ratio": null,
+      "meets_minimum_samples": false,
+      "first_frame_timestamp_ns": null,
+      "last_frame_timestamp_ns": null,
+      "statistics": {
+        "confidence": null,
+        "center_rgb_px": null,
+        "depth_m": null,
+        "camera_xyz_m": null,
+        "base_xyz_m": null,
+        "sync_delta_ms": null,
+        "tf_age_ms": null
+      }
+    }
+  },
+  "displacements": {
+    "A_to_B": {
+      "available": false,
+      "from_phase": "A",
+      "to_phase": "B",
+      "expected_motion": "50 mm toward image bottom",
+      "reason": "one or both phases have no accepted samples"
+    },
+    "B_to_C": {
+      "available": false,
+      "from_phase": "B",
+      "to_phase": "C",
+      "expected_motion": "50 mm toward image left",
+      "reason": "one or both phases have no accepted samples"
+    },
+    "A_to_C_total": {
+      "available": false,
+      "from_phase": "A",
+      "to_phase": "C",
+      "expected_motion": "combined two-step motion",
+      "reason": "one or both phases have no accepted samples"
+    }
+  },
+  "interpretation_notes": [
+    "Phase means use accepted detected/depth-valid/TF-valid frames only.",
+    "Positive signed_error_percent means the measured distance is larger than 50 mm.",
+    "This report validates a provisional SDK frame chain and does not authorize motion."
+  ]
+}
