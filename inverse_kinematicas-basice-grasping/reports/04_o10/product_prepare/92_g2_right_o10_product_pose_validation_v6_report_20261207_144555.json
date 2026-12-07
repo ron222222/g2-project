@@ -1,0 +1,19 @@
+{
+  "program": "92_g2_right_o10_product_pose_validation_v6.py",
+  "time_utc": "2026-12-07T06:45:55.662721+00:00",
+  "project": "g2_product_vision_grasp_o10",
+  "mode": "READ_ONLY_HARDWARE",
+  "status": "HARD_BLOCKED",
+  "verification": "CODE_EXISTS_NOT_VALIDATED",
+  "commands_sent": 0,
+  "may_issue_motion": false,
+  "may_start_arm_approach": false,
+  "blockers": [
+    "O10_PRODUCT_PREPARE_TARGET_NOT_VERIFIED",
+    "O10_GRASP_RELEASE_NOT_VERIFIED",
+    "O10_TOOL_TCP_AND_APPROACH_CLEARANCE_NOT_VERIFIED",
+    "90_TO_93_LIVE_DATA_HANDOFF_NOT_VALIDATED"
+  ],
+  "capture": null,
+  "reason": "RuntimeError: Required v4 verified readback source missing: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/92_g2_right_o10_product_prepare_control_v4.py"
+}
