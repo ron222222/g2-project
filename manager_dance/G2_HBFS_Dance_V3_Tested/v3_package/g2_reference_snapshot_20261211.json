@@ -1,0 +1,142 @@
+{
+  "source": "User-provided GDK 4.1.5 read-only probe, 2026-12-11",
+  "nums": 22,
+  "baseline_motor_position": {
+    "idx01_body_joint1": -0.6979205994214123,
+    "idx02_body_joint2": 1.5705353614162052,
+    "idx03_body_joint3": -0.8721384574707024,
+    "idx04_body_joint4": 0.0,
+    "idx05_body_joint5": 0.0,
+    "idx11_head_joint1": 0.0010352732932523575,
+    "idx12_head_joint2": 0.0,
+    "idx13_head_joint3": 0.43376033814508497,
+    "idx21_arm_l_joint1": 1.4955905717580924,
+    "idx22_arm_l_joint2": -1.5604355149557818,
+    "idx23_arm_l_joint3": -1.6636815000308514,
+    "idx24_arm_l_joint4": -1.6058980017004367,
+    "idx25_arm_l_joint5": -0.0014328339296844318,
+    "idx26_arm_l_joint6": -0.010196418233975478,
+    "idx27_arm_l_joint7": 0.05056659809240868,
+    "idx61_arm_r_joint1": -1.5707231730887035,
+    "idx62_arm_r_joint2": -1.569735772825043,
+    "idx63_arm_r_joint3": 1.5705349508497108,
+    "idx64_arm_r_joint4": -1.5716008278127933,
+    "idx65_arm_r_joint5": 0.00014093448488699327,
+    "idx66_arm_r_joint6": -0.0052222458447581796,
+    "idx67_arm_r_joint7": 0.0009326123821348484
+  },
+  "error_code": {
+    "idx01_body_joint1": 0,
+    "idx02_body_joint2": 0,
+    "idx03_body_joint3": 0,
+    "idx04_body_joint4": 0,
+    "idx05_body_joint5": 0,
+    "idx11_head_joint1": 0,
+    "idx12_head_joint2": 0,
+    "idx13_head_joint3": 0,
+    "idx21_arm_l_joint1": 0,
+    "idx22_arm_l_joint2": 0,
+    "idx23_arm_l_joint3": 0,
+    "idx24_arm_l_joint4": 0,
+    "idx25_arm_l_joint5": 0,
+    "idx26_arm_l_joint6": 0,
+    "idx27_arm_l_joint7": 0,
+    "idx61_arm_r_joint1": 0,
+    "idx62_arm_r_joint2": 0,
+    "idx63_arm_r_joint3": 0,
+    "idx64_arm_r_joint4": 0,
+    "idx65_arm_r_joint5": 0,
+    "idx66_arm_r_joint6": 0,
+    "idx67_arm_r_joint7": 0
+  },
+  "limits": {
+    "idx01_body_joint1": {
+      "min": -1.0822,
+      "max": 0.0001
+    },
+    "idx02_body_joint2": {
+      "min": -0.0001,
+      "max": 2.653
+    },
+    "idx03_body_joint3": {
+      "min": -1.907,
+      "max": 1.039
+    },
+    "idx04_body_joint4": {
+      "min": -0.4364,
+      "max": 0.4364
+    },
+    "idx05_body_joint5": {
+      "min": -3.0456,
+      "max": 3.0456
+    },
+    "idx11_head_joint1": {
+      "min": -0.781,
+      "max": 0.781
+    },
+    "idx12_head_joint2": {
+      "min": -0.151,
+      "max": 0.151
+    },
+    "idx13_head_joint3": {
+      "min": -0.0181,
+      "max": 0.5231
+    },
+    "idx21_arm_l_joint1": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx22_arm_l_joint2": {
+      "min": -2.0595,
+      "max": 2.0595
+    },
+    "idx23_arm_l_joint3": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx24_arm_l_joint4": {
+      "min": -2.4959,
+      "max": 1.0123
+    },
+    "idx25_arm_l_joint5": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx26_arm_l_joint6": {
+      "min": -1.0123,
+      "max": 1.0123
+    },
+    "idx27_arm_l_joint7": {
+      "min": -1.5359,
+      "max": 1.5359
+    },
+    "idx61_arm_r_joint1": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx62_arm_r_joint2": {
+      "min": -2.0595,
+      "max": 2.0595
+    },
+    "idx63_arm_r_joint3": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx64_arm_r_joint4": {
+      "min": -2.4959,
+      "max": 1.0123
+    },
+    "idx65_arm_r_joint5": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx66_arm_r_joint6": {
+      "min": -1.0123,
+      "max": 1.0123
+    },
+    "idx67_arm_r_joint7": {
+      "min": -1.5359,
+      "max": 1.5359
+    }
+  }
+}

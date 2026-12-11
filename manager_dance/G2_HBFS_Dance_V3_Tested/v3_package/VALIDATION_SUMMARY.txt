@@ -1,0 +1,40 @@
+G2 HBFS DANCE V3 - OFFLINE VALIDATION SUMMARY
+Date: 2026-12-11
+Program: g2_harder_better_faster_stronger_dance_v3.py
+Version: 3.0.0
+Status: STATIC_CHECKED / DRY_RUN_READY
+
+Checks completed:
+- Python 3.10 grammar parse: PASS
+- Python bytecode compile: PASS
+- Reference joint count: 22 PASS
+- Trajectory point count: 3001 at 100 Hz for 30 seconds PASS
+- Per-point vector length: 22 PASS
+- Phase boundaries at 0/10/15/20/27/30 seconds: PASS
+- Reference limit check with 0.05 rad reserved margin: PASS
+- Velocity limits: PASS
+- Acceleration limits: PASS
+- Chassis theoretical net angle integration: PASS (approximately zero)
+- Amplitude regression at 0.05, 0.20 and 0.60: PASS
+- Default real-motion gate ENABLE_REAL_MOTION=False: PASS
+
+Reference dry-run at amplitude 0.20:
+- Maximum estimated joint velocity: 0.124941 rad/s
+- Maximum estimated joint acceleration: 2.500000 rad/s^2
+- Minimum remaining distance after reserved joint-limit margin: 0.039283 rad
+- Theoretical chassis net angle: -0.0003 deg
+
+Not validated in this environment:
+- agibot_gdk import/runtime on the real G2 workstation
+- live preflight output
+- joint-axis direction and visible choreography intent
+- self-collision clearance
+- chassis direction/actual angle
+- audio latency
+- full 30-second real-robot performance
+
+Next permitted operations with the delivered default configuration:
+1. Interactive menu 1: offline dry-run.
+2. Interactive menu 2: live read-only preflight, no motion.
+
+Menus 3-8 remain blocked by ENABLE_REAL_MOTION=False.

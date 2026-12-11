@@ -1,0 +1,2 @@
+{'elapsed_s': 1.000191, 'servo_points': 101, 'chassis_points': 21, 'max_lateness_s': 0.001962}
+REAL-TIME 100 HZ SCHEDULER PASS

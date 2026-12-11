@@ -1,0 +1,113 @@
+test_01_python_310_grammar_and_static_safety_markers (test_g2_dance_v3.DanceV3Tests.test_01_python_310_grammar_and_static_safety_markers) ... ok
+test_02_joint_contract_is_exact_and_unique (test_g2_dance_v3.DanceV3Tests.test_02_joint_contract_is_exact_and_unique) ... ok
+test_03_plan_parameter_matrix_and_phase_boundaries (test_g2_dance_v3.DanceV3Tests.test_03_plan_parameter_matrix_and_phase_boundaries) ... ok
+test_04_plan_obeys_group_velocity_and_acceleration_limits (test_g2_dance_v3.DanceV3Tests.test_04_plan_obeys_group_velocity_and_acceleration_limits) ... ok
+test_05_chassis_profile_integrates_to_zero_and_has_expected_signs (test_g2_dance_v3.DanceV3Tests.test_05_chassis_profile_integrates_to_zero_and_has_expected_signs) ... ok
+test_06_invalid_config_and_limit_violation_are_rejected (test_g2_dance_v3.DanceV3Tests.test_06_invalid_config_and_limit_violation_are_rejected) ... ok
+test_07_live_preflight_is_read_only (test_g2_dance_v3.DanceV3Tests.test_07_live_preflight_is_read_only) ... ok
+test_08_preflight_command_initializes_releases_and_writes_report (test_g2_dance_v3.DanceV3Tests.test_08_preflight_command_initializes_releases_and_writes_report) ... ok
+test_09_preflight_rejects_missing_joint_and_nonzero_errors (test_g2_dance_v3.DanceV3Tests.test_09_preflight_rejects_missing_joint_and_nonzero_errors) ... ok
+test_10_send_servo_uses_ordinary_mode_and_exact_contract (test_g2_dance_v3.DanceV3Tests.test_10_send_servo_uses_ordinary_mode_and_exact_contract) ... ok
+test_11_zero_chassis_only_sends_zero_vectors (test_g2_dance_v3.DanceV3Tests.test_11_zero_chassis_only_sends_zero_vectors) ... ok
+test_12_micro_targets_all_groups_stay_inside_reserved_limits (test_g2_dance_v3.DanceV3Tests.test_12_micro_targets_all_groups_stay_inside_reserved_limits) ... ok
+test_13_real_motion_gate_blocks_default_and_wrong_token (test_g2_dance_v3.DanceV3Tests.test_13_real_motion_gate_blocks_default_and_wrong_token) ... ok
+test_14_micro_test_orchestration_for_all_groups (test_g2_dance_v3.DanceV3Tests.test_14_micro_test_orchestration_for_all_groups) ... ok
+test_15_chassis_test_orchestration_left_and_right (test_g2_dance_v3.DanceV3Tests.test_15_chassis_test_orchestration_left_and_right) ... ok
+test_16_full_show_mock_success_path (test_g2_dance_v3.DanceV3Tests.test_16_full_show_mock_success_path) ... ok
+test_17_full_show_mock_failure_stops_chassis_and_audio (test_g2_dance_v3.DanceV3Tests.test_17_full_show_mock_failure_stops_chassis_and_audio) ... ok
+test_18_gdk_runtime_bootstrap_builds_expected_exec_environment (test_g2_dance_v3.DanceV3Tests.test_18_gdk_runtime_bootstrap_builds_expected_exec_environment) ... ok
+test_19_prepare_audio_with_synthetic_wave (test_g2_dance_v3.DanceV3Tests.test_19_prepare_audio_with_synthetic_wave) ... ok
+test_20_interactive_default_and_report_json_round_trip (test_g2_dance_v3.DanceV3Tests.test_20_interactive_default_and_report_json_round_trip) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 8.495s
+
+OK
+报告已保存: /tmp/tmpm027jndy/preflight.json
+PRECHECK PASS：未发送任何关节、底盘或音频指令。
+GDK release: SUCCESS
+
+真机运动前确认：
+- 无观众、平整地面、机器人周围至少 1 米净空；
+- 物理急停和无线终端软急停已测试；
+- 一名操作员专门负责急停；
+- 腋下、肘内侧和轮子附近无人、无物。
+
+真机运动前确认：
+- 无观众、平整地面、机器人周围至少 1 米净空；
+- 物理急停和无线终端软急停已测试；
+- 一名操作员专门负责急停；
+- 腋下、肘内侧和轮子附近无人、无物。
+MICRO TEST COMPLETE。请目视确认方向；如与预期不符，不要运行完整舞蹈。
+报告已保存: /tmp/tmpl5z7bwfj/arms/g2_dance_v3_micro_arms_20261211_005707.json
+GDK release: SUCCESS
+
+真机运动前确认：
+- 无观众、平整地面、机器人周围至少 1 米净空；
+- 物理急停和无线终端软急停已测试；
+- 一名操作员专门负责急停；
+- 腋下、肘内侧和轮子附近无人、无物。
+MICRO TEST COMPLETE。请目视确认方向；如与预期不符，不要运行完整舞蹈。
+报告已保存: /tmp/tmpl5z7bwfj/waist/g2_dance_v3_micro_waist_20261211_005708.json
+GDK release: SUCCESS
+
+真机运动前确认：
+- 无观众、平整地面、机器人周围至少 1 米净空；
+- 物理急停和无线终端软急停已测试；
+- 一名操作员专门负责急停；
+- 腋下、肘内侧和轮子附近无人、无物。
+MICRO TEST COMPLETE。请目视确认方向；如与预期不符，不要运行完整舞蹈。
+报告已保存: /tmp/tmpl5z7bwfj/head/g2_dance_v3_micro_head_20261211_005708.json
+GDK release: SUCCESS
+
+真机运动前确认：
+- 无观众、平整地面、机器人周围至少 1 米净空；
+- 物理急停和无线终端软急停已测试；
+- 一名操作员专门负责急停；
+- 腋下、肘内侧和轮子附近无人、无物。
+报告已保存: /tmp/tmpbf93730a/left/g2_dance_v3_chassis_left_20261211_005709.json
+CHASSIS TEST COMPLETE。请确认正负方向和实际转角；方向错误时禁止完整舞蹈。
+GDK release: SUCCESS
+
+真机运动前确认：
+- 无观众、平整地面、机器人周围至少 1 米净空；
+- 物理急停和无线终端软急停已测试；
+- 一名操作员专门负责急停；
+- 腋下、肘内侧和轮子附近无人、无物。
+报告已保存: /tmp/tmpbf93730a/right/g2_dance_v3_chassis_right_20261211_005709.json
+CHASSIS TEST COMPLETE。请确认正负方向和实际转角；方向错误时禁止完整舞蹈。
+GDK release: SUCCESS
+
+真机运动前确认：
+- 无观众、平整地面、机器人周围至少 1 米净空；
+- 物理急停和无线终端软急停已测试；
+- 一名操作员专门负责急停；
+- 腋下、肘内侧和轮子附近无人、无物。
+0.0 秒后音乐开始；动作延迟 0.00s；总舞蹈 30s。
+30 秒表演完成，正常返回启动姿态。
+SHOW COMPLETE
+报告已保存: /tmp/tmphc5kjio_/show_success/g2_dance_v3_show_20261211_005710.json
+GDK release: SUCCESS
+
+真机运动前确认：
+- 无观众、平整地面、机器人周围至少 1 米净空；
+- 物理急停和无线终端软急停已测试；
+- 一名操作员专门负责急停；
+- 腋下、肘内侧和轮子附近无人、无物。
+0.0 秒后音乐开始；动作延迟 0.00s；总舞蹈 30s。
+报告已保存: /tmp/tmpwts3xvcs/show_failure/g2_dance_v3_show_20261211_005710.json
+GDK release: SUCCESS
+已生成 48 kHz 双声道 PCM WAV: /tmp/tmps5jysbbu/clip.wav
+
+G2 30 秒舞蹈 V3 | GDK 4.1.5
+1 = 离线 dry-run（安全，默认）
+2 = 真机只读 preflight（无运动）
+3 = 双臂 micro-test（默认被安全总闸阻止）
+4 = 腰部 micro-test（默认被安全总闸阻止）
+5 = 头部 micro-test（默认被安全总闸阻止）
+6 = 底盘左转方向测试（默认被安全总闸阻止）
+7 = 底盘右转方向测试（默认被安全总闸阻止）
+8 = 完整 30 秒音乐+舞蹈（默认被安全总闸阻止）
+Q = 退出
+报告已保存: /tmp/tmpwf75zdqs/dry.json
+DRY RUN PASS：22 关节、3001 点、限位/速度/加速度检查通过。
