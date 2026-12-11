@@ -49,7 +49,7 @@ REPORT_DIR = Path(__file__).resolve().parent / "reports" / "runtime_logs"
 
 # 安全总闸：完成 dry-run、preflight 和现场分组方向验证前，不要改为 True。
 # preflight 是只读模式，不受此开关限制。
-ENABLE_REAL_MOTION = False
+ENABLE_REAL_MOTION = True
 
 # 动作与调度参数。V3 首次真机只允许低幅度；后续增幅须基于报告和现场验证。
 SERVO_RATE_HZ = 100.0
