@@ -1,0 +1,84 @@
+{
+  "title": "G2 Harder Better Faster Stronger - 30s chorus choreography",
+  "sdk": "GDK 4.1.5",
+  "duration_s": 30.0,
+  "bpm": 123.0,
+  "beat_s": 0.4878048780487805,
+  "amplitude": 0.2,
+  "documented_motion_joint_count": 22,
+  "trajectory_frame_count": 63,
+  "timeline": [
+    {
+      "start_s": 0.0,
+      "end_s": 10.0,
+      "phase": "front dance + greeting"
+    },
+    {
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "phase": "left turn + dance"
+    },
+    {
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "phase": "right turn + dance"
+    },
+    {
+      "start_s": 20.0,
+      "end_s": 27.0,
+      "phase": "front climax dance"
+    },
+    {
+      "start_s": 27.0,
+      "end_s": 30.0,
+      "phase": "final pose"
+    }
+  ],
+  "chassis_profile": [
+    {
+      "start_s": 10.0,
+      "end_s": 11.25,
+      "angular_z_rad_s": 0.2792526803190927
+    },
+    {
+      "start_s": 15.0,
+      "end_s": 17.5,
+      "angular_z_rad_s": -0.2792526803190927
+    },
+    {
+      "start_s": 20.0,
+      "end_s": 21.25,
+      "angular_z_rad_s": 0.2792526803190927
+    }
+  ],
+  "action_shape": {
+    "left_arm_points": 63,
+    "right_arm_points": 63,
+    "head_points": 63,
+    "waist_points": 63
+  },
+  "peak_abs_offset_rad": {
+    "idx01_body_joint1": 0.005669654537073795,
+    "idx02_body_joint2": 0.003258793948779908,
+    "idx03_body_joint3": 0.009309203087986793,
+    "idx04_body_joint4": 0.0027156616239832386,
+    "idx05_body_joint5": 0.0037797696913825294,
+    "idx11_head_joint1": 0.0036661431923773954,
+    "idx12_head_joint2": 0.0033606312596792575,
+    "idx13_head_joint3": 0.0080839944600362,
+    "idx21_arm_l_joint1": 0.033,
+    "idx22_arm_l_joint2": 0.036,
+    "idx23_arm_l_joint3": 0.013093187856408964,
+    "idx24_arm_l_joint4": 0.027000000000000003,
+    "idx25_arm_l_joint5": 0.012,
+    "idx26_arm_l_joint6": 0.008146984871949715,
+    "idx27_arm_l_joint7": 0.011202104198930932,
+    "idx61_arm_r_joint1": 0.033,
+    "idx62_arm_r_joint2": 0.036,
+    "idx63_arm_r_joint3": 0.013104000000000003,
+    "idx64_arm_r_joint4": 0.027000000000000003,
+    "idx65_arm_r_joint5": 0.012,
+    "idx66_arm_r_joint6": 0.008146984871949715,
+    "idx67_arm_r_joint7": 0.011202104198930932
+  }
+}
