@@ -1,0 +1,20 @@
+{
+  "program": "G2_HBFS_DANCE_V3_2",
+  "version": "3.2.0",
+  "mode": "AUDIO_ONLY_TEST_NO_MOTION",
+  "audio": {
+    "path": "/home/isaac-workstation/g2-project/manager_dance/G2_HBFS_Dance_V3_2_Larger_Motion/G2_HBFS_Dance_V3_2_Larger_Motion/media/hbfs_chorus_30s.wav",
+    "size_bytes": 5760078,
+    "channels": 2,
+    "sample_width_bytes": 2,
+    "frame_rate_hz": 48000,
+    "frame_count": 1440000,
+    "duration_s": 30.0,
+    "compression": "NONE",
+    "valid": true
+  },
+  "volume": 35,
+  "requested_test_seconds": 3.0,
+  "success": false,
+  "error": "RuntimeError: PlayAudio failed"
+}

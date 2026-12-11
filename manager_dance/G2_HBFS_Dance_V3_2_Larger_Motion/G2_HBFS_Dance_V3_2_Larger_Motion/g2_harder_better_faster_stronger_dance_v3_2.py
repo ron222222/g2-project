@@ -69,7 +69,7 @@ MAX_AMPLITUDE = 0.60
 # 单个模式加入白名单。合法模式：arms / waist / head / chassis-left /
 # chassis-right / show。启用 arms 不会隐式启用其他动作。
 ENABLE_REAL_MOTION = True
-ENABLED_MOTION_MODES: frozenset[str] = frozenset({"chassis-right"})
+ENABLED_MOTION_MODES: frozenset[str] = frozenset({"show"})
 
 # 动作与调度参数。V3.2 默认动作明显增大；真机必须重新执行分组验证，不能沿用
 # V3.1 小幅动作的验收结论。
@@ -827,7 +827,7 @@ def audio_test_command(
                 "set_audio_switch(True)", interaction.set_audio_switch(True), gdk
             )
             require_optional_gdk_success("set_volume", interaction.set_volume(volume), gdk)
-            result = interaction.play_audio(metadata["path"])
+            result = interaction.play_audio("/home/agi/gdk_resources/hbfs_chorus_30s.wav")
             require_optional_gdk_success("play_audio", result, gdk)
             time.sleep(test_seconds)
             report["success"] = True
@@ -1239,7 +1239,7 @@ def show_command(audio_path: str, cfg: DanceConfig) -> None:
                     "set_volume", interaction.set_volume(cfg.volume), gdk
                 )
                 require_optional_gdk_success(
-                    "play_audio", interaction.play_audio(audio_metadata["path"]), gdk
+                    "play_audio", interaction.play_audio("/home/agi/gdk_resources/hbfs_chorus_30s.wav"), gdk
                 )
             except BaseException as exc:
                 stop.fail("audio", exc)
