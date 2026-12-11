@@ -1,0 +1,17 @@
+test_default_plan_contract (test_g2_dance_v3_1.V31Tests.test_default_plan_contract) ... ok
+test_extract_named_state_rejects_error_code (test_g2_dance_v3_1.V31Tests.test_extract_named_state_rejects_error_code) ... ok
+test_feedback_tracking_failure_aborts (test_g2_dance_v3_1.V31Tests.test_feedback_tracking_failure_aborts) ... ok
+test_feedback_tracking_success (test_g2_dance_v3_1.V31Tests.test_feedback_tracking_success) ... ok
+test_gdk_result_normalization (test_g2_dance_v3_1.V31Tests.test_gdk_result_normalization) ... ok
+test_micro_groups_are_isolated (test_g2_dance_v3_1.V31Tests.test_micro_groups_are_isolated) ... ok
+test_quick_self_test (test_g2_dance_v3_1.V31Tests.test_quick_self_test) ... ok
+test_runtime_relaunch_clears_env_positional_parameter (test_g2_dance_v3_1.V31Tests.test_runtime_relaunch_clears_env_positional_parameter) ... ok
+test_safe_hold_uses_live_position (test_g2_dance_v3_1.V31Tests.test_safe_hold_uses_live_position) ... ok
+test_servo_input_validation (test_g2_dance_v3_1.V31Tests.test_servo_input_validation) ... ok
+test_servo_request_contains_only_arms (test_g2_dance_v3_1.V31Tests.test_servo_request_contains_only_arms) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.915s
+
+OK
+QUICK SELF-TEST PASS: 19/19，0.394s
