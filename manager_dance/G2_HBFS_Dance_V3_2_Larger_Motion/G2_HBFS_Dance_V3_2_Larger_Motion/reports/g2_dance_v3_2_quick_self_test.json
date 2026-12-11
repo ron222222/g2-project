@@ -1,0 +1,177 @@
+{
+  "program": "G2_HBFS_DANCE_V3_2",
+  "version": "3.2.0",
+  "mode": "QUICK_SELF_TEST_NO_GDK_NO_MOTION",
+  "checks": [
+    {
+      "name": "default_plan_points",
+      "pass": true,
+      "detail": 3001
+    },
+    {
+      "name": "default_plan_joint_count",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "default_plan_finite",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "larger_motion_default_amplitude",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "larger_motion_arm_peak",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "larger_motion_waist_peak",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "larger_motion_head_peak",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "portable_audio_path",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "arms_controlled_count",
+      "pass": true,
+      "detail": [
+        "idx21_arm_l_joint1",
+        "idx22_arm_l_joint2",
+        "idx23_arm_l_joint3",
+        "idx24_arm_l_joint4",
+        "idx25_arm_l_joint5",
+        "idx26_arm_l_joint6",
+        "idx27_arm_l_joint7",
+        "idx61_arm_r_joint1",
+        "idx62_arm_r_joint2",
+        "idx63_arm_r_joint3",
+        "idx64_arm_r_joint4",
+        "idx65_arm_r_joint5",
+        "idx66_arm_r_joint6",
+        "idx67_arm_r_joint7"
+      ]
+    },
+    {
+      "name": "arms_target_count",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "arms_does_not_control_other_joints",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "waist_controlled_count",
+      "pass": true,
+      "detail": [
+        "idx01_body_joint1",
+        "idx02_body_joint2",
+        "idx03_body_joint3",
+        "idx04_body_joint4",
+        "idx05_body_joint5"
+      ]
+    },
+    {
+      "name": "waist_target_count",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "waist_does_not_control_other_joints",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "head_controlled_count",
+      "pass": true,
+      "detail": [
+        "idx11_head_joint1",
+        "idx12_head_joint2",
+        "idx13_head_joint3"
+      ]
+    },
+    {
+      "name": "head_target_count",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "head_does_not_control_other_joints",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "servo_request_arms_only",
+      "pass": true,
+      "detail": [
+        "idx21_arm_l_joint1",
+        "idx22_arm_l_joint2",
+        "idx23_arm_l_joint3",
+        "idx24_arm_l_joint4",
+        "idx25_arm_l_joint5",
+        "idx26_arm_l_joint6",
+        "idx27_arm_l_joint7",
+        "idx61_arm_r_joint1",
+        "idx62_arm_r_joint2",
+        "idx63_arm_r_joint3",
+        "idx64_arm_r_joint4",
+        "idx65_arm_r_joint5",
+        "idx66_arm_r_joint6",
+        "idx67_arm_r_joint7"
+      ]
+    },
+    {
+      "name": "gdk_enum_or_zero_success",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "gdk_bool_success",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "gdk_unknown_rejected",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "runtime_clears_positional_args_before_env",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "runtime_preserves_requested_command",
+      "pass": true,
+      "detail": [
+        "/bin/bash",
+        "-c",
+        "script=$1\nshift\nsaved_args=(\"$@\")\n# env.sh 在部分版本中读取 $1；必须先清空，避免把 .py 路径当 SDK 根目录。\nset --\nsource \"$HOME/.cache/agibot/app/env.sh\"\nexport LD_PRELOAD=/lib/x86_64-linux-gnu/libexpat.so.1\nexport LD_LIBRARY_PATH=\"$HOME/gdk_compat_test:${LD_LIBRARY_PATH:-}\"\nexec /usr/bin/python3.10 \"$script\" \"${saved_args[@]}\"",
+        "g2-dance-v3.2",
+        "/home/oai/share/g2_v3_2_work/v3_2/G2_HBFS_Dance_V3_2_Larger_Motion/g2_harder_better_faster_stronger_dance_v3_2.py",
+        "preflight"
+      ]
+    },
+    {
+      "name": "runtime_loop_guard",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "passed": 24,
+  "total": 24,
+  "elapsed_s": 0.772816
+}

@@ -1,0 +1,70 @@
+{
+  "program": "G2_HBFS_DANCE_V3_2",
+  "version": "3.2.0",
+  "mode": "OFFLINE_DIAGNOSIS_AND_COMPARISON",
+  "v3_1_show_failure": {
+    "audio_path": "/home/agi/gdk_resources/media_pack/hbfs_chorus_30s.wav",
+    "errors": [
+      "audio: RuntimeError: PlayAudio failed",
+      "show: RuntimeError: 启动前已停止"
+    ],
+    "execution": {},
+    "normal_complete": false,
+    "conclusion": "Audio failed before motion start; 启动前已停止 is the downstream stop-event result.",
+    "path_risk": "V3.1 hard-coded /home/agi while the workstation account shown in logs is /home/isaac-workstation."
+  },
+  "amplitude_comparison": {
+    "v3_1_config_amplitude": 0.2,
+    "v3_2_config_amplitude": 0.55,
+    "groups": {
+      "waist": {
+        "v3_1_joint": "idx05_body_joint5",
+        "v3_1_peak_rad": 0.013994,
+        "v3_1_peak_deg": 0.801797,
+        "v3_2_joint": "idx05_body_joint5",
+        "v3_2_peak_rad": 0.056395,
+        "v3_2_peak_deg": 3.231195,
+        "increase_ratio": 4.0299
+      },
+      "head": {
+        "v3_1_joint": "idx11_head_joint1",
+        "v3_1_peak_rad": 0.015544,
+        "v3_1_peak_deg": 0.890606,
+        "v3_2_joint": "idx11_head_joint1",
+        "v3_2_peak_rad": 0.075105,
+        "v3_2_peak_deg": 4.3032,
+        "increase_ratio": 4.8318
+      },
+      "arms": {
+        "v3_1_joint": "idx22_arm_l_joint2",
+        "v3_1_peak_rad": 0.036107,
+        "v3_1_peak_deg": 2.068779,
+        "v3_2_joint": "idx22_arm_l_joint2",
+        "v3_2_peak_rad": 0.165097,
+        "v3_2_peak_deg": 9.459361,
+        "increase_ratio": 4.5724
+      }
+    }
+  },
+  "v3_2_safety_metrics": {
+    "minimum_limit_margin_after_reserved_margin_rad": [
+      "idx13_head_joint3",
+      0.0387
+    ],
+    "peak_velocity_rad_s": [
+      "idx21_arm_l_joint1",
+      0.35
+    ],
+    "peak_acceleration_rad_s2": [
+      "idx21_arm_l_joint1",
+      2.5
+    ],
+    "trajectory_points": 3001,
+    "joint_count": 22
+  },
+  "offline_tests": {
+    "unit_tests": "15/15 PASS",
+    "quick_self_test": "24/24 PASS",
+    "dry_run": "PASS"
+  }
+}
