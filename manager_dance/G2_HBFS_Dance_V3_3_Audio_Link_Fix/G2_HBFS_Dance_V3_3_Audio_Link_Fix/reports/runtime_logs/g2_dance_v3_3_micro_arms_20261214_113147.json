@@ -1,0 +1,295 @@
+{
+  "program": "G2_HBFS_DANCE_V3_3",
+  "version": "3.3.1-group-preflight-fix",
+  "mode": "REAL_MOTION_MICRO_TEST_ABORTED",
+  "group": "arms",
+  "controlled_joints": [
+    "idx21_arm_l_joint1",
+    "idx22_arm_l_joint2",
+    "idx23_arm_l_joint3",
+    "idx24_arm_l_joint4",
+    "idx25_arm_l_joint5",
+    "idx26_arm_l_joint6",
+    "idx27_arm_l_joint7",
+    "idx61_arm_r_joint1",
+    "idx62_arm_r_joint2",
+    "idx63_arm_r_joint3",
+    "idx64_arm_r_joint4",
+    "idx65_arm_r_joint5",
+    "idx66_arm_r_joint6",
+    "idx67_arm_r_joint7"
+  ],
+  "full_dance_plan_generated": false,
+  "joint_state_nums": 22,
+  "joint_error_codes": {
+    "idx01_body_joint1": 0,
+    "idx02_body_joint2": 0,
+    "idx03_body_joint3": 0,
+    "idx04_body_joint4": 0,
+    "idx05_body_joint5": 0,
+    "idx11_head_joint1": 0,
+    "idx12_head_joint2": 0,
+    "idx13_head_joint3": 0,
+    "idx21_arm_l_joint1": 0,
+    "idx22_arm_l_joint2": 0,
+    "idx23_arm_l_joint3": 0,
+    "idx24_arm_l_joint4": 0,
+    "idx25_arm_l_joint5": 0,
+    "idx26_arm_l_joint6": 0,
+    "idx27_arm_l_joint7": 0,
+    "idx61_arm_r_joint1": 0,
+    "idx62_arm_r_joint2": 0,
+    "idx63_arm_r_joint3": 0,
+    "idx64_arm_r_joint4": 0,
+    "idx65_arm_r_joint5": 0,
+    "idx66_arm_r_joint6": 0,
+    "idx67_arm_r_joint7": 0
+  },
+  "baseline_motor_position": {
+    "idx01_body_joint1": -0.6980164580596764,
+    "idx02_body_joint2": 1.5706312200544694,
+    "idx03_body_joint3": -0.8723301747472306,
+    "idx04_body_joint4": 0.0,
+    "idx05_body_joint5": 0.0,
+    "idx11_head_joint1": 0.0,
+    "idx12_head_joint2": 0.0,
+    "idx13_head_joint3": 0.42858397167882323,
+    "idx21_arm_l_joint1": 1.5714870675578791,
+    "idx22_arm_l_joint2": -1.570393007692561,
+    "idx23_arm_l_joint3": -1.570949485189187,
+    "idx24_arm_l_joint4": -1.5720182383662467,
+    "idx25_arm_l_joint5": -0.0006833405041034318,
+    "idx26_arm_l_joint6": -5.5846488058961627e-05,
+    "idx27_arm_l_joint7": -0.0006322877060066127,
+    "idx61_arm_r_joint1": -1.5716486548570194,
+    "idx62_arm_r_joint2": -1.5684877656039613,
+    "idx63_arm_r_joint3": 1.572321199571854,
+    "idx64_arm_r_joint4": -1.5714492273677405,
+    "idx65_arm_r_joint5": 0.00035245605446653676,
+    "idx66_arm_r_joint6": -0.0006065216224600961,
+    "idx67_arm_r_joint7": -0.0021505691592662367
+  },
+  "limits": {
+    "idx01_body_joint1": {
+      "min": -1.0822,
+      "max": 0.0001
+    },
+    "idx02_body_joint2": {
+      "min": -0.0001,
+      "max": 2.653
+    },
+    "idx03_body_joint3": {
+      "min": -1.907,
+      "max": 1.039
+    },
+    "idx04_body_joint4": {
+      "min": -0.4364,
+      "max": 0.4364
+    },
+    "idx05_body_joint5": {
+      "min": -3.0456,
+      "max": 3.0456
+    },
+    "idx11_head_joint1": {
+      "min": -0.781,
+      "max": 0.781
+    },
+    "idx12_head_joint2": {
+      "min": -0.151,
+      "max": 0.151
+    },
+    "idx13_head_joint3": {
+      "min": -0.0181,
+      "max": 0.5231
+    },
+    "idx21_arm_l_joint1": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx22_arm_l_joint2": {
+      "min": -2.0595,
+      "max": 2.0595
+    },
+    "idx23_arm_l_joint3": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx24_arm_l_joint4": {
+      "min": -2.4959,
+      "max": 1.0123
+    },
+    "idx25_arm_l_joint5": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx26_arm_l_joint6": {
+      "min": -1.0123,
+      "max": 1.0123
+    },
+    "idx27_arm_l_joint7": {
+      "min": -1.5359,
+      "max": 1.5359
+    },
+    "idx61_arm_r_joint1": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx62_arm_r_joint2": {
+      "min": -2.0595,
+      "max": 2.0595
+    },
+    "idx63_arm_r_joint3": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx64_arm_r_joint4": {
+      "min": -2.4959,
+      "max": 1.0123
+    },
+    "idx65_arm_r_joint5": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx66_arm_r_joint6": {
+      "min": -1.0123,
+      "max": 1.0123
+    },
+    "idx67_arm_r_joint7": {
+      "min": -1.5359,
+      "max": 1.5359
+    }
+  },
+  "whole_body_status": {
+    "timestamp": 0,
+    "right_arm_error": 0,
+    "left_arm_error": 0,
+    "right_arm_control": false,
+    "left_arm_control": false,
+    "right_arm_estop": false,
+    "left_arm_estop": false,
+    "right_end_error": 0,
+    "left_end_error": 0,
+    "right_end_model": "o10_t2",
+    "left_end_model": "o10_t2",
+    "waist_error": 0,
+    "lift_error": 0,
+    "neck_error": 0,
+    "chassis_error": 0
+  },
+  "reset_vs_reference_rad": {
+    "idx01_body_joint1": -9.6e-05,
+    "idx02_body_joint2": 9.6e-05,
+    "idx03_body_joint3": -0.000192,
+    "idx04_body_joint4": 0.0,
+    "idx05_body_joint5": 0.0,
+    "idx11_head_joint1": -0.001035,
+    "idx12_head_joint2": 0.0,
+    "idx13_head_joint3": -0.005176,
+    "idx21_arm_l_joint1": 0.075896,
+    "idx22_arm_l_joint2": -0.009957,
+    "idx23_arm_l_joint3": 0.092732,
+    "idx24_arm_l_joint4": 0.03388,
+    "idx25_arm_l_joint5": 0.000749,
+    "idx26_arm_l_joint6": 0.010141,
+    "idx27_arm_l_joint7": -0.051199,
+    "idx61_arm_r_joint1": -0.000925,
+    "idx62_arm_r_joint2": 0.001248,
+    "idx63_arm_r_joint3": 0.001786,
+    "idx64_arm_r_joint4": 0.000152,
+    "idx65_arm_r_joint5": 0.000212,
+    "idx66_arm_r_joint6": 0.004616,
+    "idx67_arm_r_joint7": -0.003083
+  },
+  "noncontrolled_joints_not_checked_against_dance_margin": true,
+  "execution": {
+    "controlled_joints": [
+      "idx21_arm_l_joint1",
+      "idx22_arm_l_joint2",
+      "idx23_arm_l_joint3",
+      "idx24_arm_l_joint4",
+      "idx25_arm_l_joint5",
+      "idx26_arm_l_joint6",
+      "idx27_arm_l_joint7",
+      "idx61_arm_r_joint1",
+      "idx62_arm_r_joint2",
+      "idx63_arm_r_joint3",
+      "idx64_arm_r_joint4",
+      "idx65_arm_r_joint5",
+      "idx66_arm_r_joint6",
+      "idx67_arm_r_joint7"
+    ]
+  },
+  "errors": [
+    "micro-test: RuntimeError: 关节跟踪误差连续超限: 0.0787 rad > 0.0600 rad"
+  ],
+  "safe_hold": {
+    "attempted": true,
+    "confirmed": true,
+    "physical_estop_required_if_motion_or_risk_remains": true,
+    "sent_hold_points": 8,
+    "hold_positions": [
+      1.5714870675578791,
+      -1.5703930576268315,
+      -1.570949724873685,
+      -1.5720178788394994,
+      -0.0006837000308505923,
+      -5.572664580990806e-05,
+      -0.0006307297567689164,
+      -1.5716486548570194,
+      -1.568488065209584,
+      1.572321199571854,
+      -1.5714494670522385,
+      0.00035245605446653676,
+      -0.0006065216224600961,
+      -0.0021505691592662367
+    ],
+    "before_error_codes": {
+      "idx21_arm_l_joint1": 0,
+      "idx22_arm_l_joint2": 0,
+      "idx23_arm_l_joint3": 0,
+      "idx24_arm_l_joint4": 0,
+      "idx25_arm_l_joint5": 0,
+      "idx26_arm_l_joint6": 0,
+      "idx27_arm_l_joint7": 0,
+      "idx61_arm_r_joint1": 0,
+      "idx62_arm_r_joint2": 0,
+      "idx63_arm_r_joint3": 0,
+      "idx64_arm_r_joint4": 0,
+      "idx65_arm_r_joint5": 0,
+      "idx66_arm_r_joint6": 0,
+      "idx67_arm_r_joint7": 0
+    },
+    "after_error_codes": {
+      "idx21_arm_l_joint1": 0,
+      "idx22_arm_l_joint2": 0,
+      "idx23_arm_l_joint3": 0,
+      "idx24_arm_l_joint4": 0,
+      "idx25_arm_l_joint5": 0,
+      "idx26_arm_l_joint6": 0,
+      "idx27_arm_l_joint7": 0,
+      "idx61_arm_r_joint1": 0,
+      "idx62_arm_r_joint2": 0,
+      "idx63_arm_r_joint3": 0,
+      "idx64_arm_r_joint4": 0,
+      "idx65_arm_r_joint5": 0,
+      "idx66_arm_r_joint6": 0,
+      "idx67_arm_r_joint7": 0
+    },
+    "after_positions": {
+      "idx21_arm_l_joint1": 1.5714870675578791,
+      "idx22_arm_l_joint2": -1.57039290782402,
+      "idx23_arm_l_joint3": -1.5709493653469377,
+      "idx24_arm_l_joint4": -1.5720181185239979,
+      "idx25_arm_l_joint5": -0.0006837000308505923,
+      "idx26_arm_l_joint6": -5.572664580990806e-05,
+      "idx27_arm_l_joint7": -0.0006314488102632377,
+      "idx61_arm_r_joint1": -1.5716486049227492,
+      "idx62_arm_r_joint2": -1.5684879154067726,
+      "idx63_arm_r_joint3": 1.5723210797296052,
+      "idx64_arm_r_joint4": -1.5714489876832423,
+      "idx65_arm_r_joint5": 0.00035209652771937605,
+      "idx66_arm_r_joint6": -0.0006070009914563103,
+      "idx67_arm_r_joint7": -0.0021506890015152904
+    }
+  }
+}

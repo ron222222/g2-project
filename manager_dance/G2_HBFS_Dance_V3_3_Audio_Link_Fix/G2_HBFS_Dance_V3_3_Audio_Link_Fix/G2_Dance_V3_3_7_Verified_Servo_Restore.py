@@ -75,7 +75,7 @@ MAX_AMPLITUDE = 0.60
 # 单个模式加入白名单。合法模式：arms / waist / head / chassis-left /
 # chassis-right / show。启用 arms 不会隐式启用其他动作。
 ENABLE_REAL_MOTION = True
-ENABLED_MOTION_MODES: frozenset[str] = frozenset({"arms"})
+ENABLED_MOTION_MODES: frozenset[str] = frozenset({"arms","waist","head","chassis-left","chassis-right"})
 
 # 动作与调度参数。V3.3 默认动作明显增大；真机必须重新执行分组验证，不能沿用
 # V3.1 小幅动作的验收结论。
