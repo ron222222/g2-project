@@ -1,0 +1,36 @@
+{
+  "program": "G2_HBFS_DANCE_V3_3",
+  "version": "3.3.0",
+  "validated_at": "2026-12-11T14:40:36+08:00",
+  "offline_only": true,
+  "checks": {
+    "python_compile": "PASS",
+    "quick_self_test": "PASS 26/26",
+    "dry_run_trajectory_points": 3001,
+    "dry_run_joint_count": 22,
+    "wav_inspection": "PASS",
+    "mock_audio_call_order": [
+      [
+        "set_audio_switch",
+        true
+      ],
+      [
+        "set_volume",
+        35
+      ],
+      [
+        "play_audio",
+        "/home/agi/gdk_resources/hbfs_chorus_30s.wav"
+      ]
+    ],
+    "show_uses_audio_worker_thread": false,
+    "audio_switch_false_present": false,
+    "real_motion_default_enabled": false
+  },
+  "not_performed": [
+    "GDK import in container",
+    "robot connection",
+    "robot speaker playback",
+    "joint or chassis motion"
+  ]
+}
