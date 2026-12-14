@@ -1,0 +1,150 @@
+{
+  "version": "3.4.1-readonly-teach",
+  "mode": "READ_ONLY_MANUAL_TEACH",
+  "pose": "greeting_chest",
+  "timestamp_ns": 1797221170174155520,
+  "joint_states": {
+    "idx21_arm_l_joint1": {
+      "motor_position": 0.45792267646915247,
+      "motor_velocity": -0.0009959889581760092,
+      "error_code": 0
+    },
+    "idx22_arm_l_joint2": {
+      "motor_position": -1.3633384580779482,
+      "motor_velocity": -0.00015464643554953877,
+      "error_code": 0
+    },
+    "idx23_arm_l_joint3": {
+      "motor_position": -1.0481708699959944,
+      "motor_velocity": -3.727093945565894e-05,
+      "error_code": 0
+    },
+    "idx24_arm_l_joint4": {
+      "motor_position": -1.9008756762026497,
+      "motor_velocity": 2.8162928527587943e-05,
+      "error_code": 0
+    },
+    "idx25_arm_l_joint5": {
+      "motor_position": -0.6163780482335066,
+      "motor_velocity": -0.0008970192341659393,
+      "error_code": 0
+    },
+    "idx26_arm_l_joint6": {
+      "motor_position": -0.10531760815277166,
+      "motor_velocity": -0.0003934421036428562,
+      "error_code": 0
+    },
+    "idx27_arm_l_joint7": {
+      "motor_position": 0.23847481044518476,
+      "motor_velocity": -0.0004127367057404803,
+      "error_code": 0
+    },
+    "idx61_arm_r_joint1": {
+      "motor_position": -0.44336648709629506,
+      "motor_velocity": -0.0002390353525914246,
+      "error_code": 0
+    },
+    "idx62_arm_r_joint2": {
+      "motor_position": -1.3908861963937278,
+      "motor_velocity": 0.00016258598454933749,
+      "error_code": 0
+    },
+    "idx63_arm_r_joint3": {
+      "motor_position": 1.066412777777932,
+      "motor_velocity": 5.656554155328302e-05,
+      "error_code": 0
+    },
+    "idx64_arm_r_joint4": {
+      "motor_position": -1.785035439213979,
+      "motor_velocity": -0.0002356098616393102,
+      "error_code": 0
+    },
+    "idx65_arm_r_joint5": {
+      "motor_position": 0.2988258091193227,
+      "motor_velocity": 0.0005890246540982755,
+      "error_code": 0
+    },
+    "idx66_arm_r_joint6": {
+      "motor_position": -0.30206993880120275,
+      "motor_velocity": -5.668538380233659e-05,
+      "error_code": 0
+    },
+    "idx67_arm_r_joint7": {
+      "motor_position": -0.12190437463303042,
+      "motor_velocity": -0.00047709199348224516,
+      "error_code": 0
+    },
+    "idx01_body_joint1": {
+      "motor_position": -0.697728882144884,
+      "motor_velocity": 0.0,
+      "error_code": 0
+    },
+    "idx02_body_joint2": {
+      "motor_position": 1.570343644139677,
+      "motor_velocity": 0.0,
+      "error_code": 0
+    },
+    "idx03_body_joint3": {
+      "motor_position": -0.8717550229176461,
+      "motor_velocity": 0.0,
+      "error_code": 0
+    },
+    "idx04_body_joint4": {
+      "motor_position": 0.0,
+      "motor_velocity": 0.0,
+      "error_code": 0
+    },
+    "idx05_body_joint5": {
+      "motor_position": 0.0,
+      "motor_velocity": 0.0,
+      "error_code": 0
+    },
+    "idx11_head_joint1": {
+      "motor_position": 0.0,
+      "motor_velocity": 0.0,
+      "error_code": 0
+    },
+    "idx12_head_joint2": {
+      "motor_position": 0.0,
+      "motor_velocity": 0.0,
+      "error_code": 0
+    },
+    "idx13_head_joint3": {
+      "motor_position": 0.42858397167882323,
+      "motor_velocity": 0.0,
+      "error_code": 0
+    }
+  },
+  "max_drift_rad": 6.47148144888865e-06,
+  "left_arm_rad": [
+    0.45792267646915247,
+    -1.3633384580779482,
+    -1.0481708699959944,
+    -1.9008756762026497,
+    -0.6163780482335066,
+    -0.10531760815277166,
+    0.23847481044518476
+  ],
+  "right_arm_rad": [
+    -0.44336648709629506,
+    -1.3908861963937278,
+    1.066412777777932,
+    -1.785035439213979,
+    0.2988258091193227,
+    -0.30206993880120275,
+    -0.12190437463303042
+  ],
+  "waist_rad": [
+    -0.697728882144884,
+    1.570343644139677,
+    -0.8717550229176461,
+    0.0,
+    0.0
+  ],
+  "head_rad": [
+    0.0,
+    0.0,
+    0.42858397167882323
+  ],
+  "visual_clearance_verified": false
+}

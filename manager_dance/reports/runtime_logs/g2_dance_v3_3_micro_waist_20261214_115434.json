@@ -1,0 +1,272 @@
+{
+  "program": "G2_HBFS_DANCE_V3_3",
+  "version": "3.3.1-group-preflight-fix",
+  "mode": "REAL_MOTION_MICRO_TEST",
+  "group": "waist",
+  "controlled_joints": [
+    "idx01_body_joint1",
+    "idx02_body_joint2",
+    "idx03_body_joint3",
+    "idx04_body_joint4",
+    "idx05_body_joint5"
+  ],
+  "full_dance_plan_generated": false,
+  "joint_state_nums": 22,
+  "joint_error_codes": {
+    "idx01_body_joint1": 0,
+    "idx02_body_joint2": 0,
+    "idx03_body_joint3": 0,
+    "idx04_body_joint4": 0,
+    "idx05_body_joint5": 0,
+    "idx11_head_joint1": 0,
+    "idx12_head_joint2": 0,
+    "idx13_head_joint3": 0,
+    "idx21_arm_l_joint1": 0,
+    "idx22_arm_l_joint2": 0,
+    "idx23_arm_l_joint3": 0,
+    "idx24_arm_l_joint4": 0,
+    "idx25_arm_l_joint5": 0,
+    "idx26_arm_l_joint6": 0,
+    "idx27_arm_l_joint7": 0,
+    "idx61_arm_r_joint1": 0,
+    "idx62_arm_r_joint2": 0,
+    "idx63_arm_r_joint3": 0,
+    "idx64_arm_r_joint4": 0,
+    "idx65_arm_r_joint5": 0,
+    "idx66_arm_r_joint6": 0,
+    "idx67_arm_r_joint7": 0
+  },
+  "baseline_motor_position": {
+    "idx01_body_joint1": -0.6978247407831482,
+    "idx02_body_joint2": 1.570439502777941,
+    "idx03_body_joint3": -0.8719467401941743,
+    "idx04_body_joint4": 0.0,
+    "idx05_body_joint5": 0.0,
+    "idx11_head_joint1": 0.0,
+    "idx12_head_joint2": 0.0,
+    "idx13_head_joint3": 0.42858397167882323,
+    "idx21_arm_l_joint1": 1.5712486314165328,
+    "idx22_arm_l_joint2": -1.567894396668335,
+    "idx23_arm_l_joint3": -1.5708702694625627,
+    "idx24_arm_l_joint4": -1.5713890665587154,
+    "idx25_arm_l_joint5": -0.0004000334273408024,
+    "idx26_arm_l_joint6": 0.000505254922009833,
+    "idx27_arm_l_joint7": 0.0003491004714930369,
+    "idx61_arm_r_joint1": -1.5718152855174745,
+    "idx62_arm_r_joint2": -1.5627236530301074,
+    "idx63_arm_r_joint3": 1.5737407310118936,
+    "idx64_arm_r_joint4": -1.5695051464035934,
+    "idx65_arm_r_joint5": 0.0018383801004816982,
+    "idx66_arm_r_joint6": 0.0010517355776940927,
+    "idx67_arm_r_joint7": -0.0055961536618053045
+  },
+  "limits": {
+    "idx01_body_joint1": {
+      "min": -1.0822,
+      "max": 0.0001
+    },
+    "idx02_body_joint2": {
+      "min": -0.0001,
+      "max": 2.653
+    },
+    "idx03_body_joint3": {
+      "min": -1.907,
+      "max": 1.039
+    },
+    "idx04_body_joint4": {
+      "min": -0.4364,
+      "max": 0.4364
+    },
+    "idx05_body_joint5": {
+      "min": -3.0456,
+      "max": 3.0456
+    },
+    "idx11_head_joint1": {
+      "min": -0.781,
+      "max": 0.781
+    },
+    "idx12_head_joint2": {
+      "min": -0.151,
+      "max": 0.151
+    },
+    "idx13_head_joint3": {
+      "min": -0.0181,
+      "max": 0.5231
+    },
+    "idx21_arm_l_joint1": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx22_arm_l_joint2": {
+      "min": -2.0595,
+      "max": 2.0595
+    },
+    "idx23_arm_l_joint3": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx24_arm_l_joint4": {
+      "min": -2.4959,
+      "max": 1.0123
+    },
+    "idx25_arm_l_joint5": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx26_arm_l_joint6": {
+      "min": -1.0123,
+      "max": 1.0123
+    },
+    "idx27_arm_l_joint7": {
+      "min": -1.5359,
+      "max": 1.5359
+    },
+    "idx61_arm_r_joint1": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx62_arm_r_joint2": {
+      "min": -2.0595,
+      "max": 2.0595
+    },
+    "idx63_arm_r_joint3": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx64_arm_r_joint4": {
+      "min": -2.4959,
+      "max": 1.0123
+    },
+    "idx65_arm_r_joint5": {
+      "min": -3.0718,
+      "max": 3.0718
+    },
+    "idx66_arm_r_joint6": {
+      "min": -1.0123,
+      "max": 1.0123
+    },
+    "idx67_arm_r_joint7": {
+      "min": -1.5359,
+      "max": 1.5359
+    }
+  },
+  "whole_body_status": {
+    "timestamp": 0,
+    "right_arm_error": 0,
+    "left_arm_error": 0,
+    "right_arm_control": false,
+    "left_arm_control": false,
+    "right_arm_estop": false,
+    "left_arm_estop": false,
+    "right_end_error": 0,
+    "left_end_error": 0,
+    "right_end_model": "o10_t2",
+    "left_end_model": "o10_t2",
+    "waist_error": 0,
+    "lift_error": 0,
+    "neck_error": 0,
+    "chassis_error": 0
+  },
+  "reset_vs_reference_rad": {
+    "idx01_body_joint1": 9.6e-05,
+    "idx02_body_joint2": -9.6e-05,
+    "idx03_body_joint3": 0.000192,
+    "idx04_body_joint4": 0.0,
+    "idx05_body_joint5": 0.0,
+    "idx11_head_joint1": -0.001035,
+    "idx12_head_joint2": 0.0,
+    "idx13_head_joint3": -0.005176,
+    "idx21_arm_l_joint1": 0.075658,
+    "idx22_arm_l_joint2": -0.007459,
+    "idx23_arm_l_joint3": 0.092811,
+    "idx24_arm_l_joint4": 0.034509,
+    "idx25_arm_l_joint5": 0.001033,
+    "idx26_arm_l_joint6": 0.010702,
+    "idx27_arm_l_joint7": -0.050217,
+    "idx61_arm_r_joint1": -0.001092,
+    "idx62_arm_r_joint2": 0.007012,
+    "idx63_arm_r_joint3": 0.003206,
+    "idx64_arm_r_joint4": 0.002096,
+    "idx65_arm_r_joint5": 0.001697,
+    "idx66_arm_r_joint6": 0.006274,
+    "idx67_arm_r_joint7": -0.006529
+  },
+  "noncontrolled_joints_not_checked_against_dance_margin": true,
+  "execution": {
+    "controlled_joints": [
+      "idx01_body_joint1",
+      "idx02_body_joint2",
+      "idx03_body_joint3",
+      "idx04_body_joint4",
+      "idx05_body_joint5"
+    ],
+    "outward": {
+      "sent_servo_points": 201,
+      "max_lateness_s": 0.000115,
+      "feedback_samples": 19,
+      "max_tracking_error_rad": 0.007937,
+      "max_tracking_error_by_joint_rad": {
+        "idx01_body_joint1": 0.003796,
+        "idx02_body_joint2": 0.003796,
+        "idx03_body_joint3": 0.006125,
+        "idx04_body_joint4": 0.003878,
+        "idx05_body_joint5": 0.007937
+      }
+    },
+    "peak_motor_position": {
+      "idx01_body_joint1": -0.677982002662478,
+      "idx02_body_joint2": 1.589994664983819,
+      "idx03_body_joint3": -0.9015670594177834,
+      "idx04_body_joint4": 0.019938596758934293,
+      "idx05_body_joint5": 0.03949375896481216
+    },
+    "peak_error_codes": {
+      "idx01_body_joint1": 0,
+      "idx02_body_joint2": 0,
+      "idx03_body_joint3": 0,
+      "idx04_body_joint4": 0,
+      "idx05_body_joint5": 0
+    },
+    "peak_progress_rad": {
+      "idx01_body_joint1": 0.019842738120670167,
+      "idx02_body_joint2": 0.01955516220587805,
+      "idx03_body_joint3": -0.029620319223609082,
+      "idx04_body_joint4": 0.019938596758934293,
+      "idx05_body_joint5": 0.03949375896481216
+    },
+    "inward": {
+      "sent_servo_points": 200,
+      "max_lateness_s": 0.000203,
+      "feedback_samples": 19,
+      "max_tracking_error_rad": 0.007801,
+      "max_tracking_error_by_joint_rad": {
+        "idx01_body_joint1": 0.004004,
+        "idx02_body_joint2": 0.003948,
+        "idx03_body_joint3": 0.005827,
+        "idx04_body_joint4": 0.003757,
+        "idx05_body_joint5": 0.007801
+      }
+    }
+  },
+  "after_motor_position": {
+    "idx01_body_joint1": -0.6976330235066199,
+    "idx02_body_joint2": 1.5705353614162052,
+    "idx03_body_joint3": -0.8721384574707024,
+    "idx04_body_joint4": 0.0,
+    "idx05_body_joint5": 0.0
+  },
+  "after_error_codes": {
+    "idx01_body_joint1": 0,
+    "idx02_body_joint2": 0,
+    "idx03_body_joint3": 0,
+    "idx04_body_joint4": 0,
+    "idx05_body_joint5": 0
+  },
+  "return_error_rad": {
+    "idx01_body_joint1": 0.0001917172765282249,
+    "idx02_body_joint2": 9.585863826422347e-05,
+    "idx03_body_joint3": 0.00019171727652811388,
+    "idx04_body_joint4": 0.0,
+    "idx05_body_joint5": 0.0
+  }
+}
