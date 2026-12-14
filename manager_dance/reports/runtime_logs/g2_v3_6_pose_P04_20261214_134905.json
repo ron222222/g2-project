@@ -1,0 +1,28 @@
+{
+  "pose": "P04",
+  "positions_rad": {
+    "idx01_body_joint1": 0.0,
+    "idx02_body_joint2": 0.0,
+    "idx03_body_joint3": 0.0,
+    "idx04_body_joint4": 0.0,
+    "idx05_body_joint5": 0.0,
+    "idx11_head_joint1": 0.0,
+    "idx12_head_joint2": 0.0,
+    "idx13_head_joint3": 0.0,
+    "idx21_arm_l_joint1": -1.1850266737392607,
+    "idx22_arm_l_joint2": -0.647166470766506,
+    "idx23_arm_l_joint3": -0.41048259287803185,
+    "idx24_arm_l_joint4": -1.4652900869421146,
+    "idx25_arm_l_joint5": -0.2158701654287012,
+    "idx26_arm_l_joint6": -0.5840103345556252,
+    "idx27_arm_l_joint7": -0.25815470537351604,
+    "idx61_arm_r_joint1": 1.6079726408080735,
+    "idx62_arm_r_joint2": -0.5748965512258915,
+    "idx63_arm_r_joint3": -0.32592022415434907,
+    "idx64_arm_r_joint4": -0.11253786397375089,
+    "idx65_arm_r_joint5": 0.2187892829311479,
+    "idx66_arm_r_joint6": 0.15103790553570318,
+    "idx67_arm_r_joint7": 0.20130885279969674
+  },
+  "drift_rad": 9.467537675167392e-06
+}

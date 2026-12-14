@@ -1,0 +1,29 @@
+{
+  "beat": 3,
+  "joint_count": 22,
+  "positions_rad": {
+    "idx01_body_joint1": -0.08739693231731366,
+    "idx02_body_joint2": 0.0668009029671559,
+    "idx03_body_joint3": 0.5124437136160618,
+    "idx04_body_joint4": 0.0,
+    "idx05_body_joint5": 0.0,
+    "idx11_head_joint1": 0.0,
+    "idx12_head_joint2": 0.0,
+    "idx13_head_joint3": 0.0,
+    "idx21_arm_l_joint1": 1.0737534950329182,
+    "idx22_arm_l_joint2": -1.497975382579988,
+    "idx23_arm_l_joint3": -1.169471239693795,
+    "idx24_arm_l_joint4": -2.0161786603888134,
+    "idx25_arm_l_joint5": 0.12274171242716769,
+    "idx26_arm_l_joint6": -0.22501628619197123,
+    "idx27_arm_l_joint7": 0.029050959593074865,
+    "idx61_arm_r_joint1": -1.2698731884354497,
+    "idx62_arm_r_joint2": -1.3430334360179912,
+    "idx63_arm_r_joint3": 1.438996577657513,
+    "idx64_arm_r_joint4": -2.1560026869960764,
+    "idx65_arm_r_joint5": 0.7495454371170892,
+    "idx66_arm_r_joint6": -0.1612254554432487,
+    "idx67_arm_r_joint7": 0.11652621402225355
+  },
+  "max_drift_rad": 2.4927187803114315e-05
+}
