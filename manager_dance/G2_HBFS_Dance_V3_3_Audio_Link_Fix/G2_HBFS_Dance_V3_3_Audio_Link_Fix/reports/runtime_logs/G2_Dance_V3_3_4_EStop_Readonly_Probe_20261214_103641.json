@@ -1,0 +1,220 @@
+{
+  "program": "G2_Dance_V3_3_4_EStop_Readonly_Probe",
+  "version": "3.3.4",
+  "mode": "READ_ONLY",
+  "timestamp": "2026-12-14T10:36:35.601124+08:00",
+  "commands_sent": 0,
+  "control_requested": false,
+  "readings": [
+    {
+      "sample": 1,
+      "timestamp": "2026-12-14T10:36:37.257037+08:00",
+      "read_errors": {},
+      "chassis_power": {
+        "emergency_stop_pedal_state": 0,
+        "emergency_stop_pedal_fault_state": 1,
+        "battery_main_power_switch_state": 1,
+        "battery_main_power_switch_fault_state": 0,
+        "chassis_power_board_state": 1,
+        "chassis_power_board_fault_state": 0,
+        "chassis_left_traction_motor_power_state": 1,
+        "chassis_right_traction_motor_power_state": 1,
+        "chassis_left_steering_motor_power_state": 1,
+        "chassis_right_steering_motor_power_state": 1,
+        "charge_plug_insert_state": 0,
+        "power_48v_bus_power_on_fault_state": 0,
+        "chassis_board_12v_output_fault_state": 0,
+        "chassis_board_5v_output_fault_state": 0
+      },
+      "whole_body": {
+        "chassis_error": 0,
+        "neck_error": 0,
+        "waist_error": 0,
+        "left_arm_error": 0,
+        "right_arm_error": 0,
+        "left_arm_estop": false,
+        "right_arm_estop": false
+      },
+      "pnc": {
+        "state": 7,
+        "type": 3,
+        "id": 2328851287,
+        "message": ""
+      }
+    },
+    {
+      "sample": 2,
+      "timestamp": "2026-12-14T10:36:38.257798+08:00",
+      "read_errors": {},
+      "chassis_power": {
+        "emergency_stop_pedal_state": 0,
+        "emergency_stop_pedal_fault_state": 1,
+        "battery_main_power_switch_state": 1,
+        "battery_main_power_switch_fault_state": 0,
+        "chassis_power_board_state": 1,
+        "chassis_power_board_fault_state": 0,
+        "chassis_left_traction_motor_power_state": 1,
+        "chassis_right_traction_motor_power_state": 1,
+        "chassis_left_steering_motor_power_state": 1,
+        "chassis_right_steering_motor_power_state": 1,
+        "charge_plug_insert_state": 0,
+        "power_48v_bus_power_on_fault_state": 0,
+        "chassis_board_12v_output_fault_state": 0,
+        "chassis_board_5v_output_fault_state": 0
+      },
+      "whole_body": {
+        "chassis_error": 0,
+        "neck_error": 0,
+        "waist_error": 0,
+        "left_arm_error": 0,
+        "right_arm_error": 0,
+        "left_arm_estop": false,
+        "right_arm_estop": false
+      },
+      "pnc": {
+        "state": 7,
+        "type": 3,
+        "id": 2328851287,
+        "message": ""
+      }
+    },
+    {
+      "sample": 3,
+      "timestamp": "2026-12-14T10:36:39.258804+08:00",
+      "read_errors": {},
+      "chassis_power": {
+        "emergency_stop_pedal_state": 0,
+        "emergency_stop_pedal_fault_state": 1,
+        "battery_main_power_switch_state": 1,
+        "battery_main_power_switch_fault_state": 0,
+        "chassis_power_board_state": 1,
+        "chassis_power_board_fault_state": 0,
+        "chassis_left_traction_motor_power_state": 1,
+        "chassis_right_traction_motor_power_state": 1,
+        "chassis_left_steering_motor_power_state": 1,
+        "chassis_right_steering_motor_power_state": 1,
+        "charge_plug_insert_state": 0,
+        "power_48v_bus_power_on_fault_state": 0,
+        "chassis_board_12v_output_fault_state": 0,
+        "chassis_board_5v_output_fault_state": 0
+      },
+      "whole_body": {
+        "chassis_error": 0,
+        "neck_error": 0,
+        "waist_error": 0,
+        "left_arm_error": 0,
+        "right_arm_error": 0,
+        "left_arm_estop": false,
+        "right_arm_estop": false
+      },
+      "pnc": {
+        "state": 7,
+        "type": 3,
+        "id": 2328851287,
+        "message": ""
+      }
+    },
+    {
+      "sample": 4,
+      "timestamp": "2026-12-14T10:36:40.260053+08:00",
+      "read_errors": {},
+      "chassis_power": {
+        "emergency_stop_pedal_state": 0,
+        "emergency_stop_pedal_fault_state": 1,
+        "battery_main_power_switch_state": 1,
+        "battery_main_power_switch_fault_state": 0,
+        "chassis_power_board_state": 1,
+        "chassis_power_board_fault_state": 0,
+        "chassis_left_traction_motor_power_state": 1,
+        "chassis_right_traction_motor_power_state": 1,
+        "chassis_left_steering_motor_power_state": 1,
+        "chassis_right_steering_motor_power_state": 1,
+        "charge_plug_insert_state": 0,
+        "power_48v_bus_power_on_fault_state": 0,
+        "chassis_board_12v_output_fault_state": 0,
+        "chassis_board_5v_output_fault_state": 0
+      },
+      "whole_body": {
+        "chassis_error": 0,
+        "neck_error": 0,
+        "waist_error": 0,
+        "left_arm_error": 0,
+        "right_arm_error": 0,
+        "left_arm_estop": false,
+        "right_arm_estop": false
+      },
+      "pnc": {
+        "state": 7,
+        "type": 3,
+        "id": 2328851287,
+        "message": ""
+      }
+    },
+    {
+      "sample": 5,
+      "timestamp": "2026-12-14T10:36:41.260794+08:00",
+      "read_errors": {},
+      "chassis_power": {
+        "emergency_stop_pedal_state": 0,
+        "emergency_stop_pedal_fault_state": 1,
+        "battery_main_power_switch_state": 1,
+        "battery_main_power_switch_fault_state": 0,
+        "chassis_power_board_state": 1,
+        "chassis_power_board_fault_state": 0,
+        "chassis_left_traction_motor_power_state": 1,
+        "chassis_right_traction_motor_power_state": 1,
+        "chassis_left_steering_motor_power_state": 1,
+        "chassis_right_steering_motor_power_state": 1,
+        "charge_plug_insert_state": 0,
+        "power_48v_bus_power_on_fault_state": 0,
+        "chassis_board_12v_output_fault_state": 0,
+        "chassis_board_5v_output_fault_state": 0
+      },
+      "whole_body": {
+        "chassis_error": 0,
+        "neck_error": 0,
+        "waist_error": 0,
+        "left_arm_error": 0,
+        "right_arm_error": 0,
+        "left_arm_estop": false,
+        "right_arm_estop": false
+      },
+      "pnc": {
+        "state": 7,
+        "type": 3,
+        "id": 2328851287,
+        "message": ""
+      }
+    }
+  ],
+  "assessment": {
+    "fault_flag_values": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "pedal_state_values": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "chassis_error_values": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "flag_persistent": true,
+    "flag_nonzero_or_unreadable": true,
+    "meaning_of_flag_1": "UNCONFIRMED: SDK documentation names field but does not define 0/1 semantics",
+    "physical_estop_verified_by_software": false,
+    "motion_permission": "NOT_GRANTED",
+    "next_step": "If flag persists, compare against HMI and have authorized service verify field semantics, wiring and diagnostics."
+  },
+  "gdk_release": "GDKRes.kSuccess"
+}
