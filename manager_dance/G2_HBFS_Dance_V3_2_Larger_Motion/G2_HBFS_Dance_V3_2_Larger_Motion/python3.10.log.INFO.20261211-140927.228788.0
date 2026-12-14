@@ -1,0 +1,342 @@
+Log file created at: 2026/12/11 14:09:27
+Running on machine: isaac-workstation
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I1211 14:09:27.543552 228788 dylog_impl.cpp:641] [DYLOG] set dylog default level to INFO
+W1211 14:09:27.543565 228788 dylog_impl.cpp:681] [DYLOG] can't find available soc record file with path : /proc/device-tree/model, use s1
+I1211 14:09:27.543566 228788 dylog_impl.cpp:690] [DYLOG] soc num : s1
+I1211 14:09:27.543567 228788 dylog_impl.cpp:695] [DYLOG] can't read scene_mode, use sud
+W1211 14:09:27.543569 228788 dylog_impl.cpp:757] [DYLOG] can't find available json config file with path : /home/agi/app/conf/scene_server/dylog_sud_default.json, use default.
+I1211 14:09:27.543589 228788 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/cosine_internal
+I1211 14:09:27.545406 228788 cosine_bus_manager.cpp:306] [cosine_internal][CosineBusManager] initial cosine_bus_config:
+I1211 14:09:27.545876 228788 cosine_bus_global_sync.cpp:30] [cosine_internal][BusGlobalSync] set default middleware name:aorta
+I1211 14:09:27.545885 228788 scheduler_classic.cpp:28] [cosine_internal]Proc number set to be: 1
+I1211 14:09:27.546235 228788 dynamic_object.cpp:521] [cosine_internal][DynamicObject] open libdynamic_aorta.so success.
+I1211 14:09:27.546300 228788 dynamic_object.cpp:581] [cosine_internal][DynamicObject] Successfully enumerated 66 symbols in libdynamic_aorta.so
+I1211 14:09:27.546303 228788 resource_loader.cpp:13] [cosine_internal][ResourceLoader] Attempting to load function: aorta_get_object
+I1211 14:09:27.546303 228788 resource_loader.cpp:17] [cosine_internal][ResourceLoader] Trying address() method for C++ symbol: aorta_get_object
+I1211 14:09:27.546305 228788 resource_loader.cpp:20] [cosine_internal][ResourceLoader] Successfully loaded C++ symbol: aorta_get_object
+I1211 14:09:27.546305 228788 resource_loader.cpp:13] [cosine_internal][ResourceLoader] Attempting to load function: aorta_call_object_func
+I1211 14:09:27.546306 228788 resource_loader.cpp:17] [cosine_internal][ResourceLoader] Trying address() method for C++ symbol: aorta_call_object_func
+I1211 14:09:27.546307 228788 resource_loader.cpp:20] [cosine_internal][ResourceLoader] Successfully loaded C++ symbol: aorta_call_object_func
+I1211 14:09:27.546308 228788 resource_loader.cpp:13] [cosine_internal][ResourceLoader] Attempting to load function: aorta_clean_up
+I1211 14:09:27.546309 228788 resource_loader.cpp:17] [cosine_internal][ResourceLoader] Trying address() method for C++ symbol: aorta_clean_up
+I1211 14:09:27.546314 228788 resource_loader.cpp:25] [cosine_internal][ResourceLoader] C++ symbol failed, trying c_address() method for C symbol: aorta_clean_up
+I1211 14:09:27.546316 228788 resource_loader.cpp:28] [cosine_internal][ResourceLoader] Successfully loaded C symbol: aorta_clean_up
+I1211 14:09:27.546319 228788 aorta_component.cpp:85] [cosine_internal][AortaComponent] use env var [LOCATOR_IP]:10.42.1.11
+I1211 14:09:27.546319 228788 aorta_component.cpp:100] [cosine_internal][AortaComponent] use env var [AORTA_DISCOVERY_URI]:http://10.42.1.101:2379
+I1211 14:09:27.546320 228788 aorta_component.cpp:106] [cosine_internal][AortaComponent] use env var [AORTA_DISPATCHER_THREAD_NUM]:6
+I1211 14:09:27.546321 228788 aorta_component.cpp:496] [cosine_internal][AortaComponent] locator_ip: 10.42.1.11; Check network before domain init 
+I1211 14:09:27.546330 228788 aorta_component.cpp:515] [cosine_internal][AortaComponent] Network check start. locator_ip: 10.42.1.11, timeout: 60 seconds , check_start_time: 1796969367
+I1211 14:09:27.546335 228788 aorta_component.cpp:526] [cosine_internal][AortaComponent] locator_ip: 10.42.1.11; network is ready.
+I1211 14:09:27.546346 228788 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/aorta
+I1211 14:09:27.546371 228788 os.cc:88] [aorta]Got host_id from system files: 607f2788553644599e19b319b3e3f373
+I1211 14:09:27.546416 228788 diagnosis.cc:223] [aorta]diagnosis is disabled, tcp client will not be started
+I1211 14:09:27.546427 228788 message_monitor_config.cc:398] [aorta]run in  mode
+I1211 14:09:27.546741 228788 domain_impl.cc:58] [aorta]aorta version:13d7ed3265
+I1211 14:09:27.546746 228788 json_comm.cc:35] [aorta]file path:  not exist.
+I1211 14:09:27.546748 228788 message_monitor_config.cc:398] [aorta]run in  mode
+W1211 14:09:27.546752 228788 transport_config.cc:91] [aorta]Failed to open the file /home/agi/app/conf/aorta/function/aorta_transport_conf.json
+I1211 14:09:27.546756 228788 discovery_factory.cc:14] [aorta]type:1, host:10.42.1.101, port:2379, ttl:15, minor_cycle:100, major_cycle:3
+I1211 14:09:27.546911 228788 config.cc:53] [aorta]AORTA_IP_MASK not set.
+I1211 14:09:27.546912 228788 discovery.cc:245] [aorta]get ip masks empty.
+I1211 14:09:27.546913 228788 config.cc:200] [aorta]AORTA_EXTRA_LOCAL_IPS not set.
+I1211 14:09:27.546914 228788 discovery.cc:266] [aorta]local_publisher_ips_ empty.
+I1211 14:09:27.546917 228788 config.cc:124] [aorta]ip match, ip:127.0.0.1
+I1211 14:09:27.546919 228788 config.cc:124] [aorta]ip match, ip:172.20.10.2
+I1211 14:09:27.546921 228788 discovery.cc:275] [aorta]default emplace ip:10.42.1.11
+I1211 14:09:27.546922 228788 centralized_discovery.cc:55] [aorta]lease_ttl_:15
+I1211 14:09:27.547437 228788 aorta_component.cpp:561] [cosine_internal][AortaComponent] aorta create domain success. uri:http://10.42.1.101:2379
+I1211 14:09:27.547468 228788 aorta_component.cpp:447] [cosine_internal][AortaComponent] aorta domain created node: python3.10_S1 , domain_uri:http://10.42.1.101:2379
+I1211 14:09:27.547469 228788 aorta_component.cpp:126] [cosine_internal][AortaComponent] aorta component init success. node:python3.10_S1, uri:http://10.42.1.101:2379, locator_kind(1:shm,2:tcp,3:udp):2, locator_ip:10.42.1.11, locator_port:0, aorta_dispatcher_thread_num:6
+I1211 14:09:27.547526 228833 processor.cpp:40] [cosine_internal]processor_tid: 228833
+I1211 14:09:27.547533 228836 executor_impl.cc:91] [aorta]aorta-dispatch0 start spinning
+I1211 14:09:27.547569 228838 executor_impl.cc:91] [aorta]aorta-dispatch2 start spinning
+I1211 14:09:27.547573 228840 executor_impl.cc:91] [aorta]aorta-dispatch4 start spinning
+I1211 14:09:27.547591 228837 executor_impl.cc:91] [aorta]aorta-dispatch1 start spinning
+I1211 14:09:27.547580 228839 executor_impl.cc:91] [aorta]aorta-dispatch3 start spinning
+I1211 14:09:27.547587 228841 executor_impl.cc:91] [aorta]aorta-dispatch5 start spinning
+I1211 14:09:27.552111 228788 node_impl.cc:616] [aorta]Created Client for Service /gdk/config_service, uid:a96eb2dd-bd04-4cac-9f31-18a3b54788f0-519830475201435545 topic_uid:-1
+I1211 14:09:27.552115 228788 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /gdk/config_service with req type: /gdk/config_service_req and res type: /gdk/config_service_res
+I1211 14:09:27.552117 228788 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /gdk/config_service with middleware: aorta
+I1211 14:09:27.552134 228788 node_impl.cc:616] [aorta]Created Client for Service /gdk/camera_conf_service, uid:97eba148-bc65-4569-abaf-476d560bdb55-11138036430348969529 topic_uid:-1
+I1211 14:09:27.552134 228788 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /gdk/camera_conf_service with req type: /gdk/camera_conf_service_req and res type: /gdk/camera_conf_service_res
+I1211 14:09:27.552134 228788 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /gdk/camera_conf_service with middleware: aorta
+I1211 14:09:27.552210 228843 executor_impl.cc:188] [aorta]aorta-task0 start spinning
+I1211 14:09:27.563931 228835 centralized_discovery.cc:1110] [aorta]poll thread: revision:4491
+I1211 14:09:27.563946 228835 centralized_discovery.cc:1123] [aorta]inotify_fd_:12 inotify_watch_:-1 inotify_watch_path:/home/agi/app/conf/aorta/function
+I1211 14:09:27.564976 228835 centralized_discovery.cc:615] [aorta]grant lease for node python3.10_S1 lease_id = 7587899490921279256
+I1211 14:09:27.565894 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.566087 228842 tcp_client.cc:43] [aorta][Client][/gdk/config_service]Receive new channel to 10.42.1.101:44607
+I1211 14:09:27.566102 228835 client_impl.cc:87] [aorta][Client][/gdk/config_service]Connect to 10.42.1.101:44607 successfully
+I1211 14:09:27.566792 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.567032 228842 tcp_client.cc:43] [aorta][Client][/gdk/camera_conf_service]Receive new channel to 10.42.1.101:38345
+I1211 14:09:27.567039 228835 client_impl.cc:87] [aorta][Client][/gdk/camera_conf_service]Connect to 10.42.1.101:38345 successfully
+I1211 14:09:27.567303 228788 client_impl.cc:31] [aorta][Client][/gdk/config_service]The tcp client is connected!
+I1211 14:09:27.567310 228788 client_impl.cc:31] [aorta][Client][/gdk/camera_conf_service]The tcp client is connected!
+I1211 14:09:27.567356 228788 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/voice/func_status , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1211 14:09:27.567363 228788 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/voice/func_statushttp://10.42.1.101:2379
+I1211 14:09:27.567380 228788 dynamic_object.cpp:521] [cosine_internal][DynamicObject] open  success.
+I1211 14:09:27.567445 228788 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 1
+I1211 14:09:27.567453 228788 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___voice__func_status, type:genie_msgs.msg.pb.FuncStatus, size:5
+I1211 14:09:27.567473 228788 node_impl.cc:344] [aorta]CreateSubscriber topic:/voice/func_status, uid:fb87e68d-3b57-4a51-925d-d3b8a1df0928-8971134915597747709 topic_uid:-1
+I1211 14:09:27.567530 228788 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/voice/func_status, type:genie_msgs.msg.pb.FuncStatus, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1211 14:09:27.567533 228788 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/voice/func_status, uri:
+I1211 14:09:27.567539 228788 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/voice/asr/text , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1211 14:09:27.567541 228788 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/voice/asr/texthttp://10.42.1.101:2379
+I1211 14:09:27.567561 228788 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___voice__asr__text, type genie_msgs.msg.pb.AsrText, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 2
+I1211 14:09:27.567564 228788 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___voice__asr__text, type:genie_msgs.msg.pb.AsrText, size:5
+I1211 14:09:27.567574 228788 node_impl.cc:344] [aorta]CreateSubscriber topic:/voice/asr/text, uid:a0271327-ed47-45b9-8cb7-f6d6e88d3938-6819520544440619573 topic_uid:-1
+I1211 14:09:27.567581 228788 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/voice/asr/text, type:genie_msgs.msg.pb.AsrText, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1211 14:09:27.567584 228788 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/voice/asr/text, uri:
+I1211 14:09:27.567586 228788 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/launcher/scene_response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1211 14:09:27.567588 228788 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/launcher/scene_responsehttp://10.42.1.101:2379
+I1211 14:09:27.567605 228788 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___launcher__scene_response, type genie_msgs.msg.pb.SceneResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 3
+I1211 14:09:27.567607 228788 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___launcher__scene_response, type:genie_msgs.msg.pb.SceneResponse, size:5
+I1211 14:09:27.567613 228788 node_impl.cc:344] [aorta]CreateSubscriber topic:/launcher/scene_response, uid:9977bf8f-ad46-49f9-988b-6df92dcd94f9-5686948253521442428 topic_uid:-1
+I1211 14:09:27.567620 228788 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/launcher/scene_response, type:genie_msgs.msg.pb.SceneResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1211 14:09:27.567621 228788 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/launcher/scene_response, uri:
+I1211 14:09:27.567636 228788 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/hal/multi_led_strip_control , middleware:aorta
+I1211 14:09:27.567646 228788 tcp_publisher.cc:179] [aorta]topic /hal/multi_led_strip_control, pub_queue_size_ 5, latch_queue_size_ 0
+I1211 14:09:27.567659 228842 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:37449
+I1211 14:09:27.567683 228842 shm_socket_server.cc:101] [aorta][/hal/multi_led_strip_control] bind at pipe sock name d2379|python3.10|p228788|n0|/hal/multi_led_strip_control|p0
+I1211 14:09:27.567692 228788 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:37449, sockname:d2379|python3.10|p228788|n0|/hal/multi_led_strip_control|p0, topic:/hal/multi_led_strip_control, uid:d8add718-256b-4fad-be41-9aae587f37a2-13970307154291046227 topic_uid:-1
+I1211 14:09:27.567696 228788 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/hal/multi_led_strip_control, type:genie_msgs.msg.pb.LedStripArray, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1211 14:09:27.567718 228788 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/hal/multi_led_strip_control, uri:
+I1211 14:09:27.567719 228788 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/GDK
+I1211 14:09:27.567723 228788 publisher.cpp:27] [GDK]create publisher: /hal/multi_led_strip_control type: genie_msgs.msg.pb.LedStripArray qos: 1 1 5 2
+I1211 14:09:27.567735 228788 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/launcher/scene_request , middleware:aorta
+I1211 14:09:27.567744 228788 tcp_publisher.cc:179] [aorta]topic /launcher/scene_request, pub_queue_size_ 5, latch_queue_size_ 0
+I1211 14:09:27.567754 228842 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:34249
+I1211 14:09:27.567756 228835 centralized_discovery.cc:733] [aorta]subscriber uid:fb87e68d-3b57-4a51-925d-d3b8a1df0928-8971134915597747709 topic:/voice/func_status
+I1211 14:09:27.567770 228842 shm_socket_server.cc:101] [aorta][/launcher/scene_request] bind at pipe sock name d2379|python3.10|p228788|n0|/launcher/scene_request|p1
+I1211 14:09:27.567777 228788 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:34249, sockname:d2379|python3.10|p228788|n0|/launcher/scene_request|p1, topic:/launcher/scene_request, uid:45f424a6-1514-4285-87bd-e9cecf17e125-1903601290721935568 topic_uid:-1
+I1211 14:09:27.567781 228788 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/launcher/scene_request, type:genie_msgs.msg.pb.SceneRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1211 14:09:27.567799 228788 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/launcher/scene_request, uri:
+I1211 14:09:27.567801 228788 publisher.cpp:27] [GDK]create publisher: /launcher/scene_request type: genie_msgs.msg.pb.SceneRequest qos: 1 1 5 2
+I1211 14:09:27.567816 228788 node_impl.cc:616] [aorta]Created Client for Service /voice/language, uid:d9298394-e1ae-426d-be0b-d1ba98d7693a-17838196937466883843 topic_uid:-1
+I1211 14:09:27.567816 228788 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /voice/language with req type: /voice/language_req and res type: /voice/language_res
+I1211 14:09:27.567817 228788 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /voice/language with middleware: aorta
+I1211 14:09:27.567827 228788 node_impl.cc:616] [aorta]Created Client for Service /voice/call_req, uid:8019e2c7-3244-454d-acc7-69e6191eb791-5008871903463388271 topic_uid:-1
+I1211 14:09:27.567828 228788 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /voice/call_req with req type: /voice/call_req_req and res type: /voice/call_req_res
+I1211 14:09:27.567828 228788 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /voice/call_req with middleware: aorta
+I1211 14:09:27.567838 228788 node_impl.cc:616] [aorta]Created Client for Service /voice/set_volume, uid:dafa4f11-61cd-4f90-bb4a-64f8ee8b1c99-16506392921443749305 topic_uid:-1
+I1211 14:09:27.567839 228788 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /voice/set_volume with req type: /voice/set_volume_req and res type: /voice/set_volume_res
+I1211 14:09:27.567840 228788 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /voice/set_volume with middleware: aorta
+I1211 14:09:27.567849 228788 node_impl.cc:616] [aorta]Created Client for Service /voice/switch_wakeup, uid:3b2146ad-0a61-4a39-a873-bc9cef81e81f-17842027840797435249 topic_uid:-1
+I1211 14:09:27.567850 228788 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /voice/switch_wakeup with req type: /voice/switch_wakeup_req and res type: /voice/switch_wakeup_res
+I1211 14:09:27.567852 228788 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /voice/switch_wakeup with middleware: aorta
+I1211 14:09:27.567860 228788 node_impl.cc:616] [aorta]Created Client for Service /voice/switch_audio, uid:842e551a-9ada-4407-9c34-0e828b0d47b5-13526173979313462711 topic_uid:-1
+I1211 14:09:27.567862 228788 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /voice/switch_audio with req type: /voice/switch_audio_req and res type: /voice/switch_audio_res
+I1211 14:09:27.567862 228788 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /voice/switch_audio with middleware: aorta
+I1211 14:09:27.567871 228788 node_impl.cc:616] [aorta]Created Client for Service /display/switch_req, uid:d25e05b5-2b6c-4927-bd27-01f0c1b8652e-7241170528895310316 topic_uid:-1
+I1211 14:09:27.567873 228788 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /display/switch_req with req type: /display/switch_req_req and res type: /display/switch_req_res
+I1211 14:09:27.567873 228788 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /display/switch_req with middleware: aorta
+I1211 14:09:27.567883 228788 node_impl.cc:616] [aorta]Created Client for Service /voice/tts/text, uid:375832d1-8264-4aa5-8597-c83f47e3fe52-1260005472449480877 topic_uid:-1
+I1211 14:09:27.567883 228788 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /voice/tts/text with req type: /voice/tts/text_req and res type: /voice/tts/text_res
+I1211 14:09:27.567883 228788 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /voice/tts/text with middleware: aorta
+I1211 14:09:27.567893 228788 node_impl.cc:616] [aorta]Created Client for Service /voice/play_audio, uid:0ec097b4-ad9d-40c3-b215-5e7e48dabe03-16679102983831987523 topic_uid:-1
+I1211 14:09:27.567893 228788 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /voice/play_audio with req type: /voice/play_audio_req and res type: /voice/play_audio_res
+I1211 14:09:27.567894 228788 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /voice/play_audio with middleware: aorta
+I1211 14:09:27.567903 228788 node_impl.cc:616] [aorta]Created Client for Service /display/video_display, uid:6394d446-5fc5-48b7-bd49-768d0ba00ebf-15381046574528523655 topic_uid:-1
+I1211 14:09:27.567904 228788 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /display/video_display with req type: /display/video_display_req and res type: /display/video_display_res
+I1211 14:09:27.567905 228788 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /display/video_display with middleware: aorta
+I1211 14:09:27.568593 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.568614 228835 centralized_discovery.cc:733] [aorta]subscriber uid:a0271327-ed47-45b9-8cb7-f6d6e88d3938-6819520544440619573 topic:/voice/asr/text
+I1211 14:09:27.568789 228844 tcp_subscriber.cc:127] [aorta]subscriber connect to publisher success, topic /voice/func_status, local 10.42.1.11:36729, peer 10.42.1.101:43575
+I1211 14:09:27.569802 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.569823 228835 centralized_discovery.cc:733] [aorta]subscriber uid:9977bf8f-ad46-49f9-988b-6df92dcd94f9-5686948253521442428 topic:/launcher/scene_response
+I1211 14:09:27.569914 228844 tcp_subscriber.cc:127] [aorta]subscriber connect to publisher success, topic /voice/asr/text, local 10.42.1.11:42661, peer 10.42.1.101:43793
+I1211 14:09:27.570747 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.570771 228835 centralized_discovery.cc:681] [aorta]publisher uid:d8add718-256b-4fad-be41-9aae587f37a2-13970307154291046227 topic:/hal/multi_led_strip_control
+I1211 14:09:27.570890 228844 tcp_subscriber.cc:127] [aorta]subscriber connect to publisher success, topic /launcher/scene_response, local 10.42.1.11:44561, peer 10.42.1.101:40295
+I1211 14:09:27.571484 228835 centralized_discovery.cc:681] [aorta]publisher uid:45f424a6-1514-4285-87bd-e9cecf17e125-1903601290721935568 topic:/launcher/scene_request
+I1211 14:09:27.573920 228842 tcp_publisher.cc:219] [aorta]Receive valid sub attr. frame_skip_rate is 1, topic:/hal/multi_led_strip_control,local 10.42.1.11:37449, peer 10.42.1.101:44129
+I1211 14:09:27.577279 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.577443 228842 tcp_client.cc:43] [aorta][Client][/voice/language]Receive new channel to 10.42.1.101:40165
+I1211 14:09:27.577518 228835 client_impl.cc:87] [aorta][Client][/voice/language]Connect to 10.42.1.101:40165 successfully
+I1211 14:09:27.577983 228842 tcp_publisher.cc:219] [aorta]Receive valid sub attr. frame_skip_rate is 1, topic:/launcher/scene_request,local 10.42.1.11:34249, peer 10.42.1.101:45691
+I1211 14:09:27.578366 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.578562 228842 tcp_client.cc:43] [aorta][Client][/voice/call_req]Receive new channel to 10.42.1.101:40311
+I1211 14:09:27.578577 228835 client_impl.cc:87] [aorta][Client][/voice/call_req]Connect to 10.42.1.101:40311 successfully
+I1211 14:09:27.579385 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.579526 228842 tcp_client.cc:43] [aorta][Client][/voice/set_volume]Receive new channel to 10.42.1.101:38641
+I1211 14:09:27.579538 228835 client_impl.cc:87] [aorta][Client][/voice/set_volume]Connect to 10.42.1.101:38641 successfully
+I1211 14:09:27.582175 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.582391 228842 tcp_client.cc:43] [aorta][Client][/voice/switch_wakeup]Receive new channel to 10.42.1.101:42475
+I1211 14:09:27.582401 228835 client_impl.cc:87] [aorta][Client][/voice/switch_wakeup]Connect to 10.42.1.101:42475 successfully
+I1211 14:09:27.583460 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.583568 228842 tcp_client.cc:43] [aorta][Client][/voice/switch_audio]Receive new channel to 10.42.1.101:42675
+I1211 14:09:27.583578 228835 client_impl.cc:87] [aorta][Client][/voice/switch_audio]Connect to 10.42.1.101:42675 successfully
+I1211 14:09:27.584836 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.584959 228842 tcp_client.cc:43] [aorta][Client][/display/switch_req]Receive new channel to 10.42.1.101:35115
+I1211 14:09:27.584968 228835 client_impl.cc:87] [aorta][Client][/display/switch_req]Connect to 10.42.1.101:35115 successfully
+I1211 14:09:27.586027 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.586472 228842 tcp_client.cc:43] [aorta][Client][/voice/tts/text]Receive new channel to 10.42.1.101:43347
+I1211 14:09:27.586483 228835 client_impl.cc:87] [aorta][Client][/voice/tts/text]Connect to 10.42.1.101:43347 successfully
+I1211 14:09:27.587491 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.587810 228842 tcp_client.cc:43] [aorta][Client][/voice/play_audio]Receive new channel to 10.42.1.101:34513
+I1211 14:09:27.587824 228835 client_impl.cc:87] [aorta][Client][/voice/play_audio]Connect to 10.42.1.101:34513 successfully
+I1211 14:09:27.588430 228835 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1211 14:09:27.588577 228842 tcp_client.cc:43] [aorta][Client][/display/video_display]Receive new channel to 10.42.1.101:45897
+I1211 14:09:27.588588 228835 client_impl.cc:87] [aorta][Client][/display/video_display]Connect to 10.42.1.101:45897 successfully
+I1211 14:09:27.590582 228835 watch_state.cc:54] [aorta]watch connect success.
+I1211 14:09:27.593068 228835 centralized_discovery.cc:1615] [aorta]recv watch response created.
+W1211 14:09:27.661160 228844 frame_data_statistics.cc:112] [aorta][Latency] /voice/func_status end to end latency is 1796969367661ms. sqn:210965 pub_ts:0.000000000 tcp size:304 
+W1211 14:09:27.760947 228844 frame_data_statistics.cc:112] [aorta][Latency] /voice/func_status end to end latency is 1796969367760ms. sqn:210966 pub_ts:0.000000000 tcp size:304 
+W1211 14:09:27.862119 228844 frame_data_statistics.cc:112] [aorta][Latency] /voice/func_status end to end latency is 1796969367862ms. sqn:210967 pub_ts:0.000000000 tcp size:304 
+W1211 14:09:27.962354 228844 frame_data_statistics.cc:112] [aorta][Latency] /voice/func_status end to end latency is 1796969367962ms. sqn:210968 pub_ts:0.000000000 tcp size:304 
+W1211 14:09:28.063673 228844 frame_data_statistics.cc:112] [aorta][Latency] /voice/func_status end to end latency is 1796969368063ms. sqn:210969 pub_ts:0.000000000 tcp size:304 
+W1211 14:09:28.163139 228844 frame_data_statistics.cc:112] [aorta][Latency] /voice/func_status end to end latency is 1796969368163ms. sqn:210970 pub_ts:0.000000000 tcp size:304 
+I1211 14:09:28.163216 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 6, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 6
+I1211 14:09:28.265583 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 7, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 7
+I1211 14:09:28.364643 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 8, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 8
+I1211 14:09:28.465547 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 9, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 9
+I1211 14:09:28.565460 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 10, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 10
+I1211 14:09:28.666759 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 11, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 11
+I1211 14:09:28.767689 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 12, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 12
+I1211 14:09:28.868743 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 13, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 13
+I1211 14:09:28.968603 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 14, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 14
+I1211 14:09:29.069099 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 15, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 15
+I1211 14:09:29.170116 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 16, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 16
+I1211 14:09:29.270864 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 17, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 17
+I1211 14:09:29.373657 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 18, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 18
+I1211 14:09:29.473963 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 19, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 19
+I1211 14:09:29.574532 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 20, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 20
+W1211 14:09:29.575099 228788 dds_match.cpp:64] [GDK][Interaction] subscriber topic 'scene_response' not matched by any publisher within 2000 ms
+W1211 14:09:29.608501 228788 dds_match.cpp:64] [GDK][Interaction] subscriber topic 'asr_text' not matched by any publisher within 2000 ms
+W1211 14:09:29.633064 228788 dds_match.cpp:64] [GDK][Interaction] subscriber topic 'func_status' not matched by any publisher within 2000 ms
+I1211 14:09:29.633128 228788 client_impl.cc:31] [aorta][Client][/voice/switch_audio]The tcp client is connected!
+I1211 14:09:29.633134 228788 aorta_client.cpp:101] [cosine_internal][AortaClient] Service is ready: /voice/switch_audio
+I1211 14:09:29.639245 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 21, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 21
+I1211 14:09:29.640023 228788 client_impl.cc:31] [aorta][Client][/voice/set_volume]The tcp client is connected!
+I1211 14:09:29.640043 228788 aorta_client.cpp:101] [cosine_internal][AortaClient] Service is ready: /voice/set_volume
+I1211 14:09:29.673718 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 22, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 22
+I1211 14:09:29.674603 228788 client_impl.cc:31] [aorta][Client][/voice/play_audio]The tcp client is connected!
+I1211 14:09:29.674611 228788 aorta_client.cpp:101] [cosine_internal][AortaClient] Service is ready: /voice/play_audio
+I1211 14:09:29.674677 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 23, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 23
+I1211 14:09:29.775280 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 24, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 24
+I1211 14:09:29.876186 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 25, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 25
+I1211 14:09:29.976140 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 26, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 26
+I1211 14:09:30.076335 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 27, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 27
+I1211 14:09:30.177055 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 28, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 28
+I1211 14:09:30.277196 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 29, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 29
+I1211 14:09:30.377857 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 30, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 30
+I1211 14:09:30.463333 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 31, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 31
+I1211 14:09:30.479504 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 32, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 32
+I1211 14:09:30.580359 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 33, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 33
+I1211 14:09:30.683290 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 34, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 34
+I1211 14:09:30.781205 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 35, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 35
+I1211 14:09:30.881506 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 36, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 36
+I1211 14:09:30.982641 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 37, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 37
+I1211 14:09:31.082585 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 38, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 38
+I1211 14:09:31.183015 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 39, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 39
+I1211 14:09:31.284488 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 40, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 40
+I1211 14:09:31.384188 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 41, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 41
+I1211 14:09:31.490571 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 42, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 42
+I1211 14:09:31.592075 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 43, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 43
+I1211 14:09:31.691671 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 44, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 44
+I1211 14:09:31.794248 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 45, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 45
+I1211 14:09:31.893642 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 46, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 46
+I1211 14:09:31.994089 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 47, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 47
+I1211 14:09:32.094838 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 48, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 48
+I1211 14:09:32.196424 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 49, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 49
+I1211 14:09:32.295702 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 50, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 50
+I1211 14:09:32.397051 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 51, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 51
+I1211 14:09:32.497093 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 52, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 52
+I1211 14:09:32.599637 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 53, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 53
+I1211 14:09:32.698311 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 54, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 54
+I1211 14:09:32.799981 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 55, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 55
+I1211 14:09:32.899427 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 56, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 56
+I1211 14:09:33.000053 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 57, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 57
+I1211 14:09:33.100946 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 58, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 58
+I1211 14:09:33.201615 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 59, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 59
+I1211 14:09:33.302421 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 60, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 60
+I1211 14:09:33.402944 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 61, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 61
+I1211 14:09:33.503175 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 62, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 62
+I1211 14:09:33.603780 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 63, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 63
+I1211 14:09:33.704633 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 64, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 64
+I1211 14:09:33.805065 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 65, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 65
+I1211 14:09:33.905745 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 66, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 66
+I1211 14:09:34.006852 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 67, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 67
+I1211 14:09:34.107506 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 68, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 68
+I1211 14:09:34.208534 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 69, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 69
+I1211 14:09:34.309113 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 70, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 70
+I1211 14:09:34.410043 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 71, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 71
+I1211 14:09:34.511754 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 72, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 72
+I1211 14:09:34.612025 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 73, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 73
+I1211 14:09:34.712848 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 74, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 74
+I1211 14:09:34.813529 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 75, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 75
+I1211 14:09:34.914383 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 76, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 76
+I1211 14:09:35.013517 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 77, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 77
+I1211 14:09:35.114239 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 78, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 78
+I1211 14:09:35.215039 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 79, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 79
+I1211 14:09:35.315989 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 80, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 80
+I1211 14:09:35.416133 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 81, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 81
+I1211 14:09:35.519065 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 82, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 82
+I1211 14:09:35.618901 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 83, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 83
+I1211 14:09:35.723893 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 84, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 84
+I1211 14:09:35.823792 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 85, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 85
+I1211 14:09:35.926734 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 86, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 86
+I1211 14:09:36.026648 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 87, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 87
+I1211 14:09:36.129312 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 88, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 88
+I1211 14:09:36.229646 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 89, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 89
+I1211 14:09:36.334452 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 90, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 90
+I1211 14:09:36.438805 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 91, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 91
+I1211 14:09:36.541242 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 92, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 92
+I1211 14:09:36.640481 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 93, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 93
+I1211 14:09:36.740794 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 94, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 94
+I1211 14:09:36.841367 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 95, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 95
+I1211 14:09:36.942175 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 96, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 96
+I1211 14:09:37.043602 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 97, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 97
+I1211 14:09:37.143824 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 98, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 98
+I1211 14:09:37.244023 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 99, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 99
+I1211 14:09:37.344947 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 100, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 100
+I1211 14:09:37.445350 228838 buffered_data_export.cpp:320] [cosine_internal]successfully expanded buffer [bus_buffer___voice__func_status, type genie_msgs.msg.pb.FuncStatus, block num 101, valid_time 0, transfer_type 0, data_size 112, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1] to size: 101
+W1211 14:09:48.009590 228844 frame_data_statistics.cc:112] [aorta][Latency] /voice/func_status end to end latency is 1796969388009ms. sqn:211170 pub_ts:0.000000000 tcp size:304 
+I1211 14:10:00.469540 228788 interaction.cpp:17] [GDK]Interaction destructor
+I1211 14:10:00.469612 228788 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___voice__asr__text release.
+I1211 14:10:00.469655 228788 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:a0271327-ed47-45b9-8cb7-f6d6e88d3938-6819520544440619573
+I1211 14:10:00.469836 228788 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/voice/asr/texthttp://10.42.1.101:2379 release.
+I1211 14:10:00.469847 228788 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /voice/asr/text
+I1211 14:10:00.469851 228788 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1211 14:10:00.469854 228788 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1211 14:10:00.469867 228788 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___voice__func_status release.
+I1211 14:10:00.469877 228788 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:fb87e68d-3b57-4a51-925d-d3b8a1df0928-8971134915597747709
+I1211 14:10:00.469964 228788 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/voice/func_statushttp://10.42.1.101:2379 release.
+I1211 14:10:00.469971 228788 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /voice/func_status
+I1211 14:10:00.469976 228788 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1211 14:10:00.469980 228788 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1211 14:10:00.469990 228788 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___launcher__scene_response release.
+I1211 14:10:00.469997 228788 dynamic_object.cpp:503] [cosine_internal][DynamicObject] close  success.
+I1211 14:10:00.470003 228788 dynamic_object_manager.cpp:58] [cosine_internal][DynamicObject] bus_buffer___launcher__scene_response erase so[]
+I1211 14:10:00.470014 228788 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:9977bf8f-ad46-49f9-988b-6df92dcd94f9-5686948253521442428
+I1211 14:10:00.470108 228844 communicator_manager.cc:46] [aorta]sub-loop2379-0 exit
+I1211 14:10:00.470260 228788 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/launcher/scene_responsehttp://10.42.1.101:2379 release.
+I1211 14:10:00.470265 228788 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /launcher/scene_response
+I1211 14:10:00.470269 228788 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1211 14:10:00.470273 228788 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+W1211 14:10:00.470441 228788 client_impl.cc:25] [aorta]ClientImpl for /voice/tts/text is deconstructed. uid:375832d1-8264-4aa5-8597-c83f47e3fe52-1260005472449480877
+W1211 14:10:00.470723 228788 client_impl.cc:25] [aorta]ClientImpl for /voice/switch_audio is deconstructed. uid:842e551a-9ada-4407-9c34-0e828b0d47b5-13526173979313462711
+W1211 14:10:00.470897 228788 client_impl.cc:25] [aorta]ClientImpl for /voice/switch_wakeup is deconstructed. uid:3b2146ad-0a61-4a39-a873-bc9cef81e81f-17842027840797435249
+W1211 14:10:00.470984 228788 client_impl.cc:25] [aorta]ClientImpl for /voice/play_audio is deconstructed. uid:0ec097b4-ad9d-40c3-b215-5e7e48dabe03-16679102983831987523
+W1211 14:10:00.471089 228788 client_impl.cc:25] [aorta]ClientImpl for /display/switch_req is deconstructed. uid:d25e05b5-2b6c-4927-bd27-01f0c1b8652e-7241170528895310316
+W1211 14:10:00.471174 228788 client_impl.cc:25] [aorta]ClientImpl for /voice/set_volume is deconstructed. uid:dafa4f11-61cd-4f90-bb4a-64f8ee8b1c99-16506392921443749305
+W1211 14:10:00.471272 228788 client_impl.cc:25] [aorta]ClientImpl for /voice/call_req is deconstructed. uid:8019e2c7-3244-454d-acc7-69e6191eb791-5008871903463388271
+W1211 14:10:00.471354 228788 client_impl.cc:25] [aorta]ClientImpl for /display/video_display is deconstructed. uid:6394d446-5fc5-48b7-bd49-768d0ba00ebf-15381046574528523655
+W1211 14:10:00.471436 228788 client_impl.cc:25] [aorta]ClientImpl for /voice/language is deconstructed. uid:d9298394-e1ae-426d-be0b-d1ba98d7693a-17838196937466883843
+I1211 14:10:00.471531 228788 publisher_impl.cc:145] [aorta]Publisher destory, UnRegisterPublisher uid:45f424a6-1514-4285-87bd-e9cecf17e125-1903601290721935568
+I1211 14:10:00.471698 228788 publisher_impl.cc:145] [aorta]Publisher destory, UnRegisterPublisher uid:d8add718-256b-4fad-be41-9aae587f37a2-13970307154291046227
+I1211 14:10:00.471818 228788 cosine_bus_manager.cpp:374] [cosine_internal][CosineBusManager] release.
+I1211 14:10:00.471830 228788 scheduler.cpp:144] [cosine_internal]Shutdown: Stopping 1 processor threads
+I1211 14:10:00.471835 228788 processor.cpp:73] [cosine_internal]processor 228833 stopping... waiting for thread to join...
+I1211 14:10:00.471858 228833 processor.cpp:60] [cosine_internal]processor_tid: 228833 stopped
+I1211 14:10:00.471921 228788 scheduler.cpp:148] [cosine_internal]Shutdown: All processor threads stopped
+I1211 14:10:00.471926 228788 scheduler.cpp:161] [cosine_internal]Shutdown: Force releasing locks for 0 coroutines
+I1211 14:10:00.471932 228788 aorta_component.cpp:140] [cosine_internal][AortaComponent] release.
+I1211 14:10:00.471971 228843 executor_impl.cc:197] [aorta]aorta-task0 stop spinning
+I1211 14:10:00.472059 228838 executor_impl.cc:184] [aorta]aorta-dispatch2 stop spinning
+I1211 14:10:00.472092 228841 executor_impl.cc:184] [aorta]aorta-dispatch5 stop spinning
+I1211 14:10:00.472123 228836 executor_impl.cc:184] [aorta]aorta-dispatch0 stop spinning
+I1211 14:10:00.472172 228840 executor_impl.cc:184] [aorta]aorta-dispatch4 stop spinning
+I1211 14:10:00.472187 228837 executor_impl.cc:184] [aorta]aorta-dispatch1 stop spinning
+I1211 14:10:00.472199 228839 executor_impl.cc:184] [aorta]aorta-dispatch3 stop spinning

@@ -827,22 +827,22 @@ def audio_test_command(
                 "set_audio_switch(True)", interaction.set_audio_switch(True), gdk
             )
             require_optional_gdk_success("set_volume", interaction.set_volume(volume), gdk)
-            result = interaction.play_audio("/home/agi/gdk_resources/hbfs_chorus_30s.wav")
+            result = interaction.play_audio("/home/agi/gdk_resources/hbfs_mix_5s.wav")
             require_optional_gdk_success("play_audio", result, gdk)
-            time.sleep(test_seconds)
+            time.sleep(30.0)
             report["success"] = True
             print("AUDIO TEST PASS：GDK 已接受音频并完成独立播放窗口；未发送运动指令。")
         except BaseException as exc:
             report["error"] = f"{type(exc).__name__}: {exc}"
             raise
         finally:
-            try:
-                interaction.set_audio_switch(False)
-                time.sleep(0.2)
-                interaction.set_audio_switch(True)
-            except Exception as exc:
-                report["stop_audio_warning"] = f"{type(exc).__name__}: {exc}"
-            write_report("g2_dance_v3_2_audio_test", report, output)
+
+                write_report(
+                    "g2_dance_v3_2_audio_test",
+                    report,
+                    output
+                )
+
 
     with_gdk_session(task)
 
@@ -1239,7 +1239,7 @@ def show_command(audio_path: str, cfg: DanceConfig) -> None:
                     "set_volume", interaction.set_volume(cfg.volume), gdk
                 )
                 require_optional_gdk_success(
-                    "play_audio", interaction.play_audio("/home/agi/gdk_resources/hbfs_chorus_30s.wav"), gdk
+                    "play_audio", interaction.play_audio("/home/agi/gdk_resources/hbfs_mix_5s.wav"), gdk
                 )
             except BaseException as exc:
                 stop.fail("audio", exc)

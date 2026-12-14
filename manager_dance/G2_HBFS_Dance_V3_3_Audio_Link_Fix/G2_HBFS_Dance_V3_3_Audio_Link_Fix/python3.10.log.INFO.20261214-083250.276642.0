@@ -1,0 +1,690 @@
+Log file created at: 2026/12/14 08:32:50
+Running on machine: isaac-workstation
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I1214 08:32:50.686211 276642 dylog_impl.cpp:641] [DYLOG] set dylog default level to INFO
+W1214 08:32:50.686226 276642 dylog_impl.cpp:681] [DYLOG] can't find available soc record file with path : /proc/device-tree/model, use s1
+I1214 08:32:50.686228 276642 dylog_impl.cpp:690] [DYLOG] soc num : s1
+I1214 08:32:50.686229 276642 dylog_impl.cpp:695] [DYLOG] can't read scene_mode, use sud
+W1214 08:32:50.686231 276642 dylog_impl.cpp:757] [DYLOG] can't find available json config file with path : /home/agi/app/conf/scene_server/dylog_sud_default.json, use default.
+I1214 08:32:50.686259 276642 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/cosine_internal
+I1214 08:32:50.688084 276642 cosine_bus_manager.cpp:306] [cosine_internal][CosineBusManager] initial cosine_bus_config:
+I1214 08:32:50.688557 276642 cosine_bus_global_sync.cpp:30] [cosine_internal][BusGlobalSync] set default middleware name:aorta
+I1214 08:32:50.688567 276642 scheduler_classic.cpp:28] [cosine_internal]Proc number set to be: 1
+I1214 08:32:50.688786 276642 dynamic_object.cpp:521] [cosine_internal][DynamicObject] open libdynamic_aorta.so success.
+I1214 08:32:50.688856 276642 dynamic_object.cpp:581] [cosine_internal][DynamicObject] Successfully enumerated 66 symbols in libdynamic_aorta.so
+I1214 08:32:50.688858 276642 resource_loader.cpp:13] [cosine_internal][ResourceLoader] Attempting to load function: aorta_get_object
+I1214 08:32:50.688858 276642 resource_loader.cpp:17] [cosine_internal][ResourceLoader] Trying address() method for C++ symbol: aorta_get_object
+I1214 08:32:50.688860 276642 resource_loader.cpp:20] [cosine_internal][ResourceLoader] Successfully loaded C++ symbol: aorta_get_object
+I1214 08:32:50.688861 276642 resource_loader.cpp:13] [cosine_internal][ResourceLoader] Attempting to load function: aorta_call_object_func
+I1214 08:32:50.688861 276642 resource_loader.cpp:17] [cosine_internal][ResourceLoader] Trying address() method for C++ symbol: aorta_call_object_func
+I1214 08:32:50.688862 276642 resource_loader.cpp:20] [cosine_internal][ResourceLoader] Successfully loaded C++ symbol: aorta_call_object_func
+I1214 08:32:50.688863 276642 resource_loader.cpp:13] [cosine_internal][ResourceLoader] Attempting to load function: aorta_clean_up
+I1214 08:32:50.688864 276642 resource_loader.cpp:17] [cosine_internal][ResourceLoader] Trying address() method for C++ symbol: aorta_clean_up
+I1214 08:32:50.688869 276642 resource_loader.cpp:25] [cosine_internal][ResourceLoader] C++ symbol failed, trying c_address() method for C symbol: aorta_clean_up
+I1214 08:32:50.688870 276642 resource_loader.cpp:28] [cosine_internal][ResourceLoader] Successfully loaded C symbol: aorta_clean_up
+I1214 08:32:50.688872 276642 aorta_component.cpp:85] [cosine_internal][AortaComponent] use env var [LOCATOR_IP]:10.42.1.11
+I1214 08:32:50.688874 276642 aorta_component.cpp:100] [cosine_internal][AortaComponent] use env var [AORTA_DISCOVERY_URI]:http://10.42.1.101:2379
+I1214 08:32:50.688874 276642 aorta_component.cpp:106] [cosine_internal][AortaComponent] use env var [AORTA_DISPATCHER_THREAD_NUM]:6
+I1214 08:32:50.688874 276642 aorta_component.cpp:496] [cosine_internal][AortaComponent] locator_ip: 10.42.1.11; Check network before domain init 
+I1214 08:32:50.688886 276642 aorta_component.cpp:515] [cosine_internal][AortaComponent] Network check start. locator_ip: 10.42.1.11, timeout: 60 seconds , check_start_time: 1797208370
+I1214 08:32:50.688891 276642 aorta_component.cpp:526] [cosine_internal][AortaComponent] locator_ip: 10.42.1.11; network is ready.
+I1214 08:32:50.688905 276642 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/aorta
+I1214 08:32:50.688930 276642 os.cc:88] [aorta]Got host_id from system files: 607f2788553644599e19b319b3e3f373
+I1214 08:32:50.688977 276642 diagnosis.cc:223] [aorta]diagnosis is disabled, tcp client will not be started
+I1214 08:32:50.688988 276642 message_monitor_config.cc:398] [aorta]run in  mode
+I1214 08:32:50.689311 276642 domain_impl.cc:58] [aorta]aorta version:13d7ed3265
+I1214 08:32:50.689316 276642 json_comm.cc:35] [aorta]file path:  not exist.
+I1214 08:32:50.689319 276642 message_monitor_config.cc:398] [aorta]run in  mode
+W1214 08:32:50.689323 276642 transport_config.cc:91] [aorta]Failed to open the file /home/agi/app/conf/aorta/function/aorta_transport_conf.json
+I1214 08:32:50.689327 276642 discovery_factory.cc:14] [aorta]type:1, host:10.42.1.101, port:2379, ttl:15, minor_cycle:100, major_cycle:3
+I1214 08:32:50.689478 276642 config.cc:53] [aorta]AORTA_IP_MASK not set.
+I1214 08:32:50.689479 276642 discovery.cc:245] [aorta]get ip masks empty.
+I1214 08:32:50.689481 276642 config.cc:200] [aorta]AORTA_EXTRA_LOCAL_IPS not set.
+I1214 08:32:50.689482 276642 discovery.cc:266] [aorta]local_publisher_ips_ empty.
+I1214 08:32:50.689486 276642 config.cc:124] [aorta]ip match, ip:127.0.0.1
+I1214 08:32:50.689486 276642 config.cc:124] [aorta]ip match, ip:172.20.10.2
+I1214 08:32:50.689488 276642 discovery.cc:275] [aorta]default emplace ip:10.42.1.11
+I1214 08:32:50.689489 276642 centralized_discovery.cc:55] [aorta]lease_ttl_:15
+I1214 08:32:50.689802 276642 aorta_component.cpp:561] [cosine_internal][AortaComponent] aorta create domain success. uri:http://10.42.1.101:2379
+I1214 08:32:50.689836 276642 aorta_component.cpp:447] [cosine_internal][AortaComponent] aorta domain created node: python3.10_S1 , domain_uri:http://10.42.1.101:2379
+I1214 08:32:50.689837 276642 aorta_component.cpp:126] [cosine_internal][AortaComponent] aorta component init success. node:python3.10_S1, uri:http://10.42.1.101:2379, locator_kind(1:shm,2:tcp,3:udp):2, locator_ip:10.42.1.11, locator_port:0, aorta_dispatcher_thread_num:6
+I1214 08:32:50.689894 276660 processor.cpp:40] [cosine_internal]processor_tid: 276660
+I1214 08:32:50.689929 276663 executor_impl.cc:91] [aorta]aorta-dispatch0 start spinning
+I1214 08:32:50.689936 276667 executor_impl.cc:91] [aorta]aorta-dispatch4 start spinning
+I1214 08:32:50.689967 276664 executor_impl.cc:91] [aorta]aorta-dispatch1 start spinning
+I1214 08:32:50.689972 276666 executor_impl.cc:91] [aorta]aorta-dispatch3 start spinning
+I1214 08:32:50.690021 276668 executor_impl.cc:91] [aorta]aorta-dispatch5 start spinning
+I1214 08:32:50.690105 276665 executor_impl.cc:91] [aorta]aorta-dispatch2 start spinning
+I1214 08:32:50.691386 276662 centralized_discovery.cc:1110] [aorta]poll thread: revision:1
+I1214 08:32:50.691406 276662 centralized_discovery.cc:1123] [aorta]inotify_fd_:12 inotify_watch_:-1 inotify_watch_path:/home/agi/app/conf/aorta/function
+I1214 08:32:50.692193 276662 centralized_discovery.cc:615] [aorta]grant lease for node python3.10_S1 lease_id = 7587899557555040774
+I1214 08:32:50.693375 276662 watch_state.cc:54] [aorta]watch connect success.
+W1214 08:32:50.694149 276662 discovery.cc:917] [aorta]didn't find the service /gdk/config_service in discovered services. id:519830475201435545
+I1214 08:32:50.694154 276642 node_impl.cc:616] [aorta]Created Client for Service /gdk/config_service, uid:eda950d9-6ae5-4c49-95cf-e203df2eb3c5-519830475201435545 topic_uid:-1
+I1214 08:32:50.694157 276642 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /gdk/config_service with req type: /gdk/config_service_req and res type: /gdk/config_service_res
+I1214 08:32:50.694159 276642 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /gdk/config_service with middleware: aorta
+I1214 08:32:50.694175 276642 node_impl.cc:616] [aorta]Created Client for Service /gdk/camera_conf_service, uid:48bf8f32-e96c-40ac-bceb-06fc20746872-11138036430348969529 topic_uid:-1
+I1214 08:32:50.694176 276642 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /gdk/camera_conf_service with req type: /gdk/camera_conf_service_req and res type: /gdk/camera_conf_service_res
+I1214 08:32:50.694177 276642 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /gdk/camera_conf_service with middleware: aorta
+I1214 08:32:50.694255 276670 executor_impl.cc:188] [aorta]aorta-task0 start spinning
+W1214 08:32:50.695228 276662 discovery.cc:917] [aorta]didn't find the service /gdk/camera_conf_service in discovered services. id:11138036430348969529
+I1214 08:32:50.695745 276662 centralized_discovery.cc:1615] [aorta]recv watch response created.
+I1214 08:32:51.710276 276642 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/GDK
+W1214 08:32:51.710341 276642 config_manager.cpp:34] [GDK]GDK config service not ready within 1s, will retry on demand
+W1214 08:32:52.729918 276642 config_manager.cpp:38] [GDK]GDK camera config service not ready within 1s, will retry on demand
+I1214 08:32:52.730129 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/hal/joint_state , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:52.730149 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/hal/joint_statehttp://10.42.1.101:2379
+I1214 08:32:52.730226 276642 dynamic_object.cpp:521] [cosine_internal][DynamicObject] open  success.
+I1214 08:32:52.730479 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___hal__joint_state, type genie_msgs.msg.pb.JointState, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 1
+I1214 08:32:52.730507 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___hal__joint_state, type:genie_msgs.msg.pb.JointState, size:5
+I1214 08:32:52.730623 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/hal/joint_state, uid:79c852b8-81ba-4f6c-bd63-ef6c7971219f-17784787521228097140 topic_uid:-1
+I1214 08:32:52.730935 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/hal/joint_state, type:genie_msgs.msg.pb.JointState, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:52.730950 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/hal/joint_state, uri:
+I1214 08:32:52.730967 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/hal/whole_body_status , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:52.730976 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/hal/whole_body_statushttp://10.42.1.101:2379
+I1214 08:32:52.731164 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___hal__whole_body_status, type genie_msgs.msg.pb.WholeBodyStatus, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 2
+I1214 08:32:52.731180 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___hal__whole_body_status, type:genie_msgs.msg.pb.WholeBodyStatus, size:5
+I1214 08:32:52.731169 276662 centralized_discovery.cc:733] [aorta]subscriber uid:79c852b8-81ba-4f6c-bd63-ef6c7971219f-17784787521228097140 topic:/hal/joint_state
+I1214 08:32:52.731254 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/hal/whole_body_status, uid:94104002-f3db-461e-a180-6e1ed00eadaf-4082625946824470290 topic_uid:-1
+I1214 08:32:52.731302 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/hal/whole_body_status, type:genie_msgs.msg.pb.WholeBodyStatus, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:52.731315 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/hal/whole_body_status, uri:
+I1214 08:32:52.731325 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/hal/left_ee_data , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:52.731333 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/hal/left_ee_datahttp://10.42.1.101:2379
+I1214 08:32:52.731472 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___hal__left_ee_data, type genie_msgs.msg.pb.EndState, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 3
+I1214 08:32:52.731483 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___hal__left_ee_data, type:genie_msgs.msg.pb.EndState, size:5
+I1214 08:32:52.731520 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/hal/left_ee_data, uid:eebf7626-d43b-413f-b694-e13f96f7c6fe-6411614143165937964 topic_uid:-1
+I1214 08:32:52.731560 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/hal/left_ee_data, type:genie_msgs.msg.pb.EndState, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:52.731567 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/hal/left_ee_data, uri:
+I1214 08:32:52.731577 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/hal/right_ee_data , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:52.731583 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/hal/right_ee_datahttp://10.42.1.101:2379
+I1214 08:32:52.731611 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___hal__right_ee_data, type genie_msgs.msg.pb.EndState, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 4
+I1214 08:32:52.731619 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___hal__right_ee_data, type:genie_msgs.msg.pb.EndState, size:5
+I1214 08:32:52.731652 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/hal/right_ee_data, uid:7e7a447b-29e1-4c38-9ccd-289ea2430b23-5071795120000351093 topic_uid:-1
+I1214 08:32:52.731683 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/hal/right_ee_data, type:genie_msgs.msg.pb.EndState, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:52.731688 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/hal/right_ee_data, uri:
+I1214 08:32:52.731696 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/hal/left_ee_force_data , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:52.731702 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/hal/left_ee_force_datahttp://10.42.1.101:2379
+I1214 08:32:52.731855 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___hal__left_ee_force_data, type genie_msgs.msg.pb.EndForceState, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 5
+I1214 08:32:52.731868 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___hal__left_ee_force_data, type:genie_msgs.msg.pb.EndForceState, size:5
+I1214 08:32:52.731899 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/hal/left_ee_force_data, uid:f77af51e-9d67-403e-8675-8ce7c6f105de-5228558744745084010 topic_uid:-1
+I1214 08:32:52.731937 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/hal/left_ee_force_data, type:genie_msgs.msg.pb.EndForceState, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:52.731943 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/hal/left_ee_force_data, uri:
+I1214 08:32:52.731952 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/hal/right_ee_force_data , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:52.731958 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/hal/right_ee_force_datahttp://10.42.1.101:2379
+I1214 08:32:52.731981 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___hal__right_ee_force_data, type genie_msgs.msg.pb.EndForceState, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 6
+I1214 08:32:52.731989 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___hal__right_ee_force_data, type:genie_msgs.msg.pb.EndForceState, size:5
+I1214 08:32:52.732017 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/hal/right_ee_force_data, uid:bd053f98-92fd-4e9a-8007-eab0b0a45f00-17693634885853960676 topic_uid:-1
+I1214 08:32:52.732049 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/hal/right_ee_force_data, type:genie_msgs.msg.pb.EndForceState, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:52.732055 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/hal/right_ee_force_data, uri:
+I1214 08:32:52.732064 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/hal/chassis_power_state , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:52.732076 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/hal/chassis_power_statehttp://10.42.1.101:2379
+I1214 08:32:52.732386 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___hal__chassis_power_state, type genie_msgs.msg.pb.ChassisPowerState, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 7
+I1214 08:32:52.732395 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___hal__chassis_power_state, type:genie_msgs.msg.pb.ChassisPowerState, size:5
+I1214 08:32:52.732425 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/hal/chassis_power_state, uid:642324cd-8524-4cfb-aace-d57e45e19d56-13624413023349153968 topic_uid:-1
+I1214 08:32:52.732457 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/hal/chassis_power_state, type:genie_msgs.msg.pb.ChassisPowerState, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:52.732467 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/hal/chassis_power_state, uri:
+I1214 08:32:52.732475 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/hal/chest_power_state , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:52.732481 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/hal/chest_power_statehttp://10.42.1.101:2379
+I1214 08:32:52.732683 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___hal__chest_power_state, type genie_msgs.msg.pb.ChestPowerState, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 8
+I1214 08:32:52.732692 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___hal__chest_power_state, type:genie_msgs.msg.pb.ChestPowerState, size:5
+I1214 08:32:52.732683 276662 centralized_discovery.cc:733] [aorta]subscriber uid:94104002-f3db-461e-a180-6e1ed00eadaf-4082625946824470290 topic:/hal/whole_body_status
+I1214 08:32:52.732743 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/hal/chest_power_state, uid:1a1e8d9c-62d0-4b1a-b98d-ee89f6833cc5-8918795574175434775 topic_uid:-1
+I1214 08:32:52.732792 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/hal/chest_power_state, type:genie_msgs.msg.pb.ChestPowerState, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:52.732800 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/hal/chest_power_state, uri:
+I1214 08:32:52.732867 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/hal/fault_clear_request , middleware:aorta
+I1214 08:32:52.732913 276642 tcp_publisher.cc:179] [aorta]topic /hal/fault_clear_request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:52.733345 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:35273
+I1214 08:32:52.733515 276669 shm_socket_server.cc:101] [aorta][/hal/fault_clear_request] bind at pipe sock name d2379|python3.10|p276642|n0|/hal/fault_clear_request|p0
+I1214 08:32:52.733573 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:35273, sockname:d2379|python3.10|p276642|n0|/hal/fault_clear_request|p0, topic:/hal/fault_clear_request, uid:6cef0d45-6ba3-4fd0-a07a-94acb2769894-17333844427517216805 topic_uid:-1
+I1214 08:32:52.733592 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/hal/fault_clear_request, type:genie_msgs.msg.pb.CommonRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:52.733680 276662 centralized_discovery.cc:733] [aorta]subscriber uid:eebf7626-d43b-413f-b694-e13f96f7c6fe-6411614143165937964 topic:/hal/left_ee_data
+I1214 08:32:52.733698 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/hal/fault_clear_request, uri:
+I1214 08:32:52.733706 276642 publisher.cpp:27] [GDK]create publisher: /hal/fault_clear_request type: genie_msgs.msg.pb.CommonRequest qos: 1 1 5 2
+I1214 08:32:52.735076 276662 centralized_discovery.cc:733] [aorta]subscriber uid:7e7a447b-29e1-4c38-9ccd-289ea2430b23-5071795120000351093 topic:/hal/right_ee_data
+I1214 08:32:52.736074 276662 centralized_discovery.cc:733] [aorta]subscriber uid:f77af51e-9d67-403e-8675-8ce7c6f105de-5228558744745084010 topic:/hal/left_ee_force_data
+I1214 08:32:52.736867 276662 centralized_discovery.cc:733] [aorta]subscriber uid:bd053f98-92fd-4e9a-8007-eab0b0a45f00-17693634885853960676 topic:/hal/right_ee_force_data
+I1214 08:32:52.737470 276662 centralized_discovery.cc:733] [aorta]subscriber uid:642324cd-8524-4cfb-aace-d57e45e19d56-13624413023349153968 topic:/hal/chassis_power_state
+I1214 08:32:52.738173 276662 centralized_discovery.cc:733] [aorta]subscriber uid:1a1e8d9c-62d0-4b1a-b98d-ee89f6833cc5-8918795574175434775 topic:/hal/chest_power_state
+I1214 08:32:52.738831 276662 centralized_discovery.cc:681] [aorta]publisher uid:6cef0d45-6ba3-4fd0-a07a-94acb2769894-17333844427517216805 topic:/hal/fault_clear_request
+W1214 08:32:54.760962 276642 dds_match.cpp:57] [GDK][Hal] publisher topic '/hal/fault_clear_request' not matched by any subscriber within 2000 ms
+W1214 08:32:54.762305 276642 dds_match.cpp:64] [GDK][Hal] subscriber topic '/hal/chest_power_state' not matched by any publisher within 2000 ms
+W1214 08:32:54.763516 276642 dds_match.cpp:64] [GDK][Hal] subscriber topic '/hal/chassis_power_state' not matched by any publisher within 2000 ms
+W1214 08:32:54.764839 276642 dds_match.cpp:64] [GDK][Hal] subscriber topic '/hal/right_ee_force_data' not matched by any publisher within 2000 ms
+W1214 08:32:54.765833 276642 dds_match.cpp:64] [GDK][Hal] subscriber topic '/hal/left_ee_force_data' not matched by any publisher within 2000 ms
+W1214 08:32:54.767269 276642 dds_match.cpp:64] [GDK][Hal] subscriber topic '/hal/right_ee_data' not matched by any publisher within 2000 ms
+W1214 08:32:54.768512 276642 dds_match.cpp:64] [GDK][Hal] subscriber topic '/hal/left_ee_data' not matched by any publisher within 2000 ms
+W1214 08:32:54.769730 276642 dds_match.cpp:64] [GDK][Hal] subscriber topic '/hal/whole_body_status' not matched by any publisher within 2000 ms
+W1214 08:32:54.770954 276642 dds_match.cpp:64] [GDK][Hal] subscriber topic '/hal/joint_state' not matched by any publisher within 2000 ms
+I1214 08:32:54.771016 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/wbc/motion_control_status , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.771035 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/wbc/motion_control_statushttp://10.42.1.101:2379
+I1214 08:32:54.771463 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___wbc__motion_control_status, type genie_msgs.msg.pb.MotionControlStatus, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 9
+I1214 08:32:54.771492 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___wbc__motion_control_status, type:genie_msgs.msg.pb.MotionControlStatus, size:5
+I1214 08:32:54.771582 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/wbc/motion_control_status, uid:a6751833-8db7-44e9-8b2d-da3f6667c034-3835708119707617413 topic_uid:-1
+I1214 08:32:54.771669 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/wbc/motion_control_status, type:genie_msgs.msg.pb.MotionControlStatus, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.771683 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/wbc/motion_control_status, uri:
+I1214 08:32:54.771699 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/JointPosition/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.771709 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/JointPosition/responsehttp://10.42.1.101:2379
+I1214 08:32:54.771811 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__JointPosition__response, type genie_msgs.msg.pb.CommonResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 10
+I1214 08:32:54.771824 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__JointPosition__response, type:genie_msgs.msg.pb.CommonResponse, size:5
+I1214 08:32:54.771865 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/JointPosition/response, uid:8532c413-fb6c-4ff0-b692-3ce35ae979de-11220515294652701264 topic_uid:-1
+I1214 08:32:54.771860 276662 centralized_discovery.cc:733] [aorta]subscriber uid:a6751833-8db7-44e9-8b2d-da3f6667c034-3835708119707617413 topic:/wbc/motion_control_status
+I1214 08:32:54.771924 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/JointPosition/response, type:genie_msgs.msg.pb.CommonResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.771934 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/JointPosition/response, uri:
+I1214 08:32:54.771944 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/ControlMode/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.771951 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/ControlMode/responsehttp://10.42.1.101:2379
+I1214 08:32:54.771986 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__ControlMode__response, type genie_msgs.msg.pb.CommonResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 11
+I1214 08:32:54.771996 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__ControlMode__response, type:genie_msgs.msg.pb.CommonResponse, size:5
+I1214 08:32:54.772039 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/ControlMode/response, uid:481e4df7-0dc2-469b-bbf6-17a569650e67-13500083580579056044 topic_uid:-1
+I1214 08:32:54.772068 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/ControlMode/response, type:genie_msgs.msg.pb.CommonResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.772075 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/ControlMode/response, uri:
+I1214 08:32:54.772083 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/SetComplianceParams/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.772089 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/SetComplianceParams/responsehttp://10.42.1.101:2379
+I1214 08:32:54.772111 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__SetComplianceParams__response, type genie_msgs.msg.pb.CommonResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 12
+I1214 08:32:54.772119 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__SetComplianceParams__response, type:genie_msgs.msg.pb.CommonResponse, size:5
+I1214 08:32:54.772146 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/SetComplianceParams/response, uid:0511dd06-ffef-4be3-a81e-e039d85c6496-16772690313444795879 topic_uid:-1
+I1214 08:32:54.772188 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/SetComplianceParams/response, type:genie_msgs.msg.pb.CommonResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.772219 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/SetComplianceParams/response, uri:
+I1214 08:32:54.772238 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/TorqueSensorCalibration/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.772245 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/TorqueSensorCalibration/responsehttp://10.42.1.101:2379
+I1214 08:32:54.772270 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__TorqueSensorCalibration__response, type genie_msgs.msg.pb.CommonResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 13
+I1214 08:32:54.772279 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__TorqueSensorCalibration__response, type:genie_msgs.msg.pb.CommonResponse, size:5
+I1214 08:32:54.772305 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/TorqueSensorCalibration/response, uid:20e8dfdb-c980-48f2-9cb2-7c5486a399d2-8738513465473886243 topic_uid:-1
+I1214 08:32:54.772338 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/TorqueSensorCalibration/response, type:genie_msgs.msg.pb.CommonResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.772344 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/TorqueSensorCalibration/response, uri:
+I1214 08:32:54.772352 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/MotionPlan/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.772358 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/MotionPlan/responsehttp://10.42.1.101:2379
+I1214 08:32:54.772384 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__MotionPlan__response, type genie_msgs.msg.pb.CommonResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 14
+I1214 08:32:54.772403 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__MotionPlan__response, type:genie_msgs.msg.pb.CommonResponse, size:5
+I1214 08:32:54.772433 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/MotionPlan/response, uid:77f9951e-d058-45a0-8fbf-9bb53e25ef37-7265943930381113476 topic_uid:-1
+I1214 08:32:54.772464 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/MotionPlan/response, type:genie_msgs.msg.pb.CommonResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.772475 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/MotionPlan/response, uri:
+I1214 08:32:54.772495 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/MultiMotionPlan/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.772501 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/MultiMotionPlan/responsehttp://10.42.1.101:2379
+I1214 08:32:54.772522 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__MultiMotionPlan__response, type genie_msgs.msg.pb.CommonResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 15
+I1214 08:32:54.772531 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__MultiMotionPlan__response, type:genie_msgs.msg.pb.CommonResponse, size:5
+I1214 08:32:54.772578 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/MultiMotionPlan/response, uid:4f8ae4e5-a30b-4057-860c-b8d81157c61f-1070609463313537489 topic_uid:-1
+I1214 08:32:54.772611 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/MultiMotionPlan/response, type:genie_msgs.msg.pb.CommonResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.772617 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/MultiMotionPlan/response, uri:
+I1214 08:32:54.772629 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/GetCollisionDetectionConfig/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.772635 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/GetCollisionDetectionConfig/responsehttp://10.42.1.101:2379
+I1214 08:32:54.772924 276662 centralized_discovery.cc:733] [aorta]subscriber uid:8532c413-fb6c-4ff0-b692-3ce35ae979de-11220515294652701264 topic:/MotionControlService/JointPosition/response
+I1214 08:32:54.773389 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__GetCollisionDetectionConfig__response, type mc_msgs.GetCollisionDetectionConfigResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 16
+I1214 08:32:54.773406 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__GetCollisionDetectionConfig__response, type:mc_msgs.GetCollisionDetectionConfigResponse, size:5
+I1214 08:32:54.773456 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/GetCollisionDetectionConfig/response, uid:682fdadf-8f1d-4808-bf08-43391281e770-15511717388772283811 topic_uid:-1
+I1214 08:32:54.773506 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/GetCollisionDetectionConfig/response, type:mc_msgs.GetCollisionDetectionConfigResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.773516 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/GetCollisionDetectionConfig/response, uri:
+I1214 08:32:54.773530 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/SetCollisionDetectionConfig/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.773543 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/SetCollisionDetectionConfig/responsehttp://10.42.1.101:2379
+I1214 08:32:54.773589 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__SetCollisionDetectionConfig__response, type genie_msgs.msg.pb.CommonResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 17
+I1214 08:32:54.773607 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__SetCollisionDetectionConfig__response, type:genie_msgs.msg.pb.CommonResponse, size:5
+I1214 08:32:54.773639 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/SetCollisionDetectionConfig/response, uid:8f438061-a36b-4055-b337-6acc742c5856-1166773081953189009 topic_uid:-1
+I1214 08:32:54.773674 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/SetCollisionDetectionConfig/response, type:genie_msgs.msg.pb.CommonResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.773687 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/SetCollisionDetectionConfig/response, uri:
+I1214 08:32:54.773705 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/GetForceControllerParams/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.773715 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/GetForceControllerParams/responsehttp://10.42.1.101:2379
+I1214 08:32:54.773782 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__GetForceControllerParams__response, type mc_msgs.GetForceControllerParamsResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 18
+I1214 08:32:54.773792 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__GetForceControllerParams__response, type:mc_msgs.GetForceControllerParamsResponse, size:5
+I1214 08:32:54.773828 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/GetForceControllerParams/response, uid:e84799a1-b33f-44d3-80a1-cb1fdd49a988-13929589485869093161 topic_uid:-1
+I1214 08:32:54.773844 276662 centralized_discovery.cc:733] [aorta]subscriber uid:481e4df7-0dc2-469b-bbf6-17a569650e67-13500083580579056044 topic:/MotionControlService/ControlMode/response
+I1214 08:32:54.773870 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/GetForceControllerParams/response, type:mc_msgs.GetForceControllerParamsResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.773881 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/GetForceControllerParams/response, uri:
+I1214 08:32:54.773904 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/SetForceControllerParams/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.773913 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/SetForceControllerParams/responsehttp://10.42.1.101:2379
+I1214 08:32:54.773963 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__SetForceControllerParams__response, type genie_msgs.msg.pb.CommonResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 19
+I1214 08:32:54.773978 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__SetForceControllerParams__response, type:genie_msgs.msg.pb.CommonResponse, size:5
+I1214 08:32:54.774025 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/SetForceControllerParams/response, uid:179c40a1-3428-4893-a00d-4b9735f140a6-11995458710996747309 topic_uid:-1
+I1214 08:32:54.774057 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/SetForceControllerParams/response, type:genie_msgs.msg.pb.CommonResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.774065 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/SetForceControllerParams/response, uri:
+I1214 08:32:54.774073 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/GetPayload/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.774079 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/GetPayload/responsehttp://10.42.1.101:2379
+I1214 08:32:54.774104 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__GetPayload__response, type mc_msgs.GetPayloadResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 20
+I1214 08:32:54.774113 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__GetPayload__response, type:mc_msgs.GetPayloadResponse, size:5
+I1214 08:32:54.774142 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/GetPayload/response, uid:b57fe700-0bf8-4e60-bb28-f248f4eda852-2875803085187190632 topic_uid:-1
+I1214 08:32:54.774173 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/GetPayload/response, type:mc_msgs.GetPayloadResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.774179 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/GetPayload/response, uri:
+I1214 08:32:54.774187 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/SetPayload/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.774194 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/SetPayload/responsehttp://10.42.1.101:2379
+I1214 08:32:54.774214 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__SetPayload__response, type genie_msgs.msg.pb.CommonResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 21
+I1214 08:32:54.774221 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__SetPayload__response, type:genie_msgs.msg.pb.CommonResponse, size:5
+I1214 08:32:54.774256 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/SetPayload/response, uid:af1feae7-41c7-439d-9f6a-d328181b507b-18223660097578708926 topic_uid:-1
+I1214 08:32:54.774291 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/SetPayload/response, type:genie_msgs.msg.pb.CommonResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.774302 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/SetPayload/response, uri:
+I1214 08:32:54.774315 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/GetTcpTransform/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.774322 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/GetTcpTransform/responsehttp://10.42.1.101:2379
+I1214 08:32:54.774363 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__GetTcpTransform__response, type mc_msgs.GetTcpTransformResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 22
+I1214 08:32:54.774380 276662 centralized_discovery.cc:733] [aorta]subscriber uid:0511dd06-ffef-4be3-a81e-e039d85c6496-16772690313444795879 topic:/MotionControlService/SetComplianceParams/response
+I1214 08:32:54.774381 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__GetTcpTransform__response, type:mc_msgs.GetTcpTransformResponse, size:5
+I1214 08:32:54.774415 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/GetTcpTransform/response, uid:54f54f8a-6553-447d-b3ba-6e6f47df566f-2017953712100519310 topic_uid:-1
+I1214 08:32:54.774451 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/GetTcpTransform/response, type:mc_msgs.GetTcpTransformResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.774459 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/GetTcpTransform/response, uri:
+I1214 08:32:54.774467 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/SetTcpTransform/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.774473 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/SetTcpTransform/responsehttp://10.42.1.101:2379
+I1214 08:32:54.774508 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__SetTcpTransform__response, type genie_msgs.msg.pb.CommonResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 23
+I1214 08:32:54.774518 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__SetTcpTransform__response, type:genie_msgs.msg.pb.CommonResponse, size:5
+I1214 08:32:54.774546 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/SetTcpTransform/response, uid:cc804d4d-f13c-476e-9b64-dbb6eabaf6de-9539704247098876766 topic_uid:-1
+I1214 08:32:54.774577 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/SetTcpTransform/response, type:genie_msgs.msg.pb.CommonResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.774583 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/SetTcpTransform/response, uri:
+I1214 08:32:54.774591 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/ClearMcError/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.774596 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/ClearMcError/responsehttp://10.42.1.101:2379
+I1214 08:32:54.774618 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__ClearMcError__response, type genie_msgs.msg.pb.CommonResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 24
+I1214 08:32:54.774626 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__ClearMcError__response, type:genie_msgs.msg.pb.CommonResponse, size:5
+I1214 08:32:54.774655 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/ClearMcError/response, uid:955214fb-4eee-4221-a968-4799ea301336-2407255670997436598 topic_uid:-1
+I1214 08:32:54.774682 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/ClearMcError/response, type:genie_msgs.msg.pb.CommonResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.774688 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/ClearMcError/response, uri:
+I1214 08:32:54.774699 276642 cosine_bus_manager.cpp:662] [cosine_internal][CosineBusManager] create subscriber. topic name:/MotionControlService/Replay/response , middleware:aorta , need async callback:0, frame_skip_rate:1
+I1214 08:32:54.774705 276642 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/MotionControlService/Replay/responsehttp://10.42.1.101:2379
+I1214 08:32:54.774729 276642 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___MotionControlService__Replay__response, type mc_msgs.ReplayResponse, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 1, enable_event_sync_subscriber 1], buffer id = 25
+I1214 08:32:54.774736 276642 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___MotionControlService__Replay__response, type:mc_msgs.ReplayResponse, size:5
+I1214 08:32:54.774784 276642 node_impl.cc:344] [aorta]CreateSubscriber topic:/MotionControlService/Replay/response, uid:32b0428e-8ce6-4773-8837-fe6b7a606e19-2509964334003893257 topic_uid:-1
+I1214 08:32:54.774813 276642 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/MotionControlService/Replay/response, type:mc_msgs.ReplayResponse, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.774820 276642 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/MotionControlService/Replay/response, uri:
+I1214 08:32:54.774874 276662 centralized_discovery.cc:733] [aorta]subscriber uid:20e8dfdb-c980-48f2-9cb2-7c5486a399d2-8738513465473886243 topic:/MotionControlService/TorqueSensorCalibration/response
+I1214 08:32:54.775019 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/gdk/end_effector_pose_control , middleware:aorta
+I1214 08:32:54.775069 276642 tcp_publisher.cc:179] [aorta]topic /gdk/end_effector_pose_control, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.775243 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:43893
+I1214 08:32:54.775379 276669 shm_socket_server.cc:101] [aorta][/gdk/end_effector_pose_control] bind at pipe sock name d2379|python3.10|p276642|n0|/gdk/end_effector_pose_control|p1
+I1214 08:32:54.775449 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:43893, sockname:d2379|python3.10|p276642|n0|/gdk/end_effector_pose_control|p1, topic:/gdk/end_effector_pose_control, uid:841dc80d-3dc3-4a27-a56f-6cc5b735d166-14303661863548442999 topic_uid:-1
+I1214 08:32:54.775489 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/gdk/end_effector_pose_control, type:genie_msgs.msg.pb.EndEffectorPoseControl, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.775681 276662 centralized_discovery.cc:733] [aorta]subscriber uid:77f9951e-d058-45a0-8fbf-9bb53e25ef37-7265943930381113476 topic:/MotionControlService/MotionPlan/response
+I1214 08:32:54.775694 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/gdk/end_effector_pose_control, uri:
+I1214 08:32:54.775708 276642 publisher.cpp:27] [GDK]create publisher: /gdk/end_effector_pose_control type: genie_msgs.msg.pb.EndEffectorPoseControl qos: 1 1 5 2
+I1214 08:32:54.775808 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/JointPosition/request , middleware:aorta
+I1214 08:32:54.775853 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/JointPosition/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.776011 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:45105
+I1214 08:32:54.776117 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/JointPosition/request] bind at pipe sock name d2379|python3.10|p276642|n0|..onControlService/JointPosition/request|p2
+I1214 08:32:54.776165 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:45105, sockname:d2379|python3.10|p276642|n0|..onControlService/JointPosition/request|p2, topic:/MotionControlService/JointPosition/request, uid:4a6d1c58-48aa-4b2d-b0c9-07515bbbe2d1-13247891859042633557 topic_uid:-1
+I1214 08:32:54.776181 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/JointPosition/request, type:genie_msgs.msg.pb.JointPositionRequst, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.776276 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/JointPosition/request, uri:
+I1214 08:32:54.776283 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/JointPosition/request type: genie_msgs.msg.pb.JointPositionRequst qos: 1 1 5 2
+I1214 08:32:54.776392 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/ControlMode/request , middleware:aorta
+I1214 08:32:54.776408 276662 centralized_discovery.cc:733] [aorta]subscriber uid:4f8ae4e5-a30b-4057-860c-b8d81157c61f-1070609463313537489 topic:/MotionControlService/MultiMotionPlan/response
+I1214 08:32:54.776427 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/ControlMode/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.776580 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:36037
+I1214 08:32:54.776661 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/ControlMode/request] bind at pipe sock name d2379|python3.10|p276642|n0|..tionControlService/ControlMode/request|p3
+I1214 08:32:54.776698 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:36037, sockname:d2379|python3.10|p276642|n0|..tionControlService/ControlMode/request|p3, topic:/MotionControlService/ControlMode/request, uid:a7694a63-bc61-41d4-8447-6239c81141b7-7079047142913889307 topic_uid:-1
+I1214 08:32:54.776713 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/ControlMode/request, type:genie_msgs.msg.pb.ControlModeRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.776818 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/ControlMode/request, uri:
+I1214 08:32:54.776826 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/ControlMode/request type: genie_msgs.msg.pb.ControlModeRequest qos: 1 1 5 2
+I1214 08:32:54.776880 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/gdk/model_predict , middleware:aorta
+I1214 08:32:54.776916 276642 tcp_publisher.cc:179] [aorta]topic /gdk/model_predict, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.777053 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:38143
+I1214 08:32:54.777086 276662 centralized_discovery.cc:733] [aorta]subscriber uid:682fdadf-8f1d-4808-bf08-43391281e770-15511717388772283811 topic:/MotionControlService/GetCollisionDetectionConfig/response
+I1214 08:32:54.777129 276669 shm_socket_server.cc:101] [aorta][/gdk/model_predict] bind at pipe sock name d2379|python3.10|p276642|n0|/gdk/model_predict|p4
+I1214 08:32:54.777168 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:38143, sockname:d2379|python3.10|p276642|n0|/gdk/model_predict|p4, topic:/gdk/model_predict, uid:8d6e5c72-418e-4736-b636-bc5e81e761ee-732077211275631522 topic_uid:-1
+I1214 08:32:54.777185 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/gdk/model_predict, type:genie_msgs.msg.pb.TrajectoryTrackingControl, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.777289 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/gdk/model_predict, uri:
+I1214 08:32:54.777294 276642 publisher.cpp:27] [GDK]create publisher: /gdk/model_predict type: genie_msgs.msg.pb.TrajectoryTrackingControl qos: 1 1 5 2
+I1214 08:32:54.777346 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/wbc/force_position_cmd , middleware:aorta
+I1214 08:32:54.777379 276642 tcp_publisher.cc:179] [aorta]topic /wbc/force_position_cmd, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.777525 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:43331
+I1214 08:32:54.777599 276669 shm_socket_server.cc:101] [aorta][/wbc/force_position_cmd] bind at pipe sock name d2379|python3.10|p276642|n0|/wbc/force_position_cmd|p5
+I1214 08:32:54.777635 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:43331, sockname:d2379|python3.10|p276642|n0|/wbc/force_position_cmd|p5, topic:/wbc/force_position_cmd, uid:ee4d99cf-7419-421f-9f82-cbf6964eb540-7688843706006148097 topic_uid:-1
+I1214 08:32:54.777652 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/wbc/force_position_cmd, type:genie_msgs.msg.pb.ForcePositionCmd, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.777751 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/wbc/force_position_cmd, uri:
+I1214 08:32:54.777757 276642 publisher.cpp:27] [GDK]create publisher: /wbc/force_position_cmd type: genie_msgs.msg.pb.ForcePositionCmd qos: 1 1 5 2
+I1214 08:32:54.777758 276662 centralized_discovery.cc:733] [aorta]subscriber uid:8f438061-a36b-4055-b337-6acc742c5856-1166773081953189009 topic:/MotionControlService/SetCollisionDetectionConfig/response
+I1214 08:32:54.777832 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/SetComplianceParams/request , middleware:aorta
+I1214 08:32:54.777873 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/SetComplianceParams/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.778013 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:41369
+I1214 08:32:54.778126 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/SetComplianceParams/request] bind at pipe sock name d2379|python3.10|p276642|n0|..rolService/SetComplianceParams/request|p6
+I1214 08:32:54.778163 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:41369, sockname:d2379|python3.10|p276642|n0|..rolService/SetComplianceParams/request|p6, topic:/MotionControlService/SetComplianceParams/request, uid:4469332d-3d7a-4eda-b3d7-bf211583a794-14162462508962048716 topic_uid:-1
+I1214 08:32:54.778183 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/SetComplianceParams/request, type:genie_msgs.msg.pb.SetComplianceParamsRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.778276 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/SetComplianceParams/request, uri:
+I1214 08:32:54.778281 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/SetComplianceParams/request type: genie_msgs.msg.pb.SetComplianceParamsRequest qos: 1 1 5 2
+I1214 08:32:54.778339 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/TorqueSensorCalibration/request , middleware:aorta
+I1214 08:32:54.778369 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/TorqueSensorCalibration/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.778507 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:35601
+I1214 08:32:54.778527 276662 centralized_discovery.cc:733] [aorta]subscriber uid:e84799a1-b33f-44d3-80a1-cb1fdd49a988-13929589485869093161 topic:/MotionControlService/GetForceControllerParams/response
+I1214 08:32:54.778609 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/TorqueSensorCalibration/request] bind at pipe sock name d2379|python3.10|p276642|n0|..ervice/TorqueSensorCalibration/request|p7
+I1214 08:32:54.778659 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:35601, sockname:d2379|python3.10|p276642|n0|..ervice/TorqueSensorCalibration/request|p7, topic:/MotionControlService/TorqueSensorCalibration/request, uid:62a144ed-3ccb-47ff-8ed6-4b4faa2cf755-11339502120019609789 topic_uid:-1
+I1214 08:32:54.778676 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/TorqueSensorCalibration/request, type:genie_msgs.msg.pb.TorqueSensorCalibrationRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.778782 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/TorqueSensorCalibration/request, uri:
+I1214 08:32:54.778790 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/TorqueSensorCalibration/request type: genie_msgs.msg.pb.TorqueSensorCalibrationRequest qos: 1 1 5 2
+I1214 08:32:54.778936 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/MotionPlan/request , middleware:aorta
+I1214 08:32:54.778970 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/MotionPlan/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.779111 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:40645
+I1214 08:32:54.779186 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/MotionPlan/request] bind at pipe sock name d2379|python3.10|p276642|n0|/MotionControlService/MotionPlan/request|p8
+I1214 08:32:54.779237 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:40645, sockname:d2379|python3.10|p276642|n0|/MotionControlService/MotionPlan/request|p8, topic:/MotionControlService/MotionPlan/request, uid:a5c2435c-c861-455a-b89b-108eb2041e7e-8174779158326670585 topic_uid:-1
+I1214 08:32:54.779251 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/MotionPlan/request, type:genie_msgs.msg.pb.MotionPlanRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.779253 276662 centralized_discovery.cc:733] [aorta]subscriber uid:179c40a1-3428-4893-a00d-4b9735f140a6-11995458710996747309 topic:/MotionControlService/SetForceControllerParams/response
+I1214 08:32:54.779351 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/MotionPlan/request, uri:
+I1214 08:32:54.779356 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/MotionPlan/request type: genie_msgs.msg.pb.MotionPlanRequest qos: 1 1 5 2
+I1214 08:32:54.779376 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/MultiMotionPlan/request , middleware:aorta
+I1214 08:32:54.779410 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/MultiMotionPlan/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.779469 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:37611
+I1214 08:32:54.779538 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/MultiMotionPlan/request] bind at pipe sock name d2379|python3.10|p276642|n0|..ControlService/MultiMotionPlan/request|p9
+I1214 08:32:54.779577 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:37611, sockname:d2379|python3.10|p276642|n0|..ControlService/MultiMotionPlan/request|p9, topic:/MotionControlService/MultiMotionPlan/request, uid:42f85ed4-6d23-47ac-bac0-13096dd73eb6-14228720189859573569 topic_uid:-1
+I1214 08:32:54.779588 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/MultiMotionPlan/request, type:mc_msgs.MultiMotionPlanRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.779682 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/MultiMotionPlan/request, uri:
+I1214 08:32:54.779687 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/MultiMotionPlan/request type: mc_msgs.MultiMotionPlanRequest qos: 1 1 5 2
+I1214 08:32:54.779733 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/gdk/joint_control , middleware:aorta
+I1214 08:32:54.779778 276642 tcp_publisher.cc:179] [aorta]topic /gdk/joint_control, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.779830 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:41831
+I1214 08:32:54.779898 276669 shm_socket_server.cc:101] [aorta][/gdk/joint_control] bind at pipe sock name d2379|python3.10|p276642|n0|/gdk/joint_control|p10
+I1214 08:32:54.779942 276662 centralized_discovery.cc:733] [aorta]subscriber uid:b57fe700-0bf8-4e60-bb28-f248f4eda852-2875803085187190632 topic:/MotionControlService/GetPayload/response
+I1214 08:32:54.779950 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:41831, sockname:d2379|python3.10|p276642|n0|/gdk/joint_control|p10, topic:/gdk/joint_control, uid:0e0130bb-1559-448a-a420-f7faa90146df-798681249630666847 topic_uid:-1
+I1214 08:32:54.779966 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/gdk/joint_control, type:genie_msgs.msg.pb.JointPositionServo, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.780072 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/gdk/joint_control, uri:
+I1214 08:32:54.780077 276642 publisher.cpp:27] [GDK]create publisher: /gdk/joint_control type: genie_msgs.msg.pb.JointPositionServo qos: 1 1 5 2
+I1214 08:32:54.780086 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/gdk/joint_control_low_delay , middleware:aorta
+I1214 08:32:54.780119 276642 tcp_publisher.cc:179] [aorta]topic /gdk/joint_control_low_delay, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.780179 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:35839
+I1214 08:32:54.780246 276669 shm_socket_server.cc:101] [aorta][/gdk/joint_control_low_delay] bind at pipe sock name d2379|python3.10|p276642|n0|/gdk/joint_control_low_delay|p11
+I1214 08:32:54.780283 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:35839, sockname:d2379|python3.10|p276642|n0|/gdk/joint_control_low_delay|p11, topic:/gdk/joint_control_low_delay, uid:0311ab52-67bb-4f7a-b428-efe15358fc61-12392452548014887447 topic_uid:-1
+I1214 08:32:54.780294 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/gdk/joint_control_low_delay, type:genie_msgs.msg.pb.JointPositionServo, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.780385 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/gdk/joint_control_low_delay, uri:
+I1214 08:32:54.780396 276642 publisher.cpp:27] [GDK]create publisher: /gdk/joint_control_low_delay type: genie_msgs.msg.pb.JointPositionServo qos: 1 1 5 2
+I1214 08:32:54.780405 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/GetCollisionDetectionConfig/request , middleware:aorta
+I1214 08:32:54.780436 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/GetCollisionDetectionConfig/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.780489 276662 centralized_discovery.cc:733] [aorta]subscriber uid:af1feae7-41c7-439d-9f6a-d328181b507b-18223660097578708926 topic:/MotionControlService/SetPayload/response
+I1214 08:32:54.780490 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:34385
+I1214 08:32:54.780555 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/GetCollisionDetectionConfig/request] bind at pipe sock name d2379|python3.10|p276642|n0|..ce/GetCollisionDetectionConfig/request|p12
+I1214 08:32:54.780593 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:34385, sockname:d2379|python3.10|p276642|n0|..ce/GetCollisionDetectionConfig/request|p12, topic:/MotionControlService/GetCollisionDetectionConfig/request, uid:e49f7857-fb7a-4336-9dd5-c35eaacbdb04-12900137009033585135 topic_uid:-1
+I1214 08:32:54.780612 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/GetCollisionDetectionConfig/request, type:genie_msgs.msg.pb.CommonRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.780712 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/GetCollisionDetectionConfig/request, uri:
+I1214 08:32:54.780731 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/GetCollisionDetectionConfig/request type: genie_msgs.msg.pb.CommonRequest qos: 1 1 5 2
+I1214 08:32:54.780745 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/SetCollisionDetectionConfig/request , middleware:aorta
+I1214 08:32:54.780798 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/SetCollisionDetectionConfig/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.780858 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:33537
+I1214 08:32:54.780925 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/SetCollisionDetectionConfig/request] bind at pipe sock name d2379|python3.10|p276642|n0|..ce/SetCollisionDetectionConfig/request|p13
+I1214 08:32:54.780959 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:33537, sockname:d2379|python3.10|p276642|n0|..ce/SetCollisionDetectionConfig/request|p13, topic:/MotionControlService/SetCollisionDetectionConfig/request, uid:2da63f3e-c99c-4436-8391-eaee83887d67-3415618741898232400 topic_uid:-1
+I1214 08:32:54.780973 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/SetCollisionDetectionConfig/request, type:mc_msgs.SetCollisionDetectionConfigRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.781025 276662 centralized_discovery.cc:733] [aorta]subscriber uid:54f54f8a-6553-447d-b3ba-6e6f47df566f-2017953712100519310 topic:/MotionControlService/GetTcpTransform/response
+I1214 08:32:54.781077 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/SetCollisionDetectionConfig/request, uri:
+I1214 08:32:54.781083 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/SetCollisionDetectionConfig/request type: mc_msgs.SetCollisionDetectionConfigRequest qos: 1 1 5 2
+I1214 08:32:54.781091 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/GetForceControllerParams/request , middleware:aorta
+I1214 08:32:54.781121 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/GetForceControllerParams/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.781183 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:33927
+I1214 08:32:54.781246 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/GetForceControllerParams/request] bind at pipe sock name d2379|python3.10|p276642|n0|..rvice/GetForceControllerParams/request|p14
+I1214 08:32:54.781283 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:33927, sockname:d2379|python3.10|p276642|n0|..rvice/GetForceControllerParams/request|p14, topic:/MotionControlService/GetForceControllerParams/request, uid:7f4ebe5e-ad56-48e4-a6d8-7f34c5e3df1f-16057129394042285798 topic_uid:-1
+I1214 08:32:54.781296 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/GetForceControllerParams/request, type:genie_msgs.msg.pb.CommonRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.781386 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/GetForceControllerParams/request, uri:
+I1214 08:32:54.781391 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/GetForceControllerParams/request type: genie_msgs.msg.pb.CommonRequest qos: 1 1 5 2
+I1214 08:32:54.781399 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/SetForceControllerParams/request , middleware:aorta
+I1214 08:32:54.781430 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/SetForceControllerParams/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.781481 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:39367
+I1214 08:32:54.781596 276662 centralized_discovery.cc:733] [aorta]subscriber uid:cc804d4d-f13c-476e-9b64-dbb6eabaf6de-9539704247098876766 topic:/MotionControlService/SetTcpTransform/response
+I1214 08:32:54.781597 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/SetForceControllerParams/request] bind at pipe sock name d2379|python3.10|p276642|n0|..rvice/SetForceControllerParams/request|p15
+I1214 08:32:54.781646 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:39367, sockname:d2379|python3.10|p276642|n0|..rvice/SetForceControllerParams/request|p15, topic:/MotionControlService/SetForceControllerParams/request, uid:51e83754-92d0-4652-a132-28c82d51ebf8-12179062436259967493 topic_uid:-1
+I1214 08:32:54.781662 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/SetForceControllerParams/request, type:mc_msgs.SetForceControllerParamsRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.781783 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/SetForceControllerParams/request, uri:
+I1214 08:32:54.781790 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/SetForceControllerParams/request type: mc_msgs.SetForceControllerParamsRequest qos: 1 1 5 2
+I1214 08:32:54.781797 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/GetPayload/request , middleware:aorta
+I1214 08:32:54.781829 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/GetPayload/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.781891 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:38041
+I1214 08:32:54.781934 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/GetPayload/request] bind at pipe sock name d2379|python3.10|p276642|n0|/MotionControlService/GetPayload/request|p16
+I1214 08:32:54.781965 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:38041, sockname:d2379|python3.10|p276642|n0|/MotionControlService/GetPayload/request|p16, topic:/MotionControlService/GetPayload/request, uid:ac075dc8-8e49-4ce2-8e43-ab9f00d31840-17630123927211267337 topic_uid:-1
+I1214 08:32:54.781984 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/GetPayload/request, type:genie_msgs.msg.pb.CommonRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.782079 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/GetPayload/request, uri:
+I1214 08:32:54.782084 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/GetPayload/request type: genie_msgs.msg.pb.CommonRequest qos: 1 1 5 2
+I1214 08:32:54.782092 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/SetPayload/request , middleware:aorta
+I1214 08:32:54.782119 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/SetPayload/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.782146 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:32989
+I1214 08:32:54.782186 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/SetPayload/request] bind at pipe sock name d2379|python3.10|p276642|n0|/MotionControlService/SetPayload/request|p17
+I1214 08:32:54.782209 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:32989, sockname:d2379|python3.10|p276642|n0|/MotionControlService/SetPayload/request|p17, topic:/MotionControlService/SetPayload/request, uid:35dadc86-ac7c-4bbc-8742-4fcd8766b778-14982423057040617725 topic_uid:-1
+I1214 08:32:54.782224 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/SetPayload/request, type:mc_msgs.SetPayloadRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.782310 276662 centralized_discovery.cc:733] [aorta]subscriber uid:955214fb-4eee-4221-a968-4799ea301336-2407255670997436598 topic:/MotionControlService/ClearMcError/response
+I1214 08:32:54.782322 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/SetPayload/request, uri:
+I1214 08:32:54.782328 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/SetPayload/request type: mc_msgs.SetPayloadRequest qos: 1 1 5 2
+I1214 08:32:54.782336 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/GetTcpTransform/request , middleware:aorta
+I1214 08:32:54.782369 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/GetTcpTransform/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.782397 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:33241
+I1214 08:32:54.782428 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/GetTcpTransform/request] bind at pipe sock name d2379|python3.10|p276642|n0|..ControlService/GetTcpTransform/request|p18
+I1214 08:32:54.782459 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:33241, sockname:d2379|python3.10|p276642|n0|..ControlService/GetTcpTransform/request|p18, topic:/MotionControlService/GetTcpTransform/request, uid:b12b3a0a-9f0d-47e1-8d7e-36140b5cca9e-37259304353692632 topic_uid:-1
+I1214 08:32:54.782471 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/GetTcpTransform/request, type:genie_msgs.msg.pb.CommonRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.782562 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/GetTcpTransform/request, uri:
+I1214 08:32:54.782567 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/GetTcpTransform/request type: genie_msgs.msg.pb.CommonRequest qos: 1 1 5 2
+I1214 08:32:54.782578 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/SetTcpTransform/request , middleware:aorta
+I1214 08:32:54.782608 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/SetTcpTransform/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.782632 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:44777
+I1214 08:32:54.782663 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/SetTcpTransform/request] bind at pipe sock name d2379|python3.10|p276642|n0|..ControlService/SetTcpTransform/request|p19
+I1214 08:32:54.782691 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:44777, sockname:d2379|python3.10|p276642|n0|..ControlService/SetTcpTransform/request|p19, topic:/MotionControlService/SetTcpTransform/request, uid:08dcb23d-ce5f-4aac-aa41-2abccfe53006-12661227728246188715 topic_uid:-1
+I1214 08:32:54.782702 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/SetTcpTransform/request, type:mc_msgs.SetTcpTransformRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.782816 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/SetTcpTransform/request, uri:
+I1214 08:32:54.782821 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/SetTcpTransform/request type: mc_msgs.SetTcpTransformRequest qos: 1 1 5 2
+I1214 08:32:54.782878 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/ClearMcError/request , middleware:aorta
+I1214 08:32:54.782914 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/ClearMcError/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.782928 276662 centralized_discovery.cc:733] [aorta]subscriber uid:32b0428e-8ce6-4773-8837-fe6b7a606e19-2509964334003893257 topic:/MotionControlService/Replay/response
+I1214 08:32:54.782949 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:40371
+I1214 08:32:54.783010 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/ClearMcError/request] bind at pipe sock name d2379|python3.10|p276642|n0|..ionControlService/ClearMcError/request|p20
+I1214 08:32:54.783047 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:40371, sockname:d2379|python3.10|p276642|n0|..ionControlService/ClearMcError/request|p20, topic:/MotionControlService/ClearMcError/request, uid:503016d2-b1e3-4da8-ac1a-cde3dff10c7a-3524726773730682780 topic_uid:-1
+I1214 08:32:54.783059 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/ClearMcError/request, type:genie_msgs.msg.pb.ClearMcErrorRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.783161 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/ClearMcError/request, uri:
+I1214 08:32:54.783169 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/ClearMcError/request type: genie_msgs.msg.pb.ClearMcErrorRequest qos: 1 1 5 2
+I1214 08:32:54.783177 276642 cosine_bus_manager.cpp:547] [cosine_internal][CosineBusManager] create publisher. topic name:/MotionControlService/Replay/request , middleware:aorta
+I1214 08:32:54.783206 276642 tcp_publisher.cc:179] [aorta]topic /MotionControlService/Replay/request, pub_queue_size_ 5, latch_queue_size_ 0
+I1214 08:32:54.783241 276669 tcp_socket_server.cc:200] [aorta]The ip info is0.0.0.0:40733
+I1214 08:32:54.783288 276669 shm_socket_server.cc:101] [aorta][/MotionControlService/Replay/request] bind at pipe sock name d2379|python3.10|p276642|n0|/MotionControlService/Replay/request|p21
+I1214 08:32:54.783313 276642 node_impl.cc:198] [aorta]CreatePublisher, host:0.0.0.0, port:40733, sockname:d2379|python3.10|p276642|n0|/MotionControlService/Replay/request|p21, topic:/MotionControlService/Replay/request, uid:52b935f0-4bb7-45f2-83ad-3c710fa78635-12028777426488697552 topic_uid:-1
+I1214 08:32:54.783325 276642 aorta_component.cpp:394] [cosine_internal][AortaComponent] aorta node create publisher. node: python3.10_S1, topic:/MotionControlService/Replay/request, type:mc_msgs.ReplayRequest, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1214 08:32:54.783418 276642 aorta_publisher.cpp:119] [cosine_internal][AortaPublisher] publisher initialize. topic:/MotionControlService/Replay/request, uri:
+I1214 08:32:54.783423 276642 publisher.cpp:27] [GDK]create publisher: /MotionControlService/Replay/request type: mc_msgs.ReplayRequest qos: 1 1 5 2
+I1214 08:32:54.783599 276662 centralized_discovery.cc:681] [aorta]publisher uid:841dc80d-3dc3-4a27-a56f-6cc5b735d166-14303661863548442999 topic:/gdk/end_effector_pose_control
+I1214 08:32:54.785120 276662 centralized_discovery.cc:681] [aorta]publisher uid:4a6d1c58-48aa-4b2d-b0c9-07515bbbe2d1-13247891859042633557 topic:/MotionControlService/JointPosition/request
+I1214 08:32:54.787173 276662 centralized_discovery.cc:681] [aorta]publisher uid:a7694a63-bc61-41d4-8447-6239c81141b7-7079047142913889307 topic:/MotionControlService/ControlMode/request
+I1214 08:32:54.788491 276662 centralized_discovery.cc:681] [aorta]publisher uid:8d6e5c72-418e-4736-b636-bc5e81e761ee-732077211275631522 topic:/gdk/model_predict
+I1214 08:32:54.789238 276662 centralized_discovery.cc:681] [aorta]publisher uid:ee4d99cf-7419-421f-9f82-cbf6964eb540-7688843706006148097 topic:/wbc/force_position_cmd
+I1214 08:32:54.790184 276662 centralized_discovery.cc:681] [aorta]publisher uid:4469332d-3d7a-4eda-b3d7-bf211583a794-14162462508962048716 topic:/MotionControlService/SetComplianceParams/request
+I1214 08:32:54.790832 276662 centralized_discovery.cc:681] [aorta]publisher uid:62a144ed-3ccb-47ff-8ed6-4b4faa2cf755-11339502120019609789 topic:/MotionControlService/TorqueSensorCalibration/request
+I1214 08:32:54.791669 276662 centralized_discovery.cc:681] [aorta]publisher uid:a5c2435c-c861-455a-b89b-108eb2041e7e-8174779158326670585 topic:/MotionControlService/MotionPlan/request
+I1214 08:32:54.792281 276662 centralized_discovery.cc:681] [aorta]publisher uid:42f85ed4-6d23-47ac-bac0-13096dd73eb6-14228720189859573569 topic:/MotionControlService/MultiMotionPlan/request
+I1214 08:32:54.792906 276662 centralized_discovery.cc:681] [aorta]publisher uid:0e0130bb-1559-448a-a420-f7faa90146df-798681249630666847 topic:/gdk/joint_control
+I1214 08:32:54.793571 276662 centralized_discovery.cc:681] [aorta]publisher uid:0311ab52-67bb-4f7a-b428-efe15358fc61-12392452548014887447 topic:/gdk/joint_control_low_delay
+I1214 08:32:54.794454 276662 centralized_discovery.cc:681] [aorta]publisher uid:e49f7857-fb7a-4336-9dd5-c35eaacbdb04-12900137009033585135 topic:/MotionControlService/GetCollisionDetectionConfig/request
+I1214 08:32:54.795161 276662 centralized_discovery.cc:681] [aorta]publisher uid:2da63f3e-c99c-4436-8391-eaee83887d67-3415618741898232400 topic:/MotionControlService/SetCollisionDetectionConfig/request
+I1214 08:32:54.796051 276662 centralized_discovery.cc:681] [aorta]publisher uid:7f4ebe5e-ad56-48e4-a6d8-7f34c5e3df1f-16057129394042285798 topic:/MotionControlService/GetForceControllerParams/request
+I1214 08:32:54.796976 276662 centralized_discovery.cc:681] [aorta]publisher uid:51e83754-92d0-4652-a132-28c82d51ebf8-12179062436259967493 topic:/MotionControlService/SetForceControllerParams/request
+I1214 08:32:54.797641 276662 centralized_discovery.cc:681] [aorta]publisher uid:ac075dc8-8e49-4ce2-8e43-ab9f00d31840-17630123927211267337 topic:/MotionControlService/GetPayload/request
+I1214 08:32:54.798321 276662 centralized_discovery.cc:681] [aorta]publisher uid:35dadc86-ac7c-4bbc-8742-4fcd8766b778-14982423057040617725 topic:/MotionControlService/SetPayload/request
+I1214 08:32:54.799012 276662 centralized_discovery.cc:681] [aorta]publisher uid:b12b3a0a-9f0d-47e1-8d7e-36140b5cca9e-37259304353692632 topic:/MotionControlService/GetTcpTransform/request
+I1214 08:32:54.799860 276662 centralized_discovery.cc:681] [aorta]publisher uid:08dcb23d-ce5f-4aac-aa41-2abccfe53006-12661227728246188715 topic:/MotionControlService/SetTcpTransform/request
+I1214 08:32:54.800503 276662 centralized_discovery.cc:681] [aorta]publisher uid:503016d2-b1e3-4da8-ac1a-cde3dff10c7a-3524726773730682780 topic:/MotionControlService/ClearMcError/request
+I1214 08:32:54.801343 276662 centralized_discovery.cc:681] [aorta]publisher uid:52b935f0-4bb7-45f2-83ad-3c710fa78635-12028777426488697552 topic:/MotionControlService/Replay/request
+W1214 08:32:56.830107 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/ClearMcError/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.832528 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/ControlMode/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.834822 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/GetCollisionDetectionConfig/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.836915 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/GetForceControllerParams/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.839234 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/GetPayload/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.842039 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/GetTcpTransform/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.844507 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/JointPosition/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.846824 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/MotionPlan/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.848995 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/MultiMotionPlan/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.850915 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/Replay/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.852967 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/SetCollisionDetectionConfig/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.855199 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/SetComplianceParams/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.858278 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/SetForceControllerParams/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.860451 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/SetPayload/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.862466 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/SetTcpTransform/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.864149 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/MotionControlService/TorqueSensorCalibration/request' not matched by any subscriber within 2000 ms
+W1214 08:32:56.865938 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/gdk/end_effector_pose_control' not matched by any subscriber within 2000 ms
+W1214 08:32:56.868503 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/gdk/joint_control' not matched by any subscriber within 2000 ms
+W1214 08:32:56.870177 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/gdk/joint_control_low_delay' not matched by any subscriber within 2000 ms
+W1214 08:32:56.873080 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/gdk/model_predict' not matched by any subscriber within 2000 ms
+W1214 08:32:56.875144 276642 dds_match.cpp:57] [GDK][MotionControl] publisher topic '/wbc/force_position_cmd' not matched by any subscriber within 2000 ms
+W1214 08:32:56.877483 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/ClearMcError/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.879747 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/ControlMode/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.881950 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/GetCollisionDetectionConfig/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.883735 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/GetForceControllerParams/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.885949 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/GetPayload/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.888185 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/GetTcpTransform/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.890355 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/JointPosition/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.892088 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/MotionPlan/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.894286 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/MultiMotionPlan/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.896430 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/Replay/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.898422 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/SetCollisionDetectionConfig/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.900606 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/SetComplianceParams/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.902953 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/SetForceControllerParams/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.905381 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/SetPayload/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.907341 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/SetTcpTransform/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.909315 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/MotionControlService/TorqueSensorCalibration/response' not matched by any publisher within 2000 ms
+W1214 08:32:56.911576 276642 dds_match.cpp:64] [GDK][MotionControl] subscriber topic '/wbc/motion_control_status' not matched by any publisher within 2000 ms
+I1214 08:32:56.911590 276642 robot.cpp:14] [GDK]RobotBody constructor
+E1214 08:32:57.911724 276642 hal_impl.cpp:276] [GDK]No whole body status message found
+I1214 08:32:57.912002 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__ClearMcError__response release.
+I1214 08:32:57.912050 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:955214fb-4eee-4221-a968-4799ea301336-2407255670997436598
+I1214 08:32:57.912434 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/ClearMcError/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.912446 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/ClearMcError/response
+I1214 08:32:57.912451 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.912454 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.912467 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__ControlMode__response release.
+I1214 08:32:57.912479 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:481e4df7-0dc2-469b-bbf6-17a569650e67-13500083580579056044
+I1214 08:32:57.912582 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/ControlMode/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.912587 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/ControlMode/response
+I1214 08:32:57.912591 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.912595 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.912603 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__GetCollisionDetectionConfig__response release.
+I1214 08:32:57.912614 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:682fdadf-8f1d-4808-bf08-43391281e770-15511717388772283811
+I1214 08:32:57.912716 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/GetCollisionDetectionConfig/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.912721 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/GetCollisionDetectionConfig/response
+I1214 08:32:57.912725 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.912729 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.912739 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__GetForceControllerParams__response release.
+I1214 08:32:57.912750 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:e84799a1-b33f-44d3-80a1-cb1fdd49a988-13929589485869093161
+I1214 08:32:57.912878 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/GetForceControllerParams/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.912883 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/GetForceControllerParams/response
+I1214 08:32:57.912886 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.912890 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.912899 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__GetPayload__response release.
+I1214 08:32:57.912907 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:b57fe700-0bf8-4e60-bb28-f248f4eda852-2875803085187190632
+I1214 08:32:57.913012 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/GetPayload/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.913017 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/GetPayload/response
+I1214 08:32:57.913019 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.913022 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.913030 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__GetTcpTransform__response release.
+I1214 08:32:57.913039 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:54f54f8a-6553-447d-b3ba-6e6f47df566f-2017953712100519310
+I1214 08:32:57.913138 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/GetTcpTransform/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.913142 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/GetTcpTransform/response
+I1214 08:32:57.913146 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.913148 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.913156 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__JointPosition__response release.
+I1214 08:32:57.913166 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:8532c413-fb6c-4ff0-b692-3ce35ae979de-11220515294652701264
+I1214 08:32:57.913275 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/JointPosition/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.913280 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/JointPosition/response
+I1214 08:32:57.913282 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.913285 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.913292 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__MotionPlan__response release.
+I1214 08:32:57.913306 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:77f9951e-d058-45a0-8fbf-9bb53e25ef37-7265943930381113476
+I1214 08:32:57.913466 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/MotionPlan/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.913493 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/MotionPlan/response
+I1214 08:32:57.913498 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.913502 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.913527 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__MultiMotionPlan__response release.
+I1214 08:32:57.913560 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:4f8ae4e5-a30b-4057-860c-b8d81157c61f-1070609463313537489
+I1214 08:32:57.913671 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/MultiMotionPlan/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.913676 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/MultiMotionPlan/response
+I1214 08:32:57.913681 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.913686 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.913695 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__Replay__response release.
+I1214 08:32:57.913709 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:32b0428e-8ce6-4773-8837-fe6b7a606e19-2509964334003893257
+I1214 08:32:57.913821 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/Replay/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.913826 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/Replay/response
+I1214 08:32:57.913830 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.913833 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.913843 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__SetCollisionDetectionConfig__response release.
+I1214 08:32:57.913853 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:8f438061-a36b-4055-b337-6acc742c5856-1166773081953189009
+I1214 08:32:57.913952 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/SetCollisionDetectionConfig/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.913957 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/SetCollisionDetectionConfig/response
+I1214 08:32:57.913961 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.913964 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.913973 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__SetComplianceParams__response release.
+I1214 08:32:57.913982 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:0511dd06-ffef-4be3-a81e-e039d85c6496-16772690313444795879
+I1214 08:32:57.914093 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/SetComplianceParams/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.914098 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/SetComplianceParams/response
+I1214 08:32:57.914101 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.914104 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.914113 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__SetForceControllerParams__response release.
+I1214 08:32:57.914124 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:179c40a1-3428-4893-a00d-4b9735f140a6-11995458710996747309
+I1214 08:32:57.914224 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/SetForceControllerParams/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.914229 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/SetForceControllerParams/response
+I1214 08:32:57.914233 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.914237 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.914245 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__SetPayload__response release.
+I1214 08:32:57.914254 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:af1feae7-41c7-439d-9f6a-d328181b507b-18223660097578708926
+I1214 08:32:57.914354 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/SetPayload/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.914359 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/SetPayload/response
+I1214 08:32:57.914362 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.914366 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.914373 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__SetTcpTransform__response release.
+I1214 08:32:57.914381 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:cc804d4d-f13c-476e-9b64-dbb6eabaf6de-9539704247098876766
+I1214 08:32:57.914481 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/SetTcpTransform/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.914486 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/SetTcpTransform/response
+I1214 08:32:57.914489 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.914492 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.914500 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___MotionControlService__TorqueSensorCalibration__response release.
+I1214 08:32:57.914508 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:20e8dfdb-c980-48f2-9cb2-7c5486a399d2-8738513465473886243
+I1214 08:32:57.914610 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/MotionControlService/TorqueSensorCalibration/responsehttp://10.42.1.101:2379 release.
+I1214 08:32:57.914614 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /MotionControlService/TorqueSensorCalibration/response
+I1214 08:32:57.914618 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.914621 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.914630 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___wbc__motion_control_status release.
+I1214 08:32:57.914644 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:a6751833-8db7-44e9-8b2d-da3f6667c034-3835708119707617413
+I1214 08:32:57.914748 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/wbc/motion_control_statushttp://10.42.1.101:2379 release.
+I1214 08:32:57.914753 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /wbc/motion_control_status
+I1214 08:32:57.914757 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.914760 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.914781 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___hal__chest_power_state release.
+I1214 08:32:57.914793 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:1a1e8d9c-62d0-4b1a-b98d-ee89f6833cc5-8918795574175434775
+I1214 08:32:57.914907 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/hal/chest_power_statehttp://10.42.1.101:2379 release.
+I1214 08:32:57.914912 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /hal/chest_power_state
+I1214 08:32:57.914916 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.914919 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.914927 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___hal__chassis_power_state release.
+I1214 08:32:57.914939 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:642324cd-8524-4cfb-aace-d57e45e19d56-13624413023349153968
+I1214 08:32:57.915040 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/hal/chassis_power_statehttp://10.42.1.101:2379 release.
+I1214 08:32:57.915045 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /hal/chassis_power_state
+I1214 08:32:57.915047 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.915050 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.915058 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___hal__right_ee_force_data release.
+I1214 08:32:57.915068 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:bd053f98-92fd-4e9a-8007-eab0b0a45f00-17693634885853960676
+I1214 08:32:57.915171 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/hal/right_ee_force_datahttp://10.42.1.101:2379 release.
+I1214 08:32:57.915176 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /hal/right_ee_force_data
+I1214 08:32:57.915179 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.915182 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.915189 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___hal__left_ee_force_data release.
+I1214 08:32:57.915198 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:f77af51e-9d67-403e-8675-8ce7c6f105de-5228558744745084010
+I1214 08:32:57.915298 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/hal/left_ee_force_datahttp://10.42.1.101:2379 release.
+I1214 08:32:57.915302 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /hal/left_ee_force_data
+I1214 08:32:57.915306 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.915309 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.915315 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___hal__right_ee_data release.
+I1214 08:32:57.915325 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:7e7a447b-29e1-4c38-9ccd-289ea2430b23-5071795120000351093
+I1214 08:32:57.915423 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/hal/right_ee_datahttp://10.42.1.101:2379 release.
+I1214 08:32:57.915429 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /hal/right_ee_data
+I1214 08:32:57.915432 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.915436 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.915442 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___hal__left_ee_data release.
+I1214 08:32:57.915452 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:eebf7626-d43b-413f-b694-e13f96f7c6fe-6411614143165937964
+I1214 08:32:57.915548 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/hal/left_ee_datahttp://10.42.1.101:2379 release.
+I1214 08:32:57.915553 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /hal/left_ee_data
+I1214 08:32:57.915556 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.915560 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.915565 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___hal__whole_body_status release.
+I1214 08:32:57.915575 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:94104002-f3db-461e-a180-6e1ed00eadaf-4082625946824470290
+I1214 08:32:57.915678 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/hal/whole_body_statushttp://10.42.1.101:2379 release.
+I1214 08:32:57.915683 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /hal/whole_body_status
+I1214 08:32:57.915686 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.915689 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.915696 276642 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___hal__joint_state release.
+I1214 08:32:57.915705 276642 dynamic_object.cpp:503] [cosine_internal][DynamicObject] close  success.
+I1214 08:32:57.915711 276642 dynamic_object_manager.cpp:58] [cosine_internal][DynamicObject] bus_buffer___hal__joint_state erase so[]
+I1214 08:32:57.915722 276642 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:79c852b8-81ba-4f6c-bd63-ef6c7971219f-17784787521228097140
+I1214 08:32:57.915944 276671 communicator_manager.cc:46] [aorta]sub-loop2379-0 exit
+I1214 08:32:57.916278 276642 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/hal/joint_statehttp://10.42.1.101:2379 release.
+I1214 08:32:57.916283 276642 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /hal/joint_state
+I1214 08:32:57.916287 276642 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1214 08:32:57.916290 276642 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1214 08:32:57.916298 276642 cosine_bus_manager.cpp:374] [cosine_internal][CosineBusManager] release.
+I1214 08:32:57.916311 276642 scheduler.cpp:144] [cosine_internal]Shutdown: Stopping 1 processor threads
+I1214 08:32:57.916316 276642 processor.cpp:73] [cosine_internal]processor 276660 stopping... waiting for thread to join...
+I1214 08:32:57.916456 276660 processor.cpp:60] [cosine_internal]processor_tid: 276660 stopped
+I1214 08:32:57.916550 276642 scheduler.cpp:148] [cosine_internal]Shutdown: All processor threads stopped
+I1214 08:32:57.916555 276642 scheduler.cpp:161] [cosine_internal]Shutdown: Force releasing locks for 0 coroutines
+I1214 08:32:57.916561 276642 aorta_component.cpp:140] [cosine_internal][AortaComponent] release.
+I1214 08:32:57.916673 276670 executor_impl.cc:197] [aorta]aorta-task0 stop spinning
+I1214 08:32:57.916798 276665 executor_impl.cc:184] [aorta]aorta-dispatch2 stop spinning
+I1214 08:32:57.916803 276666 executor_impl.cc:184] [aorta]aorta-dispatch3 stop spinning
+I1214 08:32:57.916878 276664 executor_impl.cc:184] [aorta]aorta-dispatch1 stop spinning
+I1214 08:32:57.916893 276667 executor_impl.cc:184] [aorta]aorta-dispatch4 stop spinning
+I1214 08:32:57.916893 276663 executor_impl.cc:184] [aorta]aorta-dispatch0 stop spinning
+I1214 08:32:57.916881 276668 executor_impl.cc:184] [aorta]aorta-dispatch5 stop spinning
+I1214 08:32:57.917428 276642 robot.cpp:17] [GDK]Robot destructor
