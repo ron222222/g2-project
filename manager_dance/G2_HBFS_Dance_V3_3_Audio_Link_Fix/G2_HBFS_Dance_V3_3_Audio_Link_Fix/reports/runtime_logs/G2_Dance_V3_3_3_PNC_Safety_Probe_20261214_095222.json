@@ -1,0 +1,728 @@
+{
+  "program": "G2_Dance_PNC_Safety_Probe",
+  "version": "3.3.3-pnc-safety-probe",
+  "mode": "READ_ONLY_NO_CONTROL_REQUEST_NO_MOTION",
+  "timestamp": "2026-12-14T09:52:22.524251+08:00",
+  "samples": [
+    {
+      "index": 1,
+      "timestamp": "2026-12-14T09:52:24.194319+08:00",
+      "pnc": {
+        "state": 2,
+        "state_name": "RUNNING",
+        "type": 3,
+        "type_name": "REMOTE_CONTROL",
+        "id": 2,
+        "message": "",
+        "eligible_task_state_only": false
+      },
+      "chassis_power": {
+        "battery_main_power_switch_state": 1,
+        "emergency_stop_pedal_state": 0,
+        "emergency_stop_pedal_fault_state": 1,
+        "chassis_power_board_state": 1,
+        "chassis_left_traction_motor_power_state": 1,
+        "chassis_right_traction_motor_power_state": 1,
+        "chassis_left_steering_motor_power_state": 1,
+        "chassis_right_steering_motor_power_state": 1,
+        "chassis_power_board_fault_state": 0,
+        "charge_plug_insert_state": 1,
+        "raw_repr": "<ChassisPowerState battery_main_power_switch_state=1, emergency_stop_pedal_state=0, battery_main_power_switch_fault_state=0, emergency_stop_pedal_fault_state=1, chassis_power_board_state=1, chassis_left_traction_motor_power_state=1, chassis_right_traction_motor_power_state=1, chassis_left_steering_motor_power_state=1, chassis_right_steering_motor_power_state=1, chassis_lidar1_power_state=1, chassis_lidar2_power_state=1, chassis_ultrasonic_radar_power_state=1, chassis_tof_camera_power_state=1, chassis_ethernet_switch_power_state=1, chassis_external_power_output_state=1, battery_main_power_output_switch_state=1, charge_plug_insert_state=1, charge_plug_input_voltage=51, charge_plug_input_current=14.8, charge_plug_input_short_circuit_fault_state=0, charge_plug_input_open_circuit_fault_state=0, chassis_led_strip_power_state=1, chassis_power_board_temperature=30.5, power_48v_bus_power_on_fault_state=0, power_poe_bus_power_on_fault_state=0, chassis_board_12v_output_fault_state=0, chassis_board_5v_output_fault_state=0, chassis_power_board_fault_state=0<BatteryState battery_charging_status=1, battery_output_voltage=50.5, battery_output_current=0, battery_charging_current=3.8, battery_temperature=21, battery_soc=100, battery_soh=99, battery_short_circuit_fault_state=0, battery_open_circuit_fault_state=0, battery_other_fault_state=0, battery_outside_output_voltage=50.5, battery_outside_connection=0, battery_outside_open_circuit_fault_state=0, battery_switch_state=1, battery_unlock_state=0, battery_input_fault_state=0, battery_charging_mos_switch_state=1><BatteryState battery_charging_status=1, battery_output_voltage=50.5, battery_output_current=0, battery_charging_current=3.6, battery_temperature=22, battery_soc=100, battery_soh=99, battery_short_circuit_fault_state=0, battery_open_circuit_fault_state=0, battery_other_fault_state=0, battery_outside_output_voltage=50.5, battery_outside_connection=0, battery_outside_open_circuit_fault_state=0, battery_switch_state=1, battery_unlock_state=0, battery_input_fault_state=0, battery_charging_mos_switch_state=1>>"
+      },
+      "whole_body": {
+        "timestamp": 0,
+        "right_arm_error": 0,
+        "left_arm_error": 0,
+        "right_arm_control": false,
+        "left_arm_control": false,
+        "right_arm_estop": false,
+        "left_arm_estop": false,
+        "right_end_error": 0,
+        "left_end_error": 0,
+        "right_end_model": "o10_t2",
+        "left_end_model": "o10_t2",
+        "waist_error": 0,
+        "lift_error": 0,
+        "neck_error": 0,
+        "chassis_error": 0
+      },
+      "joint_status": {
+        "count": 22,
+        "joints": {
+          "idx01_body_joint1": {
+            "motor_position_rad": -0.6979205994214123,
+            "error_code": 0,
+            "min_rad": -1.0822,
+            "max_rad": 0.0001,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx02_body_joint2": {
+            "motor_position_rad": 1.5706312200544694,
+            "error_code": 0,
+            "min_rad": -0.0001,
+            "max_rad": 2.653,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx03_body_joint3": {
+            "motor_position_rad": -0.8723301747472306,
+            "error_code": 0,
+            "min_rad": -1.907,
+            "max_rad": 1.039,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx04_body_joint4": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -0.4364,
+            "max_rad": 0.4364,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx05_body_joint5": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -3.0456,
+            "max_rad": 3.0456,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx11_head_joint1": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -0.781,
+            "max_rad": 0.781,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx12_head_joint2": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -0.151,
+            "max_rad": 0.151,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx13_head_joint3": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -0.0181,
+            "max_rad": 0.5231,
+            "within_physical_limits": true,
+            "within_dance_margin": false
+          },
+          "idx21_arm_l_joint1": {
+            "motor_position_rad": 1.5726379026886863,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx22_arm_l_joint2": {
+            "motor_position_rad": -1.5703041246911795,
+            "error_code": 0,
+            "min_rad": -2.0595,
+            "max_rad": 2.0595,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx23_arm_l_joint3": {
+            "motor_position_rad": -1.5711780243581321,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx24_arm_l_joint4": {
+            "motor_position_rad": -1.5731304942797126,
+            "error_code": 0,
+            "min_rad": -2.4959,
+            "max_rad": 1.0123,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx25_arm_l_joint5": {
+            "motor_position_rad": -0.0011601928130875697,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx26_arm_l_joint6": {
+            "motor_position_rad": 0.0003505385784816797,
+            "error_code": 0,
+            "min_rad": -1.0123,
+            "max_rad": 1.0123,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx27_arm_l_joint7": {
+            "motor_position_rad": -0.0009852231294693637,
+            "error_code": 0,
+            "min_rad": -1.5359,
+            "max_rad": 1.5359,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx61_arm_r_joint1": {
+            "motor_position_rad": -1.572015871481828,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx62_arm_r_joint2": {
+            "motor_position_rad": -1.5675339711043061,
+            "error_code": 0,
+            "min_rad": -2.0595,
+            "max_rad": 2.0595,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx63_arm_r_joint3": {
+            "motor_position_rad": 1.5740726940417722,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx64_arm_r_joint4": {
+            "motor_position_rad": -1.571956519607984,
+            "error_code": 0,
+            "min_rad": -2.4959,
+            "max_rad": 1.0123,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx65_arm_r_joint5": {
+            "motor_position_rad": -0.0028635106988858993,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx66_arm_r_joint6": {
+            "motor_position_rad": -0.0004577973913846211,
+            "error_code": 0,
+            "min_rad": -1.0123,
+            "max_rad": 1.0123,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx67_arm_r_joint7": {
+            "motor_position_rad": -0.0021964687406537523,
+            "error_code": 0,
+            "min_rad": -1.5359,
+            "max_rad": 1.5359,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          }
+        },
+        "head3": {
+          "position_rad": 0.0,
+          "reference_rad": 0.43376033814508497,
+          "delta_from_reference_rad": -0.43376033814508497,
+          "physical_limits_pass": true,
+          "dance_margin_pass": false
+        },
+        "nonzero_joint_errors": {},
+        "physical_limit_violations": []
+      }
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-12-14T09:52:25.195796+08:00",
+      "pnc": {
+        "state": 2,
+        "state_name": "RUNNING",
+        "type": 3,
+        "type_name": "REMOTE_CONTROL",
+        "id": 2,
+        "message": "",
+        "eligible_task_state_only": false
+      },
+      "chassis_power": {
+        "battery_main_power_switch_state": 1,
+        "emergency_stop_pedal_state": 0,
+        "emergency_stop_pedal_fault_state": 1,
+        "chassis_power_board_state": 1,
+        "chassis_left_traction_motor_power_state": 1,
+        "chassis_right_traction_motor_power_state": 1,
+        "chassis_left_steering_motor_power_state": 1,
+        "chassis_right_steering_motor_power_state": 1,
+        "chassis_power_board_fault_state": 0,
+        "charge_plug_insert_state": 1,
+        "raw_repr": "<ChassisPowerState battery_main_power_switch_state=1, emergency_stop_pedal_state=0, battery_main_power_switch_fault_state=0, emergency_stop_pedal_fault_state=1, chassis_power_board_state=1, chassis_left_traction_motor_power_state=1, chassis_right_traction_motor_power_state=1, chassis_left_steering_motor_power_state=1, chassis_right_steering_motor_power_state=1, chassis_lidar1_power_state=1, chassis_lidar2_power_state=1, chassis_ultrasonic_radar_power_state=1, chassis_tof_camera_power_state=1, chassis_ethernet_switch_power_state=1, chassis_external_power_output_state=1, battery_main_power_output_switch_state=1, charge_plug_insert_state=1, charge_plug_input_voltage=51, charge_plug_input_current=15, charge_plug_input_short_circuit_fault_state=0, charge_plug_input_open_circuit_fault_state=0, chassis_led_strip_power_state=1, chassis_power_board_temperature=30.5, power_48v_bus_power_on_fault_state=0, power_poe_bus_power_on_fault_state=0, chassis_board_12v_output_fault_state=0, chassis_board_5v_output_fault_state=0, chassis_power_board_fault_state=0<BatteryState battery_charging_status=1, battery_output_voltage=50.5, battery_output_current=0, battery_charging_current=3.8, battery_temperature=21, battery_soc=100, battery_soh=99, battery_short_circuit_fault_state=0, battery_open_circuit_fault_state=0, battery_other_fault_state=0, battery_outside_output_voltage=50.5, battery_outside_connection=0, battery_outside_open_circuit_fault_state=0, battery_switch_state=1, battery_unlock_state=0, battery_input_fault_state=0, battery_charging_mos_switch_state=1><BatteryState battery_charging_status=1, battery_output_voltage=50.5, battery_output_current=0, battery_charging_current=3.6, battery_temperature=22, battery_soc=100, battery_soh=99, battery_short_circuit_fault_state=0, battery_open_circuit_fault_state=0, battery_other_fault_state=0, battery_outside_output_voltage=50.5, battery_outside_connection=0, battery_outside_open_circuit_fault_state=0, battery_switch_state=1, battery_unlock_state=0, battery_input_fault_state=0, battery_charging_mos_switch_state=1>>"
+      },
+      "whole_body": {
+        "timestamp": 0,
+        "right_arm_error": 0,
+        "left_arm_error": 0,
+        "right_arm_control": false,
+        "left_arm_control": false,
+        "right_arm_estop": false,
+        "left_arm_estop": false,
+        "right_end_error": 0,
+        "left_end_error": 0,
+        "right_end_model": "o10_t2",
+        "left_end_model": "o10_t2",
+        "waist_error": 0,
+        "lift_error": 0,
+        "neck_error": 0,
+        "chassis_error": 0
+      },
+      "joint_status": {
+        "count": 22,
+        "joints": {
+          "idx01_body_joint1": {
+            "motor_position_rad": -0.6979205994214123,
+            "error_code": 0,
+            "min_rad": -1.0822,
+            "max_rad": 0.0001,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx02_body_joint2": {
+            "motor_position_rad": 1.5706312200544694,
+            "error_code": 0,
+            "min_rad": -0.0001,
+            "max_rad": 2.653,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx03_body_joint3": {
+            "motor_position_rad": -0.8723301747472306,
+            "error_code": 0,
+            "min_rad": -1.907,
+            "max_rad": 1.039,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx04_body_joint4": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -0.4364,
+            "max_rad": 0.4364,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx05_body_joint5": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -3.0456,
+            "max_rad": 3.0456,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx11_head_joint1": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -0.781,
+            "max_rad": 0.781,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx12_head_joint2": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -0.151,
+            "max_rad": 0.151,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx13_head_joint3": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -0.0181,
+            "max_rad": 0.5231,
+            "within_physical_limits": true,
+            "within_dance_margin": false
+          },
+          "idx21_arm_l_joint1": {
+            "motor_position_rad": 1.5726386517027429,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx22_arm_l_joint2": {
+            "motor_position_rad": -1.570303625348475,
+            "error_code": 0,
+            "min_rad": -2.0595,
+            "max_rad": 2.0595,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx23_arm_l_joint3": {
+            "motor_position_rad": -1.571173470352668,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx24_arm_l_joint4": {
+            "motor_position_rad": -1.5731313331754562,
+            "error_code": 0,
+            "min_rad": -2.4959,
+            "max_rad": 1.0123,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx25_arm_l_joint5": {
+            "motor_position_rad": -0.0011621102890724266,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx26_arm_l_joint6": {
+            "motor_position_rad": 0.00035461321494950095,
+            "error_code": 0,
+            "min_rad": -1.0123,
+            "max_rad": 1.0123,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx27_arm_l_joint7": {
+            "motor_position_rad": -0.000988698554691917,
+            "error_code": 0,
+            "min_rad": -1.5359,
+            "max_rad": 1.5359,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx61_arm_r_joint1": {
+            "motor_position_rad": -1.572015971350369,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx62_arm_r_joint2": {
+            "motor_position_rad": -1.5675342207756586,
+            "error_code": 0,
+            "min_rad": -2.0595,
+            "max_rad": 2.0595,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx63_arm_r_joint3": {
+            "motor_position_rad": 1.5740723345150247,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx64_arm_r_joint4": {
+            "motor_position_rad": -1.5719567592924821,
+            "error_code": 0,
+            "min_rad": -2.4959,
+            "max_rad": 1.0123,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx65_arm_r_joint5": {
+            "motor_position_rad": -0.002864589279127381,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx66_arm_r_joint6": {
+            "motor_position_rad": -0.00045719818013935316,
+            "error_code": 0,
+            "min_rad": -1.0123,
+            "max_rad": 1.0123,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx67_arm_r_joint7": {
+            "motor_position_rad": -0.002194311580170788,
+            "error_code": 0,
+            "min_rad": -1.5359,
+            "max_rad": 1.5359,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          }
+        },
+        "head3": {
+          "position_rad": 0.0,
+          "reference_rad": 0.43376033814508497,
+          "delta_from_reference_rad": -0.43376033814508497,
+          "physical_limits_pass": true,
+          "dance_margin_pass": false
+        },
+        "nonzero_joint_errors": {},
+        "physical_limit_violations": []
+      }
+    },
+    {
+      "index": 3,
+      "timestamp": "2026-12-14T09:52:26.196794+08:00",
+      "pnc": {
+        "state": 2,
+        "state_name": "RUNNING",
+        "type": 3,
+        "type_name": "REMOTE_CONTROL",
+        "id": 2,
+        "message": "",
+        "eligible_task_state_only": false
+      },
+      "chassis_power": {
+        "battery_main_power_switch_state": 1,
+        "emergency_stop_pedal_state": 0,
+        "emergency_stop_pedal_fault_state": 1,
+        "chassis_power_board_state": 1,
+        "chassis_left_traction_motor_power_state": 1,
+        "chassis_right_traction_motor_power_state": 1,
+        "chassis_left_steering_motor_power_state": 1,
+        "chassis_right_steering_motor_power_state": 1,
+        "chassis_power_board_fault_state": 0,
+        "charge_plug_insert_state": 1,
+        "raw_repr": "<ChassisPowerState battery_main_power_switch_state=1, emergency_stop_pedal_state=0, battery_main_power_switch_fault_state=0, emergency_stop_pedal_fault_state=1, chassis_power_board_state=1, chassis_left_traction_motor_power_state=1, chassis_right_traction_motor_power_state=1, chassis_left_steering_motor_power_state=1, chassis_right_steering_motor_power_state=1, chassis_lidar1_power_state=1, chassis_lidar2_power_state=1, chassis_ultrasonic_radar_power_state=1, chassis_tof_camera_power_state=1, chassis_ethernet_switch_power_state=1, chassis_external_power_output_state=1, battery_main_power_output_switch_state=1, charge_plug_insert_state=1, charge_plug_input_voltage=51, charge_plug_input_current=15, charge_plug_input_short_circuit_fault_state=0, charge_plug_input_open_circuit_fault_state=0, chassis_led_strip_power_state=1, chassis_power_board_temperature=30.5, power_48v_bus_power_on_fault_state=0, power_poe_bus_power_on_fault_state=0, chassis_board_12v_output_fault_state=0, chassis_board_5v_output_fault_state=0, chassis_power_board_fault_state=0<BatteryState battery_charging_status=1, battery_output_voltage=50.5, battery_output_current=0, battery_charging_current=3.6, battery_temperature=21, battery_soc=100, battery_soh=99, battery_short_circuit_fault_state=0, battery_open_circuit_fault_state=0, battery_other_fault_state=0, battery_outside_output_voltage=50.5, battery_outside_connection=0, battery_outside_open_circuit_fault_state=0, battery_switch_state=1, battery_unlock_state=0, battery_input_fault_state=0, battery_charging_mos_switch_state=1><BatteryState battery_charging_status=1, battery_output_voltage=50.5, battery_output_current=0, battery_charging_current=3.4, battery_temperature=22, battery_soc=100, battery_soh=99, battery_short_circuit_fault_state=0, battery_open_circuit_fault_state=0, battery_other_fault_state=0, battery_outside_output_voltage=50.5, battery_outside_connection=0, battery_outside_open_circuit_fault_state=0, battery_switch_state=1, battery_unlock_state=0, battery_input_fault_state=0, battery_charging_mos_switch_state=1>>"
+      },
+      "whole_body": {
+        "timestamp": 0,
+        "right_arm_error": 0,
+        "left_arm_error": 0,
+        "right_arm_control": false,
+        "left_arm_control": false,
+        "right_arm_estop": false,
+        "left_arm_estop": false,
+        "right_end_error": 0,
+        "left_end_error": 0,
+        "right_end_model": "o10_t2",
+        "left_end_model": "o10_t2",
+        "waist_error": 0,
+        "lift_error": 0,
+        "neck_error": 0,
+        "chassis_error": 0
+      },
+      "joint_status": {
+        "count": 22,
+        "joints": {
+          "idx01_body_joint1": {
+            "motor_position_rad": -0.6979205994214123,
+            "error_code": 0,
+            "min_rad": -1.0822,
+            "max_rad": 0.0001,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx02_body_joint2": {
+            "motor_position_rad": 1.5706312200544694,
+            "error_code": 0,
+            "min_rad": -0.0001,
+            "max_rad": 2.653,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx03_body_joint3": {
+            "motor_position_rad": -0.8723301747472306,
+            "error_code": 0,
+            "min_rad": -1.907,
+            "max_rad": 1.039,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx04_body_joint4": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -0.4364,
+            "max_rad": 0.4364,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx05_body_joint5": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -3.0456,
+            "max_rad": 3.0456,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx11_head_joint1": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -0.781,
+            "max_rad": 0.781,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx12_head_joint2": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -0.151,
+            "max_rad": 0.151,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx13_head_joint3": {
+            "motor_position_rad": 0.0,
+            "error_code": 0,
+            "min_rad": -0.0181,
+            "max_rad": 0.5231,
+            "within_physical_limits": true,
+            "within_dance_margin": false
+          },
+          "idx21_arm_l_joint1": {
+            "motor_position_rad": 1.5726375531487935,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx22_arm_l_joint2": {
+            "motor_position_rad": -1.5703037751512863,
+            "error_code": 0,
+            "min_rad": -2.0595,
+            "max_rad": 2.0595,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx23_arm_l_joint3": {
+            "motor_position_rad": -1.5711745489329096,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx24_arm_l_joint4": {
+            "motor_position_rad": -1.5731249815362565,
+            "error_code": 0,
+            "min_rad": -2.4959,
+            "max_rad": 1.0123,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx25_arm_l_joint5": {
+            "motor_position_rad": -0.0011609118665818912,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx26_arm_l_joint6": {
+            "motor_position_rad": 0.00035197668547032253,
+            "error_code": 0,
+            "min_rad": -1.0123,
+            "max_rad": 1.0123,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx27_arm_l_joint7": {
+            "motor_position_rad": -0.0009875001322013817,
+            "error_code": 0,
+            "min_rad": -1.5359,
+            "max_rad": 1.5359,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx61_arm_r_joint1": {
+            "motor_position_rad": -1.5720157716132872,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx62_arm_r_joint2": {
+            "motor_position_rad": -1.5675340210385769,
+            "error_code": 0,
+            "min_rad": -2.0595,
+            "max_rad": 2.0595,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx63_arm_r_joint3": {
+            "motor_position_rad": 1.5740717353037796,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx64_arm_r_joint4": {
+            "motor_position_rad": -1.5719566394502333,
+            "error_code": 0,
+            "min_rad": -2.4959,
+            "max_rad": 1.0123,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx65_arm_r_joint5": {
+            "motor_position_rad": -0.002863031329889685,
+            "error_code": 0,
+            "min_rad": -3.0718,
+            "max_rad": 3.0718,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx66_arm_r_joint6": {
+            "motor_position_rad": -0.00045719818013935316,
+            "error_code": 0,
+            "min_rad": -1.0123,
+            "max_rad": 1.0123,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          },
+          "idx67_arm_r_joint7": {
+            "motor_position_rad": -0.0021947909491670022,
+            "error_code": 0,
+            "min_rad": -1.5359,
+            "max_rad": 1.5359,
+            "within_physical_limits": true,
+            "within_dance_margin": true
+          }
+        },
+        "head3": {
+          "position_rad": 0.0,
+          "reference_rad": 0.43376033814508497,
+          "delta_from_reference_rad": -0.43376033814508497,
+          "physical_limits_pass": true,
+          "dance_margin_pass": false
+        },
+        "nonzero_joint_errors": {},
+        "physical_limit_violations": []
+      }
+    }
+  ],
+  "read_errors": [],
+  "control_requested": false,
+  "task_mutations_sent": false,
+  "motion_commands_sent": false,
+  "assessment": {
+    "pnc_state_codes": [
+      2,
+      2,
+      2
+    ],
+    "pnc_idle_or_terminal_all_samples": false,
+    "emergency_stop_pedal_fault_flags": [
+      1,
+      1,
+      1
+    ],
+    "estop_fault_flag_requires_manual_review": true,
+    "head3_dance_margin_all_samples": false,
+    "motion_authorized_by_probe": false,
+    "recommendation": "Do not attempt chassis control until PNC state and estop fault flag are verified on operator panel."
+  }
+}
