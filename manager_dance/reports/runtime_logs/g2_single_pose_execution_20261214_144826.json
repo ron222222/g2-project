@@ -1,0 +1,16 @@
+{
+  "pose": "P01",
+  "seconds": 0.78,
+  "active_joints": [
+    "idx66_arm_r_joint6"
+  ],
+  "execution": {
+    "sent_servo_points": 79,
+    "max_lateness_s": 0.000152,
+    "feedback_samples": 8,
+    "max_tracking_error_rad": 0.002267,
+    "max_tracking_error_by_joint_rad": {
+      "idx66_arm_r_joint6": 0.002267
+    }
+  }
+}

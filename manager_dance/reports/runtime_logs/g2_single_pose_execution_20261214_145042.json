@@ -1,0 +1,16 @@
+{
+  "pose": "P06",
+  "seconds": 5.61,
+  "active_joints": [
+    "idx05_body_joint5"
+  ],
+  "execution": {
+    "sent_servo_points": 562,
+    "max_lateness_s": 0.000175,
+    "feedback_samples": 54,
+    "max_tracking_error_rad": 0.026141,
+    "max_tracking_error_by_joint_rad": {
+      "idx05_body_joint5": 0.026141
+    }
+  }
+}
