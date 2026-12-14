@@ -1,0 +1,3389 @@
+{
+  "plan": {
+    "time_limit_seconds": null,
+    "tempo_factor": 1.0,
+    "actual_seconds": 131.35,
+    "segments": [
+      {
+        "source": "P01",
+        "target": "P02",
+        "seconds": 16.52,
+        "minimum_s": 16.514705886963196,
+        "peak_velocity_ratio": 0.97056,
+        "peak_acceleration_ratio": 0.02533,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P02",
+        "target": "P03",
+        "seconds": 3.26,
+        "minimum_s": 3.25525693412276,
+        "peak_velocity_ratio": 0.96944,
+        "peak_acceleration_ratio": 0.12819,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P03",
+        "target": "P04",
+        "seconds": 7.09,
+        "minimum_s": 7.083379447169928,
+        "peak_velocity_ratio": 0.96997,
+        "peak_acceleration_ratio": 0.05898,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P04",
+        "target": "P03",
+        "seconds": 7.09,
+        "minimum_s": 7.083379447169928,
+        "peak_velocity_ratio": 0.96997,
+        "peak_acceleration_ratio": 0.05898,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P03",
+        "target": "P04",
+        "seconds": 7.09,
+        "minimum_s": 7.083379447169928,
+        "peak_velocity_ratio": 0.96997,
+        "peak_acceleration_ratio": 0.05898,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P04",
+        "target": "P02",
+        "seconds": 3.83,
+        "minimum_s": 3.828122513047167,
+        "peak_velocity_ratio": 0.76851,
+        "peak_acceleration_ratio": 0.11063,
+        "wave_to_greeting_optimized": true,
+        "nonzero_waypoint_velocity": true
+      },
+      {
+        "source": "P02",
+        "target": "P05",
+        "seconds": 22.15,
+        "minimum_s": 14.764313409326183,
+        "peak_velocity_ratio": 0.51094,
+        "peak_acceleration_ratio": 0.01273,
+        "wave_to_greeting_optimized": true,
+        "nonzero_waypoint_velocity": true
+      },
+      {
+        "source": "P05",
+        "target": "P06",
+        "seconds": 3.74,
+        "minimum_s": 3.739565301980652,
+        "peak_velocity_ratio": 0.97074,
+        "peak_acceleration_ratio": 0.14386,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P06",
+        "target": "P07",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P07",
+        "target": "P06",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P06",
+        "target": "P07",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P07",
+        "target": "P06",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P06",
+        "target": "P05",
+        "seconds": 3.74,
+        "minimum_s": 3.739565301980652,
+        "peak_velocity_ratio": 0.97074,
+        "peak_acceleration_ratio": 0.14386,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P05",
+        "target": "P08",
+        "seconds": 3.76,
+        "minimum_s": 3.753964068269905,
+        "peak_velocity_ratio": 0.9693,
+        "peak_acceleration_ratio": 0.14288,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P08",
+        "target": "P09",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P09",
+        "target": "P08",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P08",
+        "target": "P09",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P09",
+        "target": "P08",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P08",
+        "target": "P05",
+        "seconds": 3.76,
+        "minimum_s": 3.753964068269905,
+        "peak_velocity_ratio": 0.9693,
+        "peak_acceleration_ratio": 0.14288,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P05",
+        "target": "P10",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P10",
+        "target": "P05",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P05",
+        "target": "P11",
+        "seconds": 7.49,
+        "minimum_s": 7.484605985956595,
+        "peak_velocity_ratio": 0.97017,
+        "peak_acceleration_ratio": 0.05584,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P11",
+        "target": "P12",
+        "seconds": 13.73,
+        "minimum_s": 13.723538416477018,
+        "peak_velocity_ratio": 0.97042,
+        "peak_acceleration_ratio": 0.03047,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      }
+    ],
+    "points": 13136,
+    "joint_count": 19,
+    "collision_verified": false,
+    "motion_locked": false
+  },
+  "execution": {
+    "sent_servo_points": 13136,
+    "max_lateness_s": 0.003919,
+    "feedback_samples": 1246,
+    "max_tracking_error_rad": 0.069278,
+    "max_tracking_error_by_joint_rad": {
+      "idx01_body_joint1": 0.003009,
+      "idx02_body_joint2": 0.007238,
+      "idx03_body_joint3": 0.039968,
+      "idx04_body_joint4": 0.0,
+      "idx05_body_joint5": 0.040433,
+      "idx21_arm_l_joint1": 0.022443,
+      "idx22_arm_l_joint2": 0.046791,
+      "idx23_arm_l_joint3": 0.055664,
+      "idx24_arm_l_joint4": 0.030948,
+      "idx25_arm_l_joint5": 0.013435,
+      "idx26_arm_l_joint6": 0.017489,
+      "idx27_arm_l_joint7": 0.017735,
+      "idx61_arm_r_joint1": 0.025286,
+      "idx62_arm_r_joint2": 0.055826,
+      "idx63_arm_r_joint3": 0.069278,
+      "idx64_arm_r_joint4": 0.031905,
+      "idx65_arm_r_joint5": 0.019074,
+      "idx66_arm_r_joint6": 0.016093,
+      "idx67_arm_r_joint7": 0.025916
+    }
+  },
+  "feedback_trace_path": "/home/isaac-workstation/g2-project/manager_dance/reports/runtime_logs/g2_feedback_trace_full_20261214_171703_580865.jsonl",
+  "tracking_peaks_by_transition": {
+    "idx01_body_joint1": {
+      "P01->P02": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 0.0,
+        "trajectory_point": 0,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 16.58,
+        "trajectory_point": 1658,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 19.84,
+        "trajectory_point": 1984,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 26.93,
+        "trajectory_point": 2693,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 41.06,
+        "trajectory_point": 4106,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.001051484142694452,
+        "error_rad": 0.001051484142694452,
+        "trajectory_time_s": 46.79,
+        "trajectory_point": 4679,
+        "command_rad": -0.001051484142694452,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0001917172765282249,
+        "error_rad": -0.0001917172765282249,
+        "trajectory_time_s": 67.41,
+        "trajectory_point": 6741,
+        "command_rad": -0.050012063394311856,
+        "actual_rad": -0.05020378067084008,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.0001917172765282249,
+        "error_rad": -0.0001917172765282249,
+        "trajectory_time_s": 71.1,
+        "trajectory_point": 7110,
+        "command_rad": -0.050012063394311856,
+        "actual_rad": -0.05020378067084008,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.00047929319132050674,
+        "error_rad": -0.00047929319132050674,
+        "trajectory_time_s": 81.68,
+        "trajectory_point": 8168,
+        "command_rad": -0.050012063394311856,
+        "actual_rad": -0.05049135658563236,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 9.585863826411245e-05,
+        "error_rad": -9.585863826411245e-05,
+        "trajectory_time_s": 82.1,
+        "trajectory_point": 8210,
+        "command_rad": -0.050012063394311856,
+        "actual_rad": -0.05010792203257597,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.00028757591479233735,
+        "error_rad": -0.00028757591479233735,
+        "trajectory_time_s": 88.42,
+        "trajectory_point": 8842,
+        "command_rad": -0.050012063394311856,
+        "actual_rad": -0.050299639309104194,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.00047929319132050674,
+        "error_rad": 0.00047929319132050674,
+        "trajectory_time_s": 91.68,
+        "trajectory_point": 9168,
+        "command_rad": -0.050012063394311856,
+        "actual_rad": -0.04953277020299135,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.0006710104678487316,
+        "error_rad": -0.0006710104678487316,
+        "trajectory_time_s": 94.6,
+        "trajectory_point": 9460,
+        "command_rad": -0.050012063394311856,
+        "actual_rad": -0.05068307386216059,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 9.585863826411245e-05,
+        "error_rad": -9.585863826411245e-05,
+        "trajectory_time_s": 100.81,
+        "trajectory_point": 10081,
+        "command_rad": -0.050012063394311856,
+        "actual_rad": -0.05010792203257597,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.0001917172765282249,
+        "error_rad": -0.0001917172765282249,
+        "trajectory_time_s": 104.83,
+        "trajectory_point": 10483,
+        "command_rad": -0.050012063394311856,
+        "actual_rad": -0.05020378067084008,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.00047929319132050674,
+        "error_rad": -0.00047929319132050674,
+        "trajectory_time_s": 109.5,
+        "trajectory_point": 10950,
+        "command_rad": -0.050012063394311856,
+        "actual_rad": -0.05049135658563236,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.0030085936793398486,
+        "error_rad": -0.0030085936793398486,
+        "trajectory_time_s": 114.04,
+        "trajectory_point": 11404,
+        "command_rad": -0.022942951510681115,
+        "actual_rad": -0.025951545190020964,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.0014463205389782623,
+        "error_rad": 0.0014463205389782623,
+        "trajectory_time_s": 123.59,
+        "trajectory_point": 12359,
+        "command_rad": -0.018962305561757774,
+        "actual_rad": -0.017515985022779512,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx02_body_joint2": {
+      "P01->P02": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 0.0,
+        "trajectory_point": 0,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 16.58,
+        "trajectory_point": 1658,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 19.84,
+        "trajectory_point": 1984,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 26.93,
+        "trajectory_point": 2693,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 41.06,
+        "trajectory_point": 4106,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.0008323939470253996,
+        "error_rad": -0.0008323939470253996,
+        "trajectory_time_s": 46.57,
+        "trajectory_point": 4657,
+        "command_rad": 0.0008323939470253996,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0003834345530564498,
+        "error_rad": 0.0003834345530564498,
+        "trajectory_time_s": 67.62,
+        "trajectory_point": 6762,
+        "command_rad": 0.05021735854746523,
+        "actual_rad": 0.05060079310052168,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.0004792931913206733,
+        "error_rad": 0.0004792931913206733,
+        "trajectory_time_s": 72.47,
+        "trajectory_point": 7247,
+        "command_rad": 0.05021735854746523,
+        "actual_rad": 0.0506966517387859,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.00028757591479244837,
+        "error_rad": 0.00028757591479244837,
+        "trajectory_time_s": 73.65,
+        "trajectory_point": 7365,
+        "command_rad": 0.05021735854746523,
+        "actual_rad": 0.05050493446225768,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.0003834345530564498,
+        "error_rad": 0.0003834345530564498,
+        "trajectory_time_s": 82.2,
+        "trajectory_point": 8220,
+        "command_rad": 0.05021735854746523,
+        "actual_rad": 0.05060079310052168,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.005683449522336043,
+        "error_rad": 0.005683449522336043,
+        "trajectory_time_s": 87.58,
+        "trajectory_point": 8758,
+        "command_rad": 0.026991778222797608,
+        "actual_rad": 0.03267522774513365,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.0067323508284177006,
+        "error_rad": -0.0067323508284177006,
+        "trajectory_time_s": 96.72,
+        "trajectory_point": 9672,
+        "command_rad": 0.0317388875124228,
+        "actual_rad": 0.0250065366840051,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.007238452818712455,
+        "error_rad": 0.007238452818712455,
+        "trajectory_time_s": 99.54,
+        "trajectory_point": 9954,
+        "command_rad": 0.019493539354046446,
+        "actual_rad": 0.0267319921727589,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.005080507827997738,
+        "error_rad": -0.005080507827997738,
+        "trajectory_time_s": 102.63,
+        "trajectory_point": 10263,
+        "command_rad": 0.025773405790117887,
+        "actual_rad": 0.02069289796212015,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.0005751518295846747,
+        "error_rad": 0.0005751518295846747,
+        "trajectory_time_s": 106.2,
+        "trajectory_point": 10620,
+        "command_rad": 0.05021735854746523,
+        "actual_rad": 0.050792510377049904,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.00028757591479244837,
+        "error_rad": 0.00028757591479244837,
+        "trajectory_time_s": 107.37,
+        "trajectory_point": 10737,
+        "command_rad": 0.05021735854746523,
+        "actual_rad": 0.05050493446225768,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.0032155686581968566,
+        "error_rad": 0.0032155686581968566,
+        "trajectory_time_s": 114.04,
+        "trajectory_point": 11404,
+        "command_rad": 0.023037130323241593,
+        "actual_rad": 0.02625269898143845,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.0013129873864261843,
+        "error_rad": -0.0013129873864261843,
+        "trajectory_time_s": 123.69,
+        "trajectory_point": 12369,
+        "command_rad": 0.019705278030207857,
+        "actual_rad": 0.018392290643781672,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx03_body_joint3": {
+      "P01->P02": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 0.0,
+        "trajectory_point": 0,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 16.58,
+        "trajectory_point": 1658,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 19.84,
+        "trajectory_point": 1984,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 26.93,
+        "trajectory_point": 2693,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 41.06,
+        "trajectory_point": 4106,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 44.98,
+        "trajectory_point": 4498,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 67.1,
+        "trajectory_point": 6710,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.03944466086181475,
+        "error_rad": -0.03944466086181475,
+        "trajectory_time_s": 72.37,
+        "trajectory_point": 7237,
+        "command_rad": 0.1643318999760911,
+        "actual_rad": 0.12488723911427635,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.03921847549128374,
+        "error_rad": 0.03921847549128374,
+        "trajectory_time_s": 80.74,
+        "trajectory_point": 8074,
+        "command_rad": 0.10733281587068086,
+        "actual_rad": 0.1465512913619646,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.0011337371153139764,
+        "error_rad": 0.0011337371153139764,
+        "trajectory_time_s": 82.1,
+        "trajectory_point": 8210,
+        "command_rad": 0.0,
+        "actual_rad": 0.0011337371153139764,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.03996786607844638,
+        "error_rad": -0.03996786607844638,
+        "trajectory_time_s": 96.72,
+        "trajectory_point": 9672,
+        "command_rad": 0.16265035651264825,
+        "actual_rad": 0.12268249043420187,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.03904465976490301,
+        "error_rad": 0.03904465976490301,
+        "trajectory_time_s": 99.54,
+        "trajectory_point": 9954,
+        "command_rad": 0.097153898664538,
+        "actual_rad": 0.136198558429441,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.0015171716683704262,
+        "error_rad": 0.0015171716683704262,
+        "trajectory_time_s": 100.81,
+        "trajectory_point": 10081,
+        "command_rad": 0.0,
+        "actual_rad": 0.0015171716683704262,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.03968029016365404,
+        "error_rad": -0.03968029016365404,
+        "trajectory_time_s": 106.1,
+        "trajectory_point": 10610,
+        "command_rad": 0.16265035651264825,
+        "actual_rad": 0.12297006634899421,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.03923494585766696,
+        "error_rad": 0.03923494585766696,
+        "trajectory_time_s": 108.84,
+        "trajectory_point": 10884,
+        "command_rad": 0.11076725648180547,
+        "actual_rad": 0.15000220233947242,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.001037878477049864,
+        "error_rad": 0.001037878477049864,
+        "trajectory_time_s": 110.23,
+        "trajectory_point": 11023,
+        "command_rad": 0.0,
+        "actual_rad": 0.001037878477049864,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.0081562767444672,
+        "error_rad": -0.0081562767444672,
+        "trajectory_time_s": 124.94,
+        "trajectory_point": 12494,
+        "command_rad": 0.14694301840703908,
+        "actual_rad": 0.13878674166257188,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx04_body_joint4": {
+      "P01->P02": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 0.0,
+        "trajectory_point": 0,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 16.58,
+        "trajectory_point": 1658,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 19.84,
+        "trajectory_point": 1984,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 26.93,
+        "trajectory_point": 2693,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 41.06,
+        "trajectory_point": 4106,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 44.98,
+        "trajectory_point": 4498,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 67.1,
+        "trajectory_point": 6710,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 70.78,
+        "trajectory_point": 7078,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 73.65,
+        "trajectory_point": 7365,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 82.1,
+        "trajectory_point": 8210,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 89.58,
+        "trajectory_point": 8958,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 92.42,
+        "trajectory_point": 9242,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 100.81,
+        "trajectory_point": 10081,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 104.52,
+        "trajectory_point": 10452,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 107.37,
+        "trajectory_point": 10737,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 110.23,
+        "trajectory_point": 11023,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 117.63,
+        "trajectory_point": 11763,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx05_body_joint5": {
+      "P01->P02": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 0.0,
+        "trajectory_point": 0,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 16.58,
+        "trajectory_point": 1658,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 19.84,
+        "trajectory_point": 1984,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 26.93,
+        "trajectory_point": 2693,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 41.06,
+        "trajectory_point": 4106,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 44.98,
+        "trajectory_point": 4498,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.04043332484695536,
+        "error_rad": -0.04043332484695536,
+        "trajectory_time_s": 69.1,
+        "trajectory_point": 6910,
+        "command_rad": 0.2089528109152558,
+        "actual_rad": 0.16851948606830044,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.01244411480353308,
+        "error_rad": 0.01244411480353308,
+        "trajectory_time_s": 78.0,
+        "trajectory_point": 7800,
+        "command_rad": 0.2933449412589688,
+        "actual_rad": 0.3057890560625019,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.012825576847960318,
+        "error_rad": -0.012825576847960318,
+        "trajectory_time_s": 80.85,
+        "trajectory_point": 8085,
+        "command_rad": 0.3189980674635187,
+        "actual_rad": 0.3061724906155584,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.03987406175957081,
+        "error_rad": 0.03987406175957081,
+        "trajectory_time_s": 84.07,
+        "trajectory_point": 8407,
+        "command_rad": 0.14129876455959176,
+        "actual_rad": 0.18117282631916257,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.04024339464792931,
+        "error_rad": 0.04024339464792931,
+        "trajectory_time_s": 87.79,
+        "trajectory_point": 8779,
+        "command_rad": -0.20272378650559097,
+        "actual_rad": -0.16248039185766167,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.0011503036591692384,
+        "error_rad": 0.0011503036591692384,
+        "trajectory_time_s": 89.58,
+        "trajectory_point": 8958,
+        "command_rad": -0.3498840296639912,
+        "actual_rad": -0.34873372600482194,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 9.585863826411245e-05,
+        "error_rad": 9.585863826411245e-05,
+        "trajectory_time_s": 92.42,
+        "trajectory_point": 9242,
+        "command_rad": -0.3498840296639912,
+        "actual_rad": -0.34978817102572707,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.04004586643360136,
+        "error_rad": -0.04004586643360136,
+        "trajectory_time_s": 102.74,
+        "trajectory_point": 10274,
+        "command_rad": -0.1557933315399696,
+        "actual_rad": -0.19583919797357097,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.0014378795739616078,
+        "error_rad": -0.0014378795739616078,
+        "trajectory_time_s": 104.52,
+        "trajectory_point": 10452,
+        "command_rad": 0.0,
+        "actual_rad": -0.0014378795739616078,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 107.37,
+        "trajectory_point": 10737,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 110.23,
+        "trajectory_point": 11023,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.0,
+        "error_rad": 0.0,
+        "trajectory_time_s": 117.63,
+        "trajectory_point": 11763,
+        "command_rad": 0.0,
+        "actual_rad": 0.0,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx21_arm_l_joint1": {
+      "P01->P02": {
+        "abs_error_rad": 0.02226829105254119,
+        "error_rad": 0.02226829105254119,
+        "trajectory_time_s": 8.22,
+        "trajectory_point": 822,
+        "command_rad": 0.29355583281714437,
+        "actual_rad": 0.31582412386968556,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.0018637890649653155,
+        "error_rad": -0.0018637890649653155,
+        "trajectory_time_s": 16.58,
+        "trajectory_point": 1658,
+        "command_rad": -1.0046834210554743,
+        "actual_rad": -1.0065472101204396,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.005261025178320278,
+        "error_rad": -0.005261025178320278,
+        "trajectory_time_s": 34.03,
+        "trajectory_point": 3403,
+        "command_rad": -1.0797436596699101,
+        "actual_rad": -1.0850046848482304,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.007603407691865183,
+        "error_rad": -0.007603407691865183,
+        "trajectory_time_s": 30.12,
+        "trajectory_point": 3012,
+        "command_rad": -1.1405605392525755,
+        "actual_rad": -1.1481639469444407,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.010720271373770629,
+        "error_rad": -0.010720271373770629,
+        "trajectory_time_s": 42.53,
+        "trajectory_point": 4253,
+        "command_rad": -1.128354090388391,
+        "actual_rad": -1.1390743617621617,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.02244325762060162,
+        "error_rad": -0.02244325762060162,
+        "trajectory_time_s": 61.62,
+        "trajectory_point": 6162,
+        "command_rad": 1.00004117432258,
+        "actual_rad": 0.9775979167019785,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0041964679581607545,
+        "error_rad": -0.0041964679581607545,
+        "trajectory_time_s": 67.1,
+        "trajectory_point": 6710,
+        "command_rad": 1.3422620432787182,
+        "actual_rad": 1.3380655753205575,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.011118251578717597,
+        "error_rad": -0.011118251578717597,
+        "trajectory_time_s": 72.26,
+        "trajectory_point": 7226,
+        "command_rad": 1.4169258565992935,
+        "actual_rad": 1.405807605020576,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.006417510275598337,
+        "error_rad": 0.006417510275598337,
+        "trajectory_time_s": 80.63,
+        "trajectory_point": 8063,
+        "command_rad": 1.4065662985525755,
+        "actual_rad": 1.4129838088281739,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.0029154269772533326,
+        "error_rad": -0.0029154269772533326,
+        "trajectory_time_s": 85.14,
+        "trajectory_point": 8514,
+        "command_rad": 1.342126943870115,
+        "actual_rad": 1.3392115168928618,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.002750754306153347,
+        "error_rad": -0.002750754306153347,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": 1.3422617270188377,
+        "actual_rad": 1.3395109727126844,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.003209806002390625,
+        "error_rad": -0.003209806002390625,
+        "trajectory_time_s": 95.14,
+        "trajectory_point": 9514,
+        "command_rad": 1.2938118585852834,
+        "actual_rad": 1.2906020525828927,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.0049736911733657685,
+        "error_rad": -0.0049736911733657685,
+        "trajectory_time_s": 99.76,
+        "trajectory_point": 9976,
+        "command_rad": 1.2837794714448343,
+        "actual_rad": 1.2788057802714685,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.005854976399549017,
+        "error_rad": -0.005854976399549017,
+        "trajectory_time_s": 102.32,
+        "trajectory_point": 10232,
+        "command_rad": 1.3106819044709364,
+        "actual_rad": 1.3048269280713873,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.003940969641552439,
+        "error_rad": 0.003940969641552439,
+        "trajectory_time_s": 105.79,
+        "trajectory_point": 10579,
+        "command_rad": 1.3038852104494822,
+        "actual_rad": 1.3078261800910347,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.007454652043034304,
+        "error_rad": -0.007454652043034304,
+        "trajectory_time_s": 109.06,
+        "trajectory_point": 10906,
+        "command_rad": 1.3160541641803576,
+        "actual_rad": 1.3085995121373233,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.005853712808447931,
+        "error_rad": 0.005853712808447931,
+        "trajectory_time_s": 114.04,
+        "trajectory_point": 11404,
+        "command_rad": 1.1996234914548292,
+        "actual_rad": 1.205477204263277,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.021105873104625687,
+        "error_rad": 0.021105873104625687,
+        "trajectory_time_s": 124.21,
+        "trajectory_point": 12421,
+        "command_rad": 0.028359264863585754,
+        "actual_rad": 0.04946513796821144,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx22_arm_l_joint2": {
+      "P01->P02": {
+        "abs_error_rad": 0.010573838364798416,
+        "error_rad": -0.010573838364798416,
+        "trajectory_time_s": 7.91,
+        "trajectory_point": 791,
+        "command_rad": -1.0917566401661878,
+        "actual_rad": -1.1023304785309862,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.008585582937164216,
+        "error_rad": -0.008585582937164216,
+        "trajectory_time_s": 18.16,
+        "trajectory_point": 1816,
+        "command_rad": -0.40837411398861156,
+        "actual_rad": -0.4169596969257758,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.011350617665634555,
+        "error_rad": 0.011350617665634555,
+        "trajectory_time_s": 36.95,
+        "trajectory_point": 3695,
+        "command_rad": -0.41560234237031113,
+        "actual_rad": -0.4042517247046766,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.006936799913399794,
+        "error_rad": -0.006936799913399794,
+        "trajectory_time_s": 29.57,
+        "trajectory_point": 2957,
+        "command_rad": -0.5448034824104687,
+        "actual_rad": -0.5517402823238685,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.004393925894156436,
+        "error_rad": -0.004393925894156436,
+        "trajectory_time_s": 42.64,
+        "trajectory_point": 4264,
+        "command_rad": -0.6040041765147663,
+        "actual_rad": -0.6083981024089228,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.046791494272031775,
+        "error_rad": 0.046791494272031775,
+        "trajectory_time_s": 58.78,
+        "trajectory_point": 5878,
+        "command_rad": -1.179485704365934,
+        "actual_rad": -1.1326942100939021,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0018353837673543705,
+        "error_rad": 0.0018353837673543705,
+        "trajectory_time_s": 67.1,
+        "trajectory_point": 6710,
+        "command_rad": -1.4743816891920185,
+        "actual_rad": -1.4725463054246641,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.0060429672892223785,
+        "error_rad": 0.0060429672892223785,
+        "trajectory_time_s": 72.26,
+        "trajectory_point": 7226,
+        "command_rad": -1.517389299398928,
+        "actual_rad": -1.5113463321097056,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.005535926144327741,
+        "error_rad": -0.005535926144327741,
+        "trajectory_time_s": 75.02,
+        "trajectory_point": 7502,
+        "command_rad": -1.5112128945527126,
+        "actual_rad": -1.5167488206970403,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.000993941069346027,
+        "error_rad": -0.000993941069346027,
+        "trajectory_time_s": 82.1,
+        "trajectory_point": 8210,
+        "command_rad": -1.474377345771133,
+        "actual_rad": -1.4753712868404791,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.0005956649802305591,
+        "error_rad": -0.0005956649802305591,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": -1.4743816904007554,
+        "actual_rad": -1.474977355380986,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.0024152067067988447,
+        "error_rad": -0.0024152067067988447,
+        "trajectory_time_s": 90.63,
+        "trajectory_point": 9063,
+        "command_rad": -1.4705813061001431,
+        "actual_rad": -1.472996512806942,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.003180591008958844,
+        "error_rad": 0.003180591008958844,
+        "trajectory_time_s": 94.08,
+        "trajectory_point": 9408,
+        "command_rad": -1.4710981893010107,
+        "actual_rad": -1.4679175982920518,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.0010752315256421507,
+        "error_rad": 0.0010752315256421507,
+        "trajectory_time_s": 100.81,
+        "trajectory_point": 10081,
+        "command_rad": -1.4744603328251402,
+        "actual_rad": -1.473385101299498,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.0018763113852182656,
+        "error_rad": -0.0018763113852182656,
+        "trajectory_time_s": 106.0,
+        "trajectory_point": 10600,
+        "command_rad": -1.467547604108896,
+        "actual_rad": -1.4694239154941142,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.0023004813831966064,
+        "error_rad": 0.0023004813831966064,
+        "trajectory_time_s": 108.95,
+        "trajectory_point": 10895,
+        "command_rad": -1.47005449500529,
+        "actual_rad": -1.4677540136220935,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.028420969577035438,
+        "error_rad": -0.028420969577035438,
+        "trajectory_time_s": 113.93,
+        "trajectory_point": 11393,
+        "command_rad": -0.7774917900134023,
+        "actual_rad": -0.8059127595904377,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.009689612827292637,
+        "error_rad": 0.009689612827292637,
+        "trajectory_time_s": 124.94,
+        "trajectory_point": 12494,
+        "command_rad": -0.5301052284879175,
+        "actual_rad": -0.5204156156606249,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx23_arm_l_joint3": {
+      "P01->P02": {
+        "abs_error_rad": 0.006063509753245544,
+        "error_rad": -0.006063509753245544,
+        "trajectory_time_s": 9.6,
+        "trajectory_point": 960,
+        "command_rad": -0.9125913250033303,
+        "actual_rad": -0.9186548347565758,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.005030394762224222,
+        "error_rad": -0.005030394762224222,
+        "trajectory_time_s": 18.16,
+        "trajectory_point": 1816,
+        "command_rad": -0.5011672063786642,
+        "actual_rad": -0.5061976011408884,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.001626246448003632,
+        "error_rad": -0.001626246448003632,
+        "trajectory_time_s": 23.54,
+        "trajectory_point": 2354,
+        "command_rad": -0.4261244160961564,
+        "actual_rad": -0.42775066254416005,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.0019481667775919642,
+        "error_rad": 0.0019481667775919642,
+        "trajectory_time_s": 31.08,
+        "trajectory_point": 3108,
+        "command_rad": -0.4341874009178043,
+        "actual_rad": -0.4322392341402123,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.004506136120695947,
+        "error_rad": 0.004506136120695947,
+        "trajectory_time_s": 43.06,
+        "trajectory_point": 4306,
+        "command_rad": -0.4862043862875639,
+        "actual_rad": -0.48169825016686796,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.05566388153062163,
+        "error_rad": -0.05566388153062163,
+        "trajectory_time_s": 59.52,
+        "trajectory_point": 5952,
+        "command_rad": -1.127244310811557,
+        "actual_rad": -1.1829081923421787,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0014369392120137103,
+        "error_rad": 0.0014369392120137103,
+        "trajectory_time_s": 67.1,
+        "trajectory_point": 6710,
+        "command_rad": -1.3187862038607163,
+        "actual_rad": -1.3173492646487026,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.005429293593893103,
+        "error_rad": 0.005429293593893103,
+        "trajectory_time_s": 72.26,
+        "trajectory_point": 7226,
+        "command_rad": -1.3690053089700278,
+        "actual_rad": -1.3635760153761347,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.004394565383054161,
+        "error_rad": -0.004394565383054161,
+        "trajectory_time_s": 80.63,
+        "trajectory_point": 8063,
+        "command_rad": -1.3622113017336526,
+        "actual_rad": -1.3666058671167067,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.0010661693805293915,
+        "error_rad": 0.0010661693805293915,
+        "trajectory_time_s": 85.36,
+        "trajectory_point": 8536,
+        "command_rad": -1.3187728036159097,
+        "actual_rad": -1.3177066342353803,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.0010115767075755677,
+        "error_rad": 0.0010115767075755677,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": -1.3187861614981695,
+        "actual_rad": -1.317774584790594,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.003927221458449814,
+        "error_rad": 0.003927221458449814,
+        "trajectory_time_s": 96.61,
+        "trajectory_point": 9661,
+        "command_rad": -1.333294386684493,
+        "actual_rad": -1.3293671652260433,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.007537084349445777,
+        "error_rad": -0.007537084349445777,
+        "trajectory_time_s": 94.29,
+        "trajectory_point": 9429,
+        "command_rad": -1.3152119125148634,
+        "actual_rad": -1.3227489968643091,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.0021610644898319986,
+        "error_rad": 0.0021610644898319986,
+        "trajectory_time_s": 102.84,
+        "trajectory_point": 10284,
+        "command_rad": -1.31438767220274,
+        "actual_rad": -1.312226607712908,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.0033632189001848722,
+        "error_rad": 0.0033632189001848722,
+        "trajectory_time_s": 106.1,
+        "trajectory_point": 10610,
+        "command_rad": -1.3401011618120187,
+        "actual_rad": -1.3367379429118338,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.0017924749158315656,
+        "error_rad": -0.0017924749158315656,
+        "trajectory_time_s": 108.73,
+        "trajectory_point": 10873,
+        "command_rad": -1.3358054559752106,
+        "actual_rad": -1.3375979308910422,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.025902760282030757,
+        "error_rad": 0.025902760282030757,
+        "trajectory_time_s": 113.83,
+        "trajectory_point": 11383,
+        "command_rad": -1.9668305550141256,
+        "actual_rad": -1.9409277947320949,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.02440733824690522,
+        "error_rad": -0.02440733824690522,
+        "trajectory_time_s": 124.53,
+        "trajectory_point": 12453,
+        "command_rad": -1.3859053566263841,
+        "actual_rad": -1.4103126948732894,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx24_arm_l_joint4": {
+      "P01->P02": {
+        "abs_error_rad": 0.009529919062404302,
+        "error_rad": -0.009529919062404302,
+        "trajectory_time_s": 9.6,
+        "trajectory_point": 960,
+        "command_rad": -1.067405367709178,
+        "actual_rad": -1.0769352867715822,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.020181306332899718,
+        "error_rad": -0.020181306332899718,
+        "trajectory_time_s": 18.05,
+        "trajectory_point": 1805,
+        "command_rad": -0.5996135642633731,
+        "actual_rad": -0.6197948705962728,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.01812885579684509,
+        "error_rad": 0.01812885579684509,
+        "trajectory_time_s": 37.06,
+        "trajectory_point": 3706,
+        "command_rad": -0.7798906522557076,
+        "actual_rad": -0.7617617964588626,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.02452043834794726,
+        "error_rad": -0.02452043834794726,
+        "trajectory_time_s": 30.23,
+        "trajectory_point": 3023,
+        "command_rad": -0.9636659105715148,
+        "actual_rad": -0.9881863489194621,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.02288120231426949,
+        "error_rad": -0.02288120231426949,
+        "trajectory_time_s": 42.85,
+        "trajectory_point": 4285,
+        "command_rad": -1.1603454108836446,
+        "actual_rad": -1.1832266131979141,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.030948133111475817,
+        "error_rad": 0.030948133111475817,
+        "trajectory_time_s": 58.89,
+        "trajectory_point": 5889,
+        "command_rad": -1.707784956505435,
+        "actual_rad": -1.6768368233939592,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.000632261184705385,
+        "error_rad": -0.000632261184705385,
+        "trajectory_time_s": 70.67,
+        "trajectory_point": 7067,
+        "command_rad": -2.1131255536509927,
+        "actual_rad": -2.113757814835698,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.0045626080016951676,
+        "error_rad": -0.0045626080016951676,
+        "trajectory_time_s": 71.94,
+        "trajectory_point": 7194,
+        "command_rad": -2.0957503445971817,
+        "actual_rad": -2.100312952598877,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.0023624144686751336,
+        "error_rad": 0.0023624144686751336,
+        "trajectory_time_s": 74.6,
+        "trajectory_point": 7460,
+        "command_rad": -2.0757570002963854,
+        "actual_rad": -2.0733945858277103,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.0020175962634358946,
+        "error_rad": -0.0020175962634358946,
+        "trajectory_time_s": 84.61,
+        "trajectory_point": 8461,
+        "command_rad": -2.110535204758029,
+        "actual_rad": -2.1125528010214647,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.0018419260220832179,
+        "error_rad": -0.0018419260220832179,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": -2.110006681943943,
+        "actual_rad": -2.111848607966026,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.021018470858123806,
+        "error_rad": -0.021018470858123806,
+        "trajectory_time_s": 96.5,
+        "trajectory_point": 9650,
+        "command_rad": -1.9388434404864419,
+        "actual_rad": -1.9598619113445657,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.0187552183763926,
+        "error_rad": 0.0187552183763926,
+        "trajectory_time_s": 99.44,
+        "trajectory_point": 9944,
+        "command_rad": -1.9551936026166916,
+        "actual_rad": -1.936438384240299,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.003383234622969855,
+        "error_rad": -0.003383234622969855,
+        "trajectory_time_s": 102.32,
+        "trajectory_point": 10232,
+        "command_rad": -2.125906615059067,
+        "actual_rad": -2.1292898496820367,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.019646852644514157,
+        "error_rad": -0.019646852644514157,
+        "trajectory_time_s": 105.89,
+        "trajectory_point": 10589,
+        "command_rad": -1.9237250049147787,
+        "actual_rad": -1.9433718575592929,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.01747205518685524,
+        "error_rad": 0.01747205518685524,
+        "trajectory_time_s": 108.73,
+        "trajectory_point": 10873,
+        "command_rad": -1.918582861882148,
+        "actual_rad": -1.9011108066952929,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.0165503407995653,
+        "error_rad": -0.0165503407995653,
+        "trajectory_time_s": 113.83,
+        "trajectory_point": 11383,
+        "command_rad": -1.7312232669696823,
+        "actual_rad": -1.7477736077692476,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.0069489355257374985,
+        "error_rad": -0.0069489355257374985,
+        "trajectory_time_s": 127.06,
+        "trajectory_point": 12706,
+        "command_rad": -1.1564296440684232,
+        "actual_rad": -1.1633785795941607,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx25_arm_l_joint5": {
+      "P01->P02": {
+        "abs_error_rad": 0.001494290778067068,
+        "error_rad": 0.001494290778067068,
+        "trajectory_time_s": 8.44,
+        "trajectory_point": 844,
+        "command_rad": -0.021998221010890683,
+        "actual_rad": -0.020503930232823615,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.0011745705296879183,
+        "error_rad": -0.0011745705296879183,
+        "trajectory_time_s": 18.16,
+        "trajectory_point": 1816,
+        "command_rad": -0.03838763288562614,
+        "actual_rad": -0.03956220341531406,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.003959771107531762,
+        "error_rad": 0.003959771107531762,
+        "trajectory_time_s": 37.06,
+        "trajectory_point": 3706,
+        "command_rad": -0.10374665946648137,
+        "actual_rad": -0.09978688835894961,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.004363896363921788,
+        "error_rad": -0.004363896363921788,
+        "trajectory_time_s": 30.12,
+        "trajectory_point": 3012,
+        "command_rad": -0.1390520421319746,
+        "actual_rad": -0.1434159384958964,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.0058117990541317055,
+        "error_rad": -0.0058117990541317055,
+        "trajectory_time_s": 42.85,
+        "trajectory_point": 4285,
+        "command_rad": -0.1372436539566116,
+        "actual_rad": -0.1430554530107433,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.011850253093070695,
+        "error_rad": -0.011850253093070695,
+        "trajectory_time_s": 61.62,
+        "trajectory_point": 6162,
+        "command_rad": -0.025714419715018533,
+        "actual_rad": -0.03756467280808923,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0007474557941628893,
+        "error_rad": -0.0007474557941628893,
+        "trajectory_time_s": 67.1,
+        "trajectory_point": 6710,
+        "command_rad": -0.02289921757784143,
+        "actual_rad": -0.02364667337200432,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.0015516947101573628,
+        "error_rad": 0.0015516947101573628,
+        "trajectory_time_s": 72.37,
+        "trajectory_point": 7237,
+        "command_rad": -0.034518140264310326,
+        "actual_rad": -0.032966445554152964,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.001930183792324222,
+        "error_rad": -0.001930183792324222,
+        "trajectory_time_s": 74.91,
+        "trajectory_point": 7491,
+        "command_rad": -0.03306734819878858,
+        "actual_rad": -0.0349975319911128,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.0008675387011309807,
+        "error_rad": -0.0008675387011309807,
+        "trajectory_time_s": 82.1,
+        "trajectory_point": 8210,
+        "command_rad": -0.022904130136636208,
+        "actual_rad": -0.023771668837767188,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.0006186229150501946,
+        "error_rad": -0.0006186229150501946,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": -0.022899220039221544,
+        "actual_rad": -0.02351784295427174,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.0032162480962623086,
+        "error_rad": -0.0032162480962623086,
+        "trajectory_time_s": 91.37,
+        "trajectory_point": 9137,
+        "command_rad": 0.010077216854578946,
+        "actual_rad": 0.006860968758316637,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.002246949040320444,
+        "error_rad": 0.002246949040320444,
+        "trajectory_time_s": 99.13,
+        "trajectory_point": 9913,
+        "command_rad": 0.0040628652145988445,
+        "actual_rad": 0.006309814254919288,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.0003870811754011355,
+        "error_rad": 0.0003870811754011355,
+        "trajectory_time_s": 100.81,
+        "trajectory_point": 10081,
+        "command_rad": -0.023133379730266017,
+        "actual_rad": -0.02274629855486488,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.0031562120047004764,
+        "error_rad": -0.0031562120047004764,
+        "trajectory_time_s": 106.0,
+        "trajectory_point": 10600,
+        "command_rad": 0.0005198023677710842,
+        "actual_rad": -0.002636409636929392,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.0024166452128346547,
+        "error_rad": 0.0024166452128346547,
+        "trajectory_time_s": 108.95,
+        "trajectory_point": 10895,
+        "command_rad": -0.008070802523181885,
+        "actual_rad": -0.0056541573103472305,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.013435037034676411,
+        "error_rad": 0.013435037034676411,
+        "trajectory_time_s": 113.83,
+        "trajectory_point": 11383,
+        "command_rad": -0.36511691057232715,
+        "actual_rad": -0.35168187353765074,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.008831781544317296,
+        "error_rad": 0.008831781544317296,
+        "trajectory_time_s": 124.53,
+        "trajectory_point": 12453,
+        "command_rad": -1.1658660323158312,
+        "actual_rad": -1.157034250771514,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx26_arm_l_joint6": {
+      "P01->P02": {
+        "abs_error_rad": 0.00321303224553271,
+        "error_rad": -0.00321303224553271,
+        "trajectory_time_s": 16.48,
+        "trajectory_point": 1648,
+        "command_rad": -0.44209799521019727,
+        "actual_rad": -0.44531102745573,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.008724744477191848,
+        "error_rad": -0.008724744477191848,
+        "trajectory_time_s": 18.26,
+        "trajectory_point": 1826,
+        "command_rad": -0.42995601054964966,
+        "actual_rad": -0.4386807550268415,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.006761000832798236,
+        "error_rad": -0.006761000832798236,
+        "trajectory_time_s": 19.84,
+        "trajectory_point": 1984,
+        "command_rad": -0.42053521990295073,
+        "actual_rad": -0.42729622073574897,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.012944444549348844,
+        "error_rad": -0.012944444549348844,
+        "trajectory_time_s": 29.36,
+        "trajectory_point": 2936,
+        "command_rad": -0.5452609775710664,
+        "actual_rad": -0.5582054221204152,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.014123134511182633,
+        "error_rad": -0.014123134511182633,
+        "trajectory_time_s": 42.53,
+        "trajectory_point": 4253,
+        "command_rad": -0.5374041981229718,
+        "actual_rad": -0.5515273326341544,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.017488942668365037,
+        "error_rad": -0.017488942668365037,
+        "trajectory_time_s": 61.93,
+        "trajectory_point": 6193,
+        "command_rad": -0.2796940689009314,
+        "actual_rad": -0.29718301156929644,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.006738537345909235,
+        "error_rad": -0.006738537345909235,
+        "trajectory_time_s": 67.1,
+        "trajectory_point": 6710,
+        "command_rad": -0.25618181490347086,
+        "actual_rad": -0.2629203522493801,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.008031083561970798,
+        "error_rad": 0.008031083561970798,
+        "trajectory_time_s": 77.89,
+        "trajectory_point": 7789,
+        "command_rad": -0.367352181423292,
+        "actual_rad": -0.3593210978613212,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.01539531127195759,
+        "error_rad": -0.01539531127195759,
+        "trajectory_time_s": 80.63,
+        "trajectory_point": 8063,
+        "command_rad": -0.35228010961313677,
+        "actual_rad": -0.36767542088509436,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.007139720624017021,
+        "error_rad": -0.007139720624017021,
+        "trajectory_time_s": 84.61,
+        "trajectory_point": 8461,
+        "command_rad": -0.25701165120764136,
+        "actual_rad": -0.2641513718316584,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.006622552263128523,
+        "error_rad": -0.006622552263128523,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": -0.2561820323736658,
+        "actual_rad": -0.26280458463679435,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.003854004916656939,
+        "error_rad": -0.003854004916656939,
+        "trajectory_time_s": 95.14,
+        "trajectory_point": 9514,
+        "command_rad": -0.3008820643992405,
+        "actual_rad": -0.3047360693158974,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.004081758052611184,
+        "error_rad": -0.004081758052611184,
+        "trajectory_time_s": 100.28,
+        "trajectory_point": 10028,
+        "command_rad": -0.3010396040939935,
+        "actual_rad": -0.3051213621466047,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.009279986434172105,
+        "error_rad": -0.009279986434172105,
+        "trajectory_time_s": 102.74,
+        "trajectory_point": 10274,
+        "command_rad": -0.27608538095595225,
+        "actual_rad": -0.28536536739012436,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.006864661130352279,
+        "error_rad": -0.006864661130352279,
+        "trajectory_time_s": 104.52,
+        "trajectory_point": 10452,
+        "command_rad": -0.2561815254805341,
+        "actual_rad": -0.26304618661088636,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.008883720390976402,
+        "error_rad": -0.008883720390976402,
+        "trajectory_time_s": 109.17,
+        "trajectory_point": 10917,
+        "command_rad": -0.2674582446989088,
+        "actual_rad": -0.2763419650898852,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.010834068131481939,
+        "error_rad": -0.010834068131481939,
+        "trajectory_time_s": 114.79,
+        "trajectory_point": 11479,
+        "command_rad": -0.13336731646471156,
+        "actual_rad": -0.1442013845961935,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.008267196034030519,
+        "error_rad": -0.008267196034030519,
+        "trajectory_time_s": 117.63,
+        "trajectory_point": 11763,
+        "command_rad": -0.08563064420642687,
+        "actual_rad": -0.09389784024045739,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx27_arm_l_joint7": {
+      "P01->P02": {
+        "abs_error_rad": 0.0010180999125033174,
+        "error_rad": -0.0010180999125033174,
+        "trajectory_time_s": 8.33,
+        "trajectory_point": 833,
+        "command_rad": -0.0704147115316179,
+        "actual_rad": -0.07143281144412121,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.003700562278942887,
+        "error_rad": 0.003700562278942887,
+        "trajectory_time_s": 17.95,
+        "trajectory_point": 1795,
+        "command_rad": -0.1812285183876953,
+        "actual_rad": -0.1775279561087524,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.0019421855863083204,
+        "error_rad": -0.0019421855863083204,
+        "trajectory_time_s": 34.03,
+        "trajectory_point": 3403,
+        "command_rad": -0.24784645222302734,
+        "actual_rad": -0.24978863780933566,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.002644997701188756,
+        "error_rad": -0.002644997701188756,
+        "trajectory_time_s": 32.03,
+        "trajectory_point": 3203,
+        "command_rad": -0.24916909395940123,
+        "actual_rad": -0.25181409166059,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.005380008194380975,
+        "error_rad": -0.005380008194380975,
+        "trajectory_time_s": 43.17,
+        "trajectory_point": 4317,
+        "command_rad": -0.19056554443342152,
+        "actual_rad": -0.1959455526278025,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.017735143532869188,
+        "error_rad": 0.017735143532869188,
+        "trajectory_time_s": 61.51,
+        "trajectory_point": 6151,
+        "command_rad": 0.1005534706039661,
+        "actual_rad": 0.1182886141368353,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0013634316707049898,
+        "error_rad": -0.0013634316707049898,
+        "trajectory_time_s": 67.1,
+        "trajectory_point": 6710,
+        "command_rad": 0.14157550748040337,
+        "actual_rad": 0.14021207580969838,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.007383182663363866,
+        "error_rad": 0.007383182663363866,
+        "trajectory_time_s": 72.16,
+        "trajectory_point": 7216,
+        "command_rad": 0.06356642483257338,
+        "actual_rad": 0.07094960749593725,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.008901519663887983,
+        "error_rad": -0.008901519663887983,
+        "trajectory_time_s": 80.74,
+        "trajectory_point": 8074,
+        "command_rad": 0.07619162424272555,
+        "actual_rad": 0.06729010457883756,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.001204682951226721,
+        "error_rad": -0.001204682951226721,
+        "trajectory_time_s": 82.1,
+        "trajectory_point": 8210,
+        "command_rad": 0.14136223053760574,
+        "actual_rad": 0.14015754758637902,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.0011292566694940387,
+        "error_rad": -0.0011292566694940387,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": 0.1415755042338431,
+        "actual_rad": 0.14044624756434906,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.003718094494879587,
+        "error_rad": -0.003718094494879587,
+        "trajectory_time_s": 96.5,
+        "trajectory_point": 9650,
+        "command_rad": 0.16062443528223777,
+        "actual_rad": 0.15690634078735818,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.004586126757625403,
+        "error_rad": 0.004586126757625403,
+        "trajectory_time_s": 99.65,
+        "trajectory_point": 9965,
+        "command_rad": 0.15315755182387006,
+        "actual_rad": 0.15774367858149546,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.0008773614430280796,
+        "error_rad": -0.0008773614430280796,
+        "trajectory_time_s": 103.05,
+        "trajectory_point": 10305,
+        "command_rad": 0.14115271396022674,
+        "actual_rad": 0.14027535251719866,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.003475436272127902,
+        "error_rad": -0.003475436272127902,
+        "trajectory_time_s": 105.89,
+        "trajectory_point": 10589,
+        "command_rad": 0.16159350203966671,
+        "actual_rad": 0.1581180657675388,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.0026217704930012464,
+        "error_rad": 0.0026217704930012464,
+        "trajectory_time_s": 108.95,
+        "trajectory_point": 10895,
+        "command_rad": 0.1561716063479544,
+        "actual_rad": 0.15879337684095565,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.009324528179516761,
+        "error_rad": 0.009324528179516761,
+        "trajectory_time_s": 113.83,
+        "trajectory_point": 11383,
+        "command_rad": -0.1347716793790687,
+        "actual_rad": -0.12544715119955194,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.006692881211264212,
+        "error_rad": 0.006692881211264212,
+        "trajectory_time_s": 123.48,
+        "trajectory_point": 12348,
+        "command_rad": -0.7207442798994117,
+        "actual_rad": -0.7140513986881475,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx61_arm_r_joint1": {
+      "P01->P02": {
+        "abs_error_rad": 0.025211563018311345,
+        "error_rad": -0.025211563018311345,
+        "trajectory_time_s": 8.22,
+        "trajectory_point": 822,
+        "command_rad": -0.08620597566387045,
+        "actual_rad": -0.1114175386821818,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.009364524111008299,
+        "error_rad": 0.009364524111008299,
+        "trajectory_time_s": 18.26,
+        "trajectory_point": 1826,
+        "command_rad": 1.3856815465501802,
+        "actual_rad": 1.3950460706611885,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.005966287017594496,
+        "error_rad": 0.005966287017594496,
+        "trajectory_time_s": 19.84,
+        "trajectory_point": 1984,
+        "command_rad": 1.3560581007994814,
+        "actual_rad": 1.362024387817076,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.01029561018985814,
+        "error_rad": 0.01029561018985814,
+        "trajectory_time_s": 30.23,
+        "trajectory_point": 3023,
+        "command_rad": 1.4943171354854206,
+        "actual_rad": 1.5046127456752787,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.010982343775849168,
+        "error_rad": 0.010982343775849168,
+        "trajectory_time_s": 42.85,
+        "trajectory_point": 4285,
+        "command_rad": 1.5285093899325204,
+        "actual_rad": 1.5394917337083696,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.025286312873496503,
+        "error_rad": 0.025286312873496503,
+        "trajectory_time_s": 57.3,
+        "trajectory_point": 5730,
+        "command_rad": -0.17957307187306326,
+        "actual_rad": -0.15428675899956676,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.002851615118306894,
+        "error_rad": 0.002851615118306894,
+        "trajectory_time_s": 67.1,
+        "trajectory_point": 6710,
+        "command_rad": -1.2518731011010336,
+        "actual_rad": -1.2490214859827267,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.0068119367349090965,
+        "error_rad": 0.0068119367349090965,
+        "trajectory_time_s": 77.78,
+        "trajectory_point": 7778,
+        "command_rad": -1.2882814107286749,
+        "actual_rad": -1.2814694739937658,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.0036762414345707928,
+        "error_rad": -0.0036762414345707928,
+        "trajectory_time_s": 74.91,
+        "trajectory_point": 7491,
+        "command_rad": -1.2930839550502098,
+        "actual_rad": -1.2967601964847806,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.0024612617533694703,
+        "error_rad": 0.0024612617533694703,
+        "trajectory_time_s": 84.71,
+        "trajectory_point": 8471,
+        "command_rad": -1.2514890394541716,
+        "actual_rad": -1.249027777700802,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.0022490323114292554,
+        "error_rad": 0.0022490323114292554,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": -1.2518728254641909,
+        "actual_rad": -1.2496237931527616,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.0030064225707844283,
+        "error_rad": 0.0030064225707844283,
+        "trajectory_time_s": 95.14,
+        "trajectory_point": 9514,
+        "command_rad": -1.2133332931133662,
+        "actual_rad": -1.2103268705425818,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.004876684249455421,
+        "error_rad": 0.004876684249455421,
+        "trajectory_time_s": 93.87,
+        "trajectory_point": 9387,
+        "command_rad": -1.1953269188381763,
+        "actual_rad": -1.190450234588721,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.004520217150789652,
+        "error_rad": 0.004520217150789652,
+        "trajectory_time_s": 102.74,
+        "trajectory_point": 10274,
+        "command_rad": -1.234712538370654,
+        "actual_rad": -1.2301923212198644,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.003641519576006891,
+        "error_rad": -0.003641519576006891,
+        "trajectory_time_s": 106.2,
+        "trajectory_point": 10620,
+        "command_rad": -1.1940080883217956,
+        "actual_rad": -1.1976496078978025,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.006487080541345058,
+        "error_rad": 0.006487080541345058,
+        "trajectory_time_s": 108.73,
+        "trajectory_point": 10873,
+        "command_rad": -1.2099187773503595,
+        "actual_rad": -1.2034316968090144,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.021106889812552376,
+        "error_rad": -0.021106889812552376,
+        "trajectory_time_s": 113.83,
+        "trajectory_point": 11383,
+        "command_rad": -0.6820042397885983,
+        "actual_rad": -0.7031111296011506,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.019536675001248893,
+        "error_rad": 0.019536675001248893,
+        "trajectory_time_s": 124.53,
+        "trajectory_point": 12453,
+        "command_rad": -0.7458231483957303,
+        "actual_rad": -0.7262864733944814,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx62_arm_r_joint2": {
+      "P01->P02": {
+        "abs_error_rad": 0.009290797202343493,
+        "error_rad": -0.009290797202343493,
+        "trajectory_time_s": 9.6,
+        "trajectory_point": 960,
+        "command_rad": -0.9664182558517395,
+        "actual_rad": -0.975709053054083,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.007825045081316095,
+        "error_rad": 0.007825045081316095,
+        "trajectory_time_s": 17.74,
+        "trajectory_point": 1774,
+        "command_rad": -0.6831455061410014,
+        "actual_rad": -0.6753204610596854,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.004960459839890574,
+        "error_rad": -0.004960459839890574,
+        "trajectory_time_s": 22.39,
+        "trajectory_point": 2239,
+        "command_rad": -0.7355457458132304,
+        "actual_rad": -0.740506205653121,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.008331672397734136,
+        "error_rad": 0.008331672397734136,
+        "trajectory_time_s": 29.47,
+        "trajectory_point": 2947,
+        "command_rad": -0.6320102108379614,
+        "actual_rad": -0.6236785384402272,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.007383063362171316,
+        "error_rad": 0.007383063362171316,
+        "trajectory_time_s": 42.02,
+        "trajectory_point": 4202,
+        "command_rad": -0.5849315238225365,
+        "actual_rad": -0.5775484604603652,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.05582583189940893,
+        "error_rad": 0.05582583189940893,
+        "trajectory_time_s": 59.09,
+        "trajectory_point": 5909,
+        "command_rad": -1.1646988483461225,
+        "actual_rad": -1.1088730164467135,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0027264032122358284,
+        "error_rad": 0.0027264032122358284,
+        "trajectory_time_s": 67.1,
+        "trajectory_point": 6710,
+        "command_rad": -1.3728465344270435,
+        "actual_rad": -1.3701201312148077,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.010777914165846392,
+        "error_rad": 0.010777914165846392,
+        "trajectory_time_s": 77.89,
+        "trajectory_point": 7789,
+        "command_rad": -1.4652007758717622,
+        "actual_rad": -1.4544228617059158,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.008201852001834542,
+        "error_rad": -0.008201852001834542,
+        "trajectory_time_s": 80.74,
+        "trajectory_point": 8074,
+        "command_rad": -1.4401229367295316,
+        "actual_rad": -1.4483247887313662,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.00048469519566829433,
+        "error_rad": -0.00048469519566829433,
+        "trajectory_time_s": 82.1,
+        "trajectory_point": 8210,
+        "command_rad": -1.3727217734064323,
+        "actual_rad": -1.3732064686021006,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.00022330879022036676,
+        "error_rad": -0.00022330879022036676,
+        "trajectory_time_s": 88.31,
+        "trajectory_point": 8831,
+        "command_rad": -1.3719367372405609,
+        "actual_rad": -1.3721600460307812,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.002720056815644245,
+        "error_rad": 0.002720056815644245,
+        "trajectory_time_s": 95.14,
+        "trajectory_point": 9514,
+        "command_rad": -1.3717242569546815,
+        "actual_rad": -1.3690042001390372,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.005342211886232295,
+        "error_rad": 0.005342211886232295,
+        "trajectory_time_s": 93.97,
+        "trajectory_point": 9397,
+        "command_rad": -1.362099183317511,
+        "actual_rad": -1.3567569714312786,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.0026676830475773627,
+        "error_rad": 0.0026676830475773627,
+        "trajectory_time_s": 100.81,
+        "trajectory_point": 10081,
+        "command_rad": -1.3717243141705755,
+        "actual_rad": -1.3690566311229981,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.002285378363459545,
+        "error_rad": 0.002285378363459545,
+        "trajectory_time_s": 104.52,
+        "trajectory_point": 10452,
+        "command_rad": -1.3728465290547842,
+        "actual_rad": -1.3705611506913247,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.004419374428231038,
+        "error_rad": 0.004419374428231038,
+        "trajectory_time_s": 108.52,
+        "trajectory_point": 10852,
+        "command_rad": -1.3539745757054469,
+        "actual_rad": -1.3495552012772158,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.023000422259792708,
+        "error_rad": -0.023000422259792708,
+        "trajectory_time_s": 113.93,
+        "trajectory_point": 11393,
+        "command_rad": -0.7806343359132183,
+        "actual_rad": -0.803634758173011,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.014592131597518931,
+        "error_rad": -0.014592131597518931,
+        "trajectory_time_s": 124.21,
+        "trajectory_point": 12421,
+        "command_rad": 0.2599345320852805,
+        "actual_rad": 0.24534240048776157,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx63_arm_r_joint3": {
+      "P01->P02": {
+        "abs_error_rad": 0.007373667663179706,
+        "error_rad": 0.007373667663179706,
+        "trajectory_time_s": 9.6,
+        "trajectory_point": 960,
+        "command_rad": 0.7396174517575818,
+        "actual_rad": 0.7469911194207615,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.006008936574785934,
+        "error_rad": 0.006008936574785934,
+        "trajectory_time_s": 18.16,
+        "trajectory_point": 1816,
+        "command_rad": 0.21554354909279005,
+        "actual_rad": 0.221552485667576,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.00791979857279946,
+        "error_rad": 0.00791979857279946,
+        "trajectory_time_s": 37.06,
+        "trajectory_point": 3706,
+        "command_rad": -0.03796676709775851,
+        "actual_rad": -0.03004696852495905,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.010682258160553904,
+        "error_rad": -0.010682258160553904,
+        "trajectory_time_s": 30.23,
+        "trajectory_point": 3023,
+        "command_rad": -0.11517535274200649,
+        "actual_rad": -0.1258576109025604,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.01821927704091439,
+        "error_rad": -0.01821927704091439,
+        "trajectory_time_s": 42.96,
+        "trajectory_point": 4296,
+        "command_rad": -0.022177387954559653,
+        "actual_rad": -0.04039666499547404,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.06927784551252869,
+        "error_rad": 0.06927784551252869,
+        "trajectory_time_s": 60.46,
+        "trajectory_point": 6046,
+        "command_rad": 1.001242285667216,
+        "actual_rad": 1.0705201311797448,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.002437003568830143,
+        "error_rad": -0.002437003568830143,
+        "trajectory_time_s": 67.1,
+        "trajectory_point": 6710,
+        "command_rad": 1.177949371195166,
+        "actual_rad": 1.175512367626336,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.006562825714588882,
+        "error_rad": -0.006562825714588882,
+        "trajectory_time_s": 71.94,
+        "trajectory_point": 7194,
+        "command_rad": 1.2081980472628742,
+        "actual_rad": 1.2016352215482853,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.004773555168254839,
+        "error_rad": 0.004773555168254839,
+        "trajectory_time_s": 80.63,
+        "trajectory_point": 8063,
+        "command_rad": 1.2216116074968217,
+        "actual_rad": 1.2263851626650766,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.002280359201801696,
+        "error_rad": -0.002280359201801696,
+        "trajectory_time_s": 84.61,
+        "trajectory_point": 8461,
+        "command_rad": 1.1773425993406925,
+        "actual_rad": 1.1750622401388908,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.0020144525450909168,
+        "error_rad": -0.0020144525450909168,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": 1.1779492640993408,
+        "actual_rad": 1.1759348115542498,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.001503889474732123,
+        "error_rad": -0.001503889474732123,
+        "trajectory_time_s": 95.14,
+        "trajectory_point": 9514,
+        "command_rad": 1.1496465644199658,
+        "actual_rad": 1.1481426749452337,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.003916196306638087,
+        "error_rad": -0.003916196306638087,
+        "trajectory_time_s": 99.02,
+        "trajectory_point": 9902,
+        "command_rad": 1.1323878446499704,
+        "actual_rad": 1.1284716483433324,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.0034360518504770177,
+        "error_rad": -0.0034360518504770177,
+        "trajectory_time_s": 102.95,
+        "trajectory_point": 10295,
+        "command_rad": 1.1682280509299754,
+        "actual_rad": 1.1647919990794984,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.0023496018346156333,
+        "error_rad": -0.0023496018346156333,
+        "trajectory_time_s": 104.52,
+        "trajectory_point": 10452,
+        "command_rad": 1.17794957414501,
+        "actual_rad": 1.1755999723103943,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.004956821127679811,
+        "error_rad": -0.004956821127679811,
+        "trajectory_time_s": 108.62,
+        "trajectory_point": 10862,
+        "command_rad": 1.145791515725627,
+        "actual_rad": 1.1408346945979473,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.013587598113538712,
+        "error_rad": -0.013587598113538712,
+        "trajectory_time_s": 113.83,
+        "trajectory_point": 11383,
+        "command_rad": 1.4420362602206023,
+        "actual_rad": 1.4284486621070636,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.010389159823586347,
+        "error_rad": -0.010389159823586347,
+        "trajectory_time_s": 124.53,
+        "trajectory_point": 12453,
+        "command_rad": 2.144269926382367,
+        "actual_rad": 2.1338807665587805,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx64_arm_r_joint4": {
+      "P01->P02": {
+        "abs_error_rad": 0.009759528272844653,
+        "error_rad": -0.009759528272844653,
+        "trajectory_time_s": 9.6,
+        "trajectory_point": 960,
+        "command_rad": -1.0747060462180182,
+        "actual_rad": -1.084465574490863,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.019176365711957688,
+        "error_rad": 0.019176365711957688,
+        "trajectory_time_s": 18.05,
+        "trajectory_point": 1805,
+        "command_rad": -1.0674362784989988,
+        "actual_rad": -1.0482599127870411,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.028337561132471545,
+        "error_rad": -0.028337561132471545,
+        "trajectory_time_s": 37.06,
+        "trajectory_point": 3706,
+        "command_rad": -0.903890367067413,
+        "actual_rad": -0.9322279281998845,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.02070809955324826,
+        "error_rad": 0.02070809955324826,
+        "trajectory_time_s": 30.23,
+        "trajectory_point": 3023,
+        "command_rad": -0.6917060504266532,
+        "actual_rad": -0.670997950873405,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.01650870280019029,
+        "error_rad": 0.01650870280019029,
+        "trajectory_time_s": 42.96,
+        "trajectory_point": 4296,
+        "command_rad": -0.45279129458122086,
+        "actual_rad": -0.43628259178103057,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.03190525447176662,
+        "error_rad": 0.03190525447176662,
+        "trajectory_time_s": 61.62,
+        "trajectory_point": 6162,
+        "command_rad": -1.8574399436464093,
+        "actual_rad": -1.8255346891746427,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0005764405650321436,
+        "error_rad": -0.0005764405650321436,
+        "trajectory_time_s": 67.51,
+        "trajectory_point": 6751,
+        "command_rad": -2.0297428861586075,
+        "actual_rad": -2.0303193267236397,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.009167890563775316,
+        "error_rad": -0.009167890563775316,
+        "trajectory_time_s": 72.05,
+        "trajectory_point": 7205,
+        "command_rad": -1.9656910798273535,
+        "actual_rad": -1.9748589703911288,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.0072618461449218685,
+        "error_rad": 0.0072618461449218685,
+        "trajectory_time_s": 80.74,
+        "trajectory_point": 8074,
+        "command_rad": -1.9667340304955654,
+        "actual_rad": -1.9594721843506435,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.0016900198706957248,
+        "error_rad": -0.0016900198706957248,
+        "trajectory_time_s": 85.25,
+        "trajectory_point": 8525,
+        "command_rad": -2.029747674721112,
+        "actual_rad": -2.0314376945918076,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.0016257061144049345,
+        "error_rad": -0.0016257061144049345,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": -2.029703291557511,
+        "actual_rad": -2.031328997671916,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.01397595835000831,
+        "error_rad": -0.01397595835000831,
+        "trajectory_time_s": 96.5,
+        "trajectory_point": 9650,
+        "command_rad": -1.9230802126841617,
+        "actual_rad": -1.93705617103417,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.011779201537627904,
+        "error_rad": 0.011779201537627904,
+        "trajectory_time_s": 99.13,
+        "trajectory_point": 9913,
+        "command_rad": -1.8806209247260104,
+        "actual_rad": -1.8688417231883825,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.003042135571100335,
+        "error_rad": -0.003042135571100335,
+        "trajectory_time_s": 102.63,
+        "trajectory_point": 10263,
+        "command_rad": -2.037876279343335,
+        "actual_rad": -2.0409184149144353,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.012788052216602841,
+        "error_rad": -0.012788052216602841,
+        "trajectory_time_s": 105.79,
+        "trajectory_point": 10579,
+        "command_rad": -1.9292237156581813,
+        "actual_rad": -1.9420117678747841,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.01136110260941492,
+        "error_rad": 0.01136110260941492,
+        "trajectory_time_s": 108.73,
+        "trajectory_point": 10873,
+        "command_rad": -1.9100371941729355,
+        "actual_rad": -1.8986760915635206,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.015935695418797913,
+        "error_rad": -0.015935695418797913,
+        "trajectory_time_s": 113.83,
+        "trajectory_point": 11383,
+        "command_rad": -1.6777785119093753,
+        "actual_rad": -1.6937142073281732,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.005666168185419096,
+        "error_rad": -0.005666168185419096,
+        "trajectory_time_s": 127.36,
+        "trajectory_point": 12736,
+        "command_rad": -1.261206380057665,
+        "actual_rad": -1.266872548243084,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx65_arm_r_joint5": {
+      "P01->P02": {
+        "abs_error_rad": 0.003992138566783571,
+        "error_rad": 0.003992138566783571,
+        "trajectory_time_s": 9.71,
+        "trajectory_point": 971,
+        "command_rad": -0.20799540465195163,
+        "actual_rad": -0.20400326608516806,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.01907434266976775,
+        "error_rad": -0.01907434266976775,
+        "trajectory_time_s": 18.16,
+        "trajectory_point": 1816,
+        "command_rad": -0.06126574393525974,
+        "actual_rad": -0.08034008660502749,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.0019758990751276295,
+        "error_rad": 0.0019758990751276295,
+        "trajectory_time_s": 34.03,
+        "trajectory_point": 3403,
+        "command_rad": 0.18719173547295234,
+        "actual_rad": 0.18916763454807997,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.002438814426238445,
+        "error_rad": 0.002438814426238445,
+        "trajectory_time_s": 31.71,
+        "trajectory_point": 3171,
+        "command_rad": 0.19309316260008022,
+        "actual_rad": 0.19553197702631867,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.015193266978216526,
+        "error_rad": 0.015193266978216526,
+        "trajectory_time_s": 43.06,
+        "trajectory_point": 4306,
+        "command_rad": -0.06822082565494017,
+        "actual_rad": -0.053027558676723645,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.007549666709249628,
+        "error_rad": 0.007549666709249628,
+        "trajectory_time_s": 60.46,
+        "trajectory_point": 6046,
+        "command_rad": 0.0550040325024929,
+        "actual_rad": 0.06255369921174253,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.00021750943575576942,
+        "error_rad": 0.00021750943575576942,
+        "trajectory_time_s": 70.67,
+        "trajectory_point": 7067,
+        "command_rad": 0.15581590040949625,
+        "actual_rad": 0.15603340984525202,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.0054731083592121504,
+        "error_rad": 0.0054731083592121504,
+        "trajectory_time_s": 77.89,
+        "trajectory_point": 7789,
+        "command_rad": 0.10471369037260587,
+        "actual_rad": 0.11018679873181803,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.0040791218967751175,
+        "error_rad": -0.0040791218967751175,
+        "trajectory_time_s": 80.63,
+        "trajectory_point": 8063,
+        "command_rad": 0.11196123433704404,
+        "actual_rad": 0.10788211244026892,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.0006908061439399871,
+        "error_rad": 0.0006908061439399871,
+        "trajectory_time_s": 84.29,
+        "trajectory_point": 8429,
+        "command_rad": 0.15491956056215295,
+        "actual_rad": 0.15561036670609293,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.0006807755722108011,
+        "error_rad": 0.0006807755722108011,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": 0.1545337521852582,
+        "actual_rad": 0.155214527757469,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.004986134559830602,
+        "error_rad": -0.004986134559830602,
+        "trajectory_time_s": 90.95,
+        "trajectory_point": 9095,
+        "command_rad": 0.2258260382145341,
+        "actual_rad": 0.2208399036547035,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.006662797725653424,
+        "error_rad": 0.006662797725653424,
+        "trajectory_time_s": 93.97,
+        "trajectory_point": 9397,
+        "command_rad": 0.20579869461321718,
+        "actual_rad": 0.2124614923388706,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.0018929963362799007,
+        "error_rad": 0.0018929963362799007,
+        "trajectory_time_s": 102.21,
+        "trajectory_point": 10221,
+        "command_rad": 0.16450065609740383,
+        "actual_rad": 0.16639365243368373,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.005591763670746153,
+        "error_rad": -0.005591763670746153,
+        "trajectory_time_s": 105.89,
+        "trajectory_point": 10589,
+        "command_rad": 0.2147139715819882,
+        "actual_rad": 0.20912220791124206,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.0068121724228727976,
+        "error_rad": 0.0068121724228727976,
+        "trajectory_time_s": 108.73,
+        "trajectory_point": 10873,
+        "command_rad": 0.21637520120629194,
+        "actual_rad": 0.22318737362916474,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.008947968935529849,
+        "error_rad": -0.008947968935529849,
+        "trajectory_time_s": 113.83,
+        "trajectory_point": 11383,
+        "command_rad": 0.39720174209011005,
+        "actual_rad": 0.3882537731545802,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.013872716162828258,
+        "error_rad": -0.013872716162828258,
+        "trajectory_time_s": 125.79,
+        "trajectory_point": 12579,
+        "command_rad": 1.6251368942491369,
+        "actual_rad": 1.6112641780863086,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx66_arm_r_joint6": {
+      "P01->P02": {
+        "abs_error_rad": 0.001193152256623295,
+        "error_rad": -0.001193152256623295,
+        "trajectory_time_s": 16.48,
+        "trajectory_point": 1648,
+        "command_rad": -0.024180447924242905,
+        "actual_rad": -0.0253736001808662,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.0028545262750623718,
+        "error_rad": 0.0028545262750623718,
+        "trajectory_time_s": 18.05,
+        "trajectory_point": 1805,
+        "command_rad": -0.07205180040533837,
+        "actual_rad": -0.069197274130276,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.010658079212893884,
+        "error_rad": -0.010658079212893884,
+        "trajectory_time_s": 22.92,
+        "trajectory_point": 2292,
+        "command_rad": -0.02073483761118576,
+        "actual_rad": -0.031392916824079645,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.004230160113632579,
+        "error_rad": 0.004230160113632579,
+        "trajectory_time_s": 29.9,
+        "trajectory_point": 2990,
+        "command_rad": 0.04740674910507349,
+        "actual_rad": 0.05163690921870607,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.004215136831332664,
+        "error_rad": 0.004215136831332664,
+        "trajectory_time_s": 42.64,
+        "trajectory_point": 4264,
+        "command_rad": 0.08627618747977711,
+        "actual_rad": 0.09049132431110977,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.009016368854325801,
+        "error_rad": 0.009016368854325801,
+        "trajectory_time_s": 56.67,
+        "trajectory_point": 5667,
+        "command_rad": -0.14868915454328313,
+        "actual_rad": -0.13967278568895733,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0004712657503970208,
+        "error_rad": -0.0004712657503970208,
+        "trajectory_time_s": 67.41,
+        "trajectory_point": 6741,
+        "command_rad": -0.24201178855663327,
+        "actual_rad": -0.2424830543070303,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.011365368779528207,
+        "error_rad": 0.011365368779528207,
+        "trajectory_time_s": 77.89,
+        "trajectory_point": 7789,
+        "command_rad": -0.3871790371133521,
+        "actual_rad": -0.3758136683338239,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.01609330872544501,
+        "error_rad": -0.01609330872544501,
+        "trajectory_time_s": 74.91,
+        "trajectory_point": 7491,
+        "command_rad": -0.3838220740000396,
+        "actual_rad": -0.3999153827254846,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.004514406653748443,
+        "error_rad": -0.004514406653748443,
+        "trajectory_time_s": 84.71,
+        "trajectory_point": 8471,
+        "command_rad": -0.24232395466838652,
+        "actual_rad": -0.24683836132213496,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.004135457402043435,
+        "error_rad": -0.004135457402043435,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": -0.2419898425382228,
+        "actual_rad": -0.24612529994026625,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.0016049268958223672,
+        "error_rad": -0.0016049268958223672,
+        "trajectory_time_s": 95.14,
+        "trajectory_point": 9514,
+        "command_rad": -0.2570778034270237,
+        "actual_rad": -0.25868273032284606,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.0018983567414068703,
+        "error_rad": -0.0018983567414068703,
+        "trajectory_time_s": 100.18,
+        "trajectory_point": 10018,
+        "command_rad": -0.2571453384355885,
+        "actual_rad": -0.2590436951769954,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.005078503955045333,
+        "error_rad": -0.005078503955045333,
+        "trajectory_time_s": 102.53,
+        "trajectory_point": 10253,
+        "command_rad": -0.250284715911266,
+        "actual_rad": -0.25536321986631133,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.004305205689395825,
+        "error_rad": -0.004305205689395825,
+        "trajectory_time_s": 104.52,
+        "trajectory_point": 10452,
+        "command_rad": -0.24198967103328123,
+        "actual_rad": -0.24629487672267705,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.005017963142371656,
+        "error_rad": -0.005017963142371656,
+        "trajectory_time_s": 109.28,
+        "trajectory_point": 10928,
+        "command_rad": -0.24468642556587936,
+        "actual_rad": -0.249704388708251,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.009694609309341337,
+        "error_rad": -0.009694609309341337,
+        "trajectory_time_s": 113.93,
+        "trajectory_point": 11393,
+        "command_rad": -0.10150102147500961,
+        "actual_rad": -0.11119563078435095,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.005174907044231614,
+        "error_rad": -0.005174907044231614,
+        "trajectory_time_s": 117.63,
+        "trajectory_point": 11763,
+        "command_rad": 0.0314588289489087,
+        "actual_rad": 0.02628392190467709,
+        "consecutive_exceed_count": 0
+      }
+    },
+    "idx67_arm_r_joint7": {
+      "P01->P02": {
+        "abs_error_rad": 0.0018474238695472597,
+        "error_rad": -0.0018474238695472597,
+        "trajectory_time_s": 4.45,
+        "trajectory_point": 445,
+        "command_rad": 0.013064778223210064,
+        "actual_rad": 0.011217354353662804,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P03": {
+        "abs_error_rad": 0.00481033553113383,
+        "error_rad": -0.00481033553113383,
+        "trajectory_time_s": 17.95,
+        "trajectory_point": 1795,
+        "command_rad": 0.14335360802276131,
+        "actual_rad": 0.13854327249162748,
+        "consecutive_exceed_count": 0
+      },
+      "P03->P04": {
+        "abs_error_rad": 0.0013853385587292988,
+        "error_rad": 0.0013853385587292988,
+        "trajectory_time_s": 38.34,
+        "trajectory_point": 3834,
+        "command_rad": 0.20270013930928948,
+        "actual_rad": 0.20408547786801878,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P03": {
+        "abs_error_rad": 0.0007658828267357032,
+        "error_rad": 0.0007658828267357032,
+        "trajectory_time_s": 26.93,
+        "trajectory_point": 2693,
+        "command_rad": 0.20130888178666237,
+        "actual_rad": 0.20207476461339807,
+        "consecutive_exceed_count": 0
+      },
+      "P04->P02": {
+        "abs_error_rad": 0.004109342704347957,
+        "error_rad": 0.004109342704347957,
+        "trajectory_time_s": 42.75,
+        "trajectory_point": 4275,
+        "command_rad": 0.1618957811579041,
+        "actual_rad": 0.16600512386225205,
+        "consecutive_exceed_count": 0
+      },
+      "P02->P05": {
+        "abs_error_rad": 0.02591579652945658,
+        "error_rad": -0.02591579652945658,
+        "trajectory_time_s": 60.46,
+        "trajectory_point": 6046,
+        "command_rad": -0.13768433307878855,
+        "actual_rad": -0.16360012960824513,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P06": {
+        "abs_error_rad": 0.0008939009524351338,
+        "error_rad": 0.0008939009524351338,
+        "trajectory_time_s": 67.1,
+        "trajectory_point": 6710,
+        "command_rad": -0.19783162756015213,
+        "actual_rad": -0.196937726607717,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P07": {
+        "abs_error_rad": 0.011540573558524211,
+        "error_rad": -0.011540573558524211,
+        "trajectory_time_s": 77.78,
+        "trajectory_point": 7778,
+        "command_rad": -0.08577408904469938,
+        "actual_rad": -0.09731466260322359,
+        "consecutive_exceed_count": 0
+      },
+      "P07->P06": {
+        "abs_error_rad": 0.011183674843564487,
+        "error_rad": 0.011183674843564487,
+        "trajectory_time_s": 80.74,
+        "trajectory_point": 8074,
+        "command_rad": -0.10395343999368065,
+        "actual_rad": -0.09276976515011616,
+        "consecutive_exceed_count": 0
+      },
+      "P06->P05": {
+        "abs_error_rad": 0.000883002715232839,
+        "error_rad": 0.000883002715232839,
+        "trajectory_time_s": 82.1,
+        "trajectory_point": 8210,
+        "command_rad": -0.19779424418590896,
+        "actual_rad": -0.19691124147067612,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P08": {
+        "abs_error_rad": 0.0005379711829495148,
+        "error_rad": 0.0005379711829495148,
+        "trajectory_time_s": 85.79,
+        "trajectory_point": 8579,
+        "command_rad": -0.19783162927035555,
+        "actual_rad": -0.19729365808740604,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P09": {
+        "abs_error_rad": 0.0013385900100631176,
+        "error_rad": 0.0013385900100631176,
+        "trajectory_time_s": 90.74,
+        "trajectory_point": 9074,
+        "command_rad": -0.20013159447537834,
+        "actual_rad": -0.19879300446531523,
+        "consecutive_exceed_count": 0
+      },
+      "P09->P08": {
+        "abs_error_rad": 0.002705889749643975,
+        "error_rad": -0.002705889749643975,
+        "trajectory_time_s": 99.97,
+        "trajectory_point": 9997,
+        "command_rad": -0.19860068604732076,
+        "actual_rad": -0.20130657579696473,
+        "consecutive_exceed_count": 0
+      },
+      "P08->P05": {
+        "abs_error_rad": 0.000891144710632813,
+        "error_rad": -0.000891144710632813,
+        "trajectory_time_s": 100.81,
+        "trajectory_point": 10081,
+        "command_rad": -0.19777482697068563,
+        "actual_rad": -0.19866597168131844,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P10": {
+        "abs_error_rad": 0.0011989053586403675,
+        "error_rad": 0.0011989053586403675,
+        "trajectory_time_s": 106.2,
+        "trajectory_point": 10620,
+        "command_rad": -0.20208926902464205,
+        "actual_rad": -0.2008903636660017,
+        "consecutive_exceed_count": 0
+      },
+      "P10->P05": {
+        "abs_error_rad": 0.0015468821092118334,
+        "error_rad": -0.0015468821092118334,
+        "trajectory_time_s": 109.06,
+        "trajectory_point": 10906,
+        "command_rad": -0.19960174160350028,
+        "actual_rad": -0.2011486237127121,
+        "consecutive_exceed_count": 0
+      },
+      "P05->P11": {
+        "abs_error_rad": 0.005638830013223295,
+        "error_rad": -0.005638830013223295,
+        "trajectory_time_s": 113.83,
+        "trajectory_point": 11383,
+        "command_rad": -0.06787911672218092,
+        "actual_rad": -0.07351794673540421,
+        "consecutive_exceed_count": 0
+      },
+      "P11->P12": {
+        "abs_error_rad": 0.01164099793693818,
+        "error_rad": -0.01164099793693818,
+        "trajectory_time_s": 124.53,
+        "trajectory_point": 12453,
+        "command_rad": 0.6608421603947296,
+        "actual_rad": 0.6492011624577915,
+        "consecutive_exceed_count": 0
+      }
+    }
+  }
+}
