@@ -1,0 +1,218 @@
+{
+  "plan": {
+    "time_limit_seconds": null,
+    "tempo_factor": 1.0,
+    "actual_seconds": 123.97,
+    "segments": [
+      {
+        "target": "P02",
+        "seconds": 16.514705886963196,
+        "minimum_s": 16.514705886963196
+      },
+      {
+        "target": "P03",
+        "seconds": 3.25525693412276,
+        "minimum_s": 3.25525693412276
+      },
+      {
+        "target": "P04",
+        "seconds": 7.083379447169928,
+        "minimum_s": 7.083379447169928
+      },
+      {
+        "target": "P03",
+        "seconds": 7.083379447169928,
+        "minimum_s": 7.083379447169928
+      },
+      {
+        "target": "P04",
+        "seconds": 7.083379447169928,
+        "minimum_s": 7.083379447169928
+      },
+      {
+        "target": "P02",
+        "seconds": 3.828122513047167,
+        "minimum_s": 3.828122513047167
+      },
+      {
+        "target": "P05",
+        "seconds": 14.764313409326183,
+        "minimum_s": 14.764313409326183
+      },
+      {
+        "target": "P06",
+        "seconds": 3.739565301980652,
+        "minimum_s": 3.739565301980652
+      },
+      {
+        "target": "P07",
+        "seconds": 2.80552471458175,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P06",
+        "seconds": 2.80552471458175,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P07",
+        "seconds": 2.80552471458175,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P06",
+        "seconds": 2.80552471458175,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P05",
+        "seconds": 3.739565301980652,
+        "minimum_s": 3.739565301980652
+      },
+      {
+        "target": "P08",
+        "seconds": 3.753964068269905,
+        "minimum_s": 3.753964068269905
+      },
+      {
+        "target": "P09",
+        "seconds": 2.80552471458175,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P08",
+        "seconds": 2.80552471458175,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P09",
+        "seconds": 2.80552471458175,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P08",
+        "seconds": 2.80552471458175,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P05",
+        "seconds": 3.753964068269905,
+        "minimum_s": 3.753964068269905
+      },
+      {
+        "target": "P10",
+        "seconds": 2.80552471458175,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P05",
+        "seconds": 2.80552471458175,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P11",
+        "seconds": 7.484605985956595,
+        "minimum_s": 7.484605985956595
+      },
+      {
+        "target": "P12",
+        "seconds": 13.723538416477018,
+        "minimum_s": 13.723538416477018
+      }
+    ],
+    "points": 12398,
+    "joint_count": 19,
+    "collision_verified": false,
+    "motion_locked": false
+  },
+  "safe_hold": {
+    "attempted": true,
+    "confirmed": true,
+    "physical_estop_required_if_motion_or_risk_remains": true,
+    "sent_hold_points": 8,
+    "hold_positions": [
+      -0.03496225718684698,
+      0.03507169370173635,
+      0.0,
+      0.0,
+      0.0,
+      0.655652849961882,
+      -1.1762162710630064,
+      -1.1403705455673627,
+      -1.751328608245173,
+      -0.03902231408332774,
+      -0.3353427011439366,
+      0.06988397021735293,
+      -0.47797932546794586,
+      -1.09128132277387,
+      0.9886703917633896,
+      -1.6017376780245423,
+      0.02653666920793106,
+      -0.15166336223351376,
+      -0.13709617733430568
+    ],
+    "before_error_codes": {
+      "idx01_body_joint1": 0,
+      "idx02_body_joint2": 0,
+      "idx03_body_joint3": 0,
+      "idx04_body_joint4": 0,
+      "idx05_body_joint5": 0,
+      "idx21_arm_l_joint1": 0,
+      "idx22_arm_l_joint2": 0,
+      "idx23_arm_l_joint3": 0,
+      "idx24_arm_l_joint4": 0,
+      "idx25_arm_l_joint5": 0,
+      "idx26_arm_l_joint6": 0,
+      "idx27_arm_l_joint7": 0,
+      "idx61_arm_r_joint1": 0,
+      "idx62_arm_r_joint2": 0,
+      "idx63_arm_r_joint3": 0,
+      "idx64_arm_r_joint4": 0,
+      "idx65_arm_r_joint5": 0,
+      "idx66_arm_r_joint6": 0,
+      "idx67_arm_r_joint7": 0
+    },
+    "after_error_codes": {
+      "idx01_body_joint1": 0,
+      "idx02_body_joint2": 0,
+      "idx03_body_joint3": 0,
+      "idx04_body_joint4": 0,
+      "idx05_body_joint5": 0,
+      "idx21_arm_l_joint1": 0,
+      "idx22_arm_l_joint2": 0,
+      "idx23_arm_l_joint3": 0,
+      "idx24_arm_l_joint4": 0,
+      "idx25_arm_l_joint5": 0,
+      "idx26_arm_l_joint6": 0,
+      "idx27_arm_l_joint7": 0,
+      "idx61_arm_r_joint1": 0,
+      "idx62_arm_r_joint2": 0,
+      "idx63_arm_r_joint3": 0,
+      "idx64_arm_r_joint4": 0,
+      "idx65_arm_r_joint5": 0,
+      "idx66_arm_r_joint6": 0,
+      "idx67_arm_r_joint7": 0
+    },
+    "after_positions": {
+      "idx01_body_joint1": -0.03534569173990343,
+      "idx02_body_joint2": 0.035646845531321025,
+      "idx03_body_joint3": 0.0,
+      "idx04_body_joint4": 0.0,
+      "idx05_body_joint5": 0.0,
+      "idx21_arm_l_joint1": 0.6550430027170108,
+      "idx22_arm_l_joint2": -1.176917048614347,
+      "idx23_arm_l_joint3": -1.1382755832116573,
+      "idx24_arm_l_joint4": -1.7540459114002134,
+      "idx25_arm_l_joint5": -0.03881294967423117,
+      "idx26_arm_l_joint6": -0.3390448679016994,
+      "idx27_arm_l_joint7": 0.06845149581441567,
+      "idx61_arm_r_joint1": -0.47742495519753225,
+      "idx62_arm_r_joint2": -1.0913787445354965,
+      "idx63_arm_r_joint3": 0.9850046570493391,
+      "idx64_arm_r_joint4": -1.603837553912459,
+      "idx65_arm_r_joint5": 0.02696258856106743,
+      "idx66_arm_r_joint6": -0.15337399049650435,
+      "idx67_arm_r_joint7": -0.13662759414050624
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "pose": "P12",
+  "seconds": 20.59,
+  "active_joints": [
+    "idx01_body_joint1",
+    "idx02_body_joint2",
+    "idx03_body_joint3",
+    "idx21_arm_l_joint1",
+    "idx22_arm_l_joint2",
+    "idx23_arm_l_joint3",
+    "idx24_arm_l_joint4",
+    "idx25_arm_l_joint5",
+    "idx26_arm_l_joint6",
+    "idx27_arm_l_joint7",
+    "idx61_arm_r_joint1",
+    "idx62_arm_r_joint2",
+    "idx63_arm_r_joint3",
+    "idx64_arm_r_joint4",
+    "idx65_arm_r_joint5",
+    "idx66_arm_r_joint6",
+    "idx67_arm_r_joint7"
+  ],
+  "execution": {
+    "sent_servo_points": 2060,
+    "max_lateness_s": 0.000217,
+    "feedback_samples": 195,
+    "max_tracking_error_rad": 0.01705,
+    "max_tracking_error_by_joint_rad": {
+      "idx01_body_joint1": 0.001042,
+      "idx02_body_joint2": 0.000857,
+      "idx03_body_joint3": 0.005562,
+      "idx21_arm_l_joint1": 0.014595,
+      "idx22_arm_l_joint2": 0.007251,
+      "idx23_arm_l_joint3": 0.01705,
+      "idx24_arm_l_joint4": 0.006364,
+      "idx25_arm_l_joint5": 0.006347,
+      "idx26_arm_l_joint6": 0.003935,
+      "idx27_arm_l_joint7": 0.004468,
+      "idx61_arm_r_joint1": 0.015438,
+      "idx62_arm_r_joint2": 0.011149,
+      "idx63_arm_r_joint3": 0.007722,
+      "idx64_arm_r_joint4": 0.005513,
+      "idx65_arm_r_joint5": 0.009238,
+      "idx66_arm_r_joint6": 0.002149,
+      "idx67_arm_r_joint7": 0.008196
+    }
+  }
+}

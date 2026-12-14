@@ -1,0 +1,44 @@
+{
+  "segment": "开场左右挥手",
+  "summary": {
+    "time_limit_seconds": null,
+    "tempo_factor": 1.2,
+    "actual_seconds": 53.86,
+    "segments": [
+      {
+        "target": "P02",
+        "seconds": 19.817647064355835,
+        "minimum_s": 16.514705886963196
+      },
+      {
+        "target": "P03",
+        "seconds": 3.906308320947312,
+        "minimum_s": 3.25525693412276
+      },
+      {
+        "target": "P04",
+        "seconds": 8.500055336603912,
+        "minimum_s": 7.083379447169928
+      },
+      {
+        "target": "P03",
+        "seconds": 8.500055336603912,
+        "minimum_s": 7.083379447169928
+      },
+      {
+        "target": "P04",
+        "seconds": 8.500055336603912,
+        "minimum_s": 7.083379447169928
+      },
+      {
+        "target": "P02",
+        "seconds": 4.5937470156566,
+        "minimum_s": 3.828122513047167
+      }
+    ],
+    "points": 5387,
+    "joint_count": 19,
+    "collision_verified": false,
+    "motion_locked": true
+  }
+}
