@@ -1,0 +1,44 @@
+{
+  "segment": "左侧拜年",
+  "summary": {
+    "time_limit_seconds": null,
+    "tempo_factor": 1.2,
+    "actual_seconds": 22.46,
+    "segments": [
+      {
+        "target": "P06",
+        "seconds": 4.487478362376782,
+        "minimum_s": 3.739565301980652
+      },
+      {
+        "target": "P07",
+        "seconds": 3.3666296574980996,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P06",
+        "seconds": 3.3666296574980996,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P07",
+        "seconds": 3.3666296574980996,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P06",
+        "seconds": 3.3666296574980996,
+        "minimum_s": 2.80552471458175
+      },
+      {
+        "target": "P05",
+        "seconds": 4.487478362376782,
+        "minimum_s": 3.739565301980652
+      }
+    ],
+    "points": 2247,
+    "joint_count": 19,
+    "collision_verified": false,
+    "motion_locked": true
+  }
+}

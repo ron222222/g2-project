@@ -1,0 +1,216 @@
+{
+  "pose": "P01",
+  "name": "双臂放在腰间",
+  "checks": [
+    {
+      "joint": "idx01_body_joint1",
+      "current": 0.0,
+      "target": 0.0,
+      "physical_min": -1.0822,
+      "physical_max": 0.0001,
+      "safe_min": -1.0322,
+      "safe_max": -0.0499,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx02_body_joint2",
+      "current": 0.0,
+      "target": 0.0,
+      "physical_min": -0.0001,
+      "physical_max": 2.653,
+      "safe_min": 0.0499,
+      "safe_max": 2.603,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx03_body_joint3",
+      "current": 0.0,
+      "target": 0.0,
+      "physical_min": -1.907,
+      "physical_max": 1.039,
+      "safe_min": -1.857,
+      "safe_max": 0.9889999999999999,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx04_body_joint4",
+      "current": 0.0,
+      "target": 0.0,
+      "physical_min": -0.4364,
+      "physical_max": 0.4364,
+      "safe_min": -0.3864,
+      "safe_max": 0.3864,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx05_body_joint5",
+      "current": 0.0,
+      "target": 0.0,
+      "physical_min": -3.0456,
+      "physical_max": 3.0456,
+      "safe_min": -2.9956,
+      "safe_max": 2.9956,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx21_arm_l_joint1",
+      "current": 1.5688104408595382,
+      "target": 1.56842734513673,
+      "physical_min": -3.0718,
+      "physical_max": 3.0718,
+      "safe_min": -3.0218000000000003,
+      "safe_max": 3.0218000000000003,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx22_arm_l_joint2",
+      "current": -1.5703489157317634,
+      "target": -1.5694284773247615,
+      "physical_min": -2.0595,
+      "physical_max": 2.0595,
+      "safe_min": -2.0095,
+      "safe_max": 2.0095,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx23_arm_l_joint3",
+      "current": -1.5696149219037265,
+      "target": -1.5697719152499867,
+      "physical_min": -3.0718,
+      "physical_max": 3.0718,
+      "safe_min": -3.0218000000000003,
+      "safe_max": 3.0218000000000003,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx24_arm_l_joint4",
+      "current": -1.5714536615309553,
+      "target": -1.5718672371324391,
+      "physical_min": -2.4959,
+      "physical_max": 1.0123,
+      "safe_min": -2.4459,
+      "safe_max": 0.9622999999999999,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx25_arm_l_joint5",
+      "current": -0.0011513244866576057,
+      "target": 0.0006756706001640035,
+      "physical_min": -3.0718,
+      "physical_max": 3.0718,
+      "safe_min": -3.0218000000000003,
+      "safe_max": 3.0218000000000003,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx26_arm_l_joint6",
+      "current": -0.005883655217284809,
+      "target": -0.006941382907431581,
+      "physical_min": -1.0123,
+      "physical_max": 1.0123,
+      "safe_min": -0.9622999999999999,
+      "safe_max": 0.9622999999999999,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx27_arm_l_joint7",
+      "current": -0.0011108178064775005,
+      "target": 0.0007231281307892156,
+      "physical_min": -1.5359,
+      "physical_max": 1.5359,
+      "safe_min": -1.4859,
+      "safe_max": 1.4859,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx61_arm_r_joint1",
+      "current": -1.5695833734316633,
+      "target": -1.5690965142948832,
+      "physical_min": -3.0718,
+      "physical_max": 3.0718,
+      "safe_min": -3.0218000000000003,
+      "safe_max": 3.0218000000000003,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx62_arm_r_joint2",
+      "current": -1.5690288034241677,
+      "target": -1.568103721130015,
+      "physical_min": -2.0595,
+      "physical_max": 2.0595,
+      "safe_min": -2.0095,
+      "safe_max": 2.0095,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx63_arm_r_joint3",
+      "current": 1.569718825133656,
+      "target": 1.5695638691056297,
+      "physical_min": -3.0718,
+      "physical_max": 3.0718,
+      "safe_min": -3.0218000000000003,
+      "safe_max": 3.0218000000000003,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx64_arm_r_joint4",
+      "current": -1.5715223311396629,
+      "target": -1.5719374646903845,
+      "physical_min": -2.4959,
+      "physical_max": 1.0123,
+      "safe_min": -2.4459,
+      "safe_max": 0.9622999999999999,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx65_arm_r_joint5",
+      "current": 0.002151647739507719,
+      "target": 0.0018423348947004656,
+      "physical_min": -3.0718,
+      "physical_max": 3.0718,
+      "safe_min": -3.0218000000000003,
+      "safe_max": 3.0218000000000003,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx66_arm_r_joint6",
+      "current": -0.003762567251285749,
+      "target": -0.004206942310776371,
+      "physical_min": -1.0123,
+      "physical_max": 1.0123,
+      "safe_min": -0.9622999999999999,
+      "safe_max": 0.9622999999999999,
+      "moving": false,
+      "pass": true
+    },
+    {
+      "joint": "idx67_arm_r_joint7",
+      "current": -0.00015148060280370708,
+      "target": 9.599364149190613e-05,
+      "physical_min": -1.5359,
+      "physical_max": 1.5359,
+      "safe_min": -1.4859,
+      "safe_max": 1.4859,
+      "moving": false,
+      "pass": true
+    }
+  ],
+  "active_joints": []
+}

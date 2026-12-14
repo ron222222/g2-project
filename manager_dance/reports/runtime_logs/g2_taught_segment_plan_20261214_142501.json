@@ -1,0 +1,19 @@
+{
+  "segment": "举手比心",
+  "summary": {
+    "time_limit_seconds": null,
+    "tempo_factor": 1.2,
+    "actual_seconds": 16.47,
+    "segments": [
+      {
+        "target": "P12",
+        "seconds": 16.468246099772422,
+        "minimum_s": 13.723538416477018
+      }
+    ],
+    "points": 1648,
+    "joint_count": 19,
+    "collision_verified": false,
+    "motion_locked": true
+  }
+}
