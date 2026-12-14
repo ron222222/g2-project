@@ -1,0 +1,270 @@
+{
+  "plan": {
+    "time_limit_seconds": null,
+    "tempo_factor": 1.0,
+    "actual_seconds": 131.35,
+    "segments": [
+      {
+        "source": "P01",
+        "target": "P02",
+        "seconds": 16.52,
+        "minimum_s": 16.514705886963196,
+        "peak_velocity_ratio": 0.97056,
+        "peak_acceleration_ratio": 0.02533,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P02",
+        "target": "P03",
+        "seconds": 3.26,
+        "minimum_s": 3.25525693412276,
+        "peak_velocity_ratio": 0.96944,
+        "peak_acceleration_ratio": 0.12819,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P03",
+        "target": "P04",
+        "seconds": 7.09,
+        "minimum_s": 7.083379447169928,
+        "peak_velocity_ratio": 0.96997,
+        "peak_acceleration_ratio": 0.05898,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P04",
+        "target": "P03",
+        "seconds": 7.09,
+        "minimum_s": 7.083379447169928,
+        "peak_velocity_ratio": 0.96997,
+        "peak_acceleration_ratio": 0.05898,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P03",
+        "target": "P04",
+        "seconds": 7.09,
+        "minimum_s": 7.083379447169928,
+        "peak_velocity_ratio": 0.96997,
+        "peak_acceleration_ratio": 0.05898,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P04",
+        "target": "P02",
+        "seconds": 3.83,
+        "minimum_s": 3.828122513047167,
+        "peak_velocity_ratio": 0.76851,
+        "peak_acceleration_ratio": 0.11063,
+        "wave_to_greeting_optimized": true,
+        "nonzero_waypoint_velocity": true
+      },
+      {
+        "source": "P02",
+        "target": "P05",
+        "seconds": 22.15,
+        "minimum_s": 14.764313409326183,
+        "peak_velocity_ratio": 0.51094,
+        "peak_acceleration_ratio": 0.01273,
+        "wave_to_greeting_optimized": true,
+        "nonzero_waypoint_velocity": true
+      },
+      {
+        "source": "P05",
+        "target": "P06",
+        "seconds": 3.74,
+        "minimum_s": 3.739565301980652,
+        "peak_velocity_ratio": 0.97074,
+        "peak_acceleration_ratio": 0.14386,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P06",
+        "target": "P07",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P07",
+        "target": "P06",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P06",
+        "target": "P07",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P07",
+        "target": "P06",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P06",
+        "target": "P05",
+        "seconds": 3.74,
+        "minimum_s": 3.739565301980652,
+        "peak_velocity_ratio": 0.97074,
+        "peak_acceleration_ratio": 0.14386,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P05",
+        "target": "P08",
+        "seconds": 3.76,
+        "minimum_s": 3.753964068269905,
+        "peak_velocity_ratio": 0.9693,
+        "peak_acceleration_ratio": 0.14288,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P08",
+        "target": "P09",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P09",
+        "target": "P08",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P08",
+        "target": "P09",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P09",
+        "target": "P08",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P08",
+        "target": "P05",
+        "seconds": 3.76,
+        "minimum_s": 3.753964068269905,
+        "peak_velocity_ratio": 0.9693,
+        "peak_acceleration_ratio": 0.14288,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P05",
+        "target": "P10",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P10",
+        "target": "P05",
+        "seconds": 2.81,
+        "minimum_s": 2.80552471458175,
+        "peak_velocity_ratio": 0.96932,
+        "peak_acceleration_ratio": 0.19118,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P05",
+        "target": "P11",
+        "seconds": 7.49,
+        "minimum_s": 7.484605985956595,
+        "peak_velocity_ratio": 0.97017,
+        "peak_acceleration_ratio": 0.05584,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      },
+      {
+        "source": "P11",
+        "target": "P12",
+        "seconds": 13.73,
+        "minimum_s": 13.723538416477018,
+        "peak_velocity_ratio": 0.97042,
+        "peak_acceleration_ratio": 0.03047,
+        "wave_to_greeting_optimized": false,
+        "nonzero_waypoint_velocity": false
+      }
+    ],
+    "points": 13136,
+    "joint_count": 19,
+    "collision_verified": false,
+    "motion_locked": false
+  },
+  "execution": {
+    "sent_servo_points": 13136,
+    "max_lateness_s": 0.002643,
+    "feedback_samples": 1244,
+    "max_tracking_error_rad": 0.069146,
+    "max_tracking_error_by_joint_rad": {
+      "idx01_body_joint1": 0.003127,
+      "idx02_body_joint2": 0.007306,
+      "idx03_body_joint3": 0.040204,
+      "idx04_body_joint4": 0.0,
+      "idx05_body_joint5": 0.040763,
+      "idx21_arm_l_joint1": 0.023042,
+      "idx22_arm_l_joint2": 0.046964,
+      "idx23_arm_l_joint3": 0.055512,
+      "idx24_arm_l_joint4": 0.031238,
+      "idx25_arm_l_joint5": 0.013594,
+      "idx26_arm_l_joint6": 0.017294,
+      "idx27_arm_l_joint7": 0.017609,
+      "idx61_arm_r_joint1": 0.025948,
+      "idx62_arm_r_joint2": 0.056032,
+      "idx63_arm_r_joint3": 0.069146,
+      "idx64_arm_r_joint4": 0.032784,
+      "idx65_arm_r_joint5": 0.019675,
+      "idx66_arm_r_joint6": 0.016666,
+      "idx67_arm_r_joint7": 0.02598
+    }
+  }
+}
