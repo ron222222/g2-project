@@ -1,0 +1,39 @@
+{
+  "plan": {
+    "source": "P02",
+    "target": "P05",
+    "requested_seconds": 19.0,
+    "planned_seconds": 19.0,
+    "min_velocity_seconds": 14.334284863423479,
+    "min_acceleration_seconds": 2.4872263868528766,
+    "speed_level": "3"
+  },
+  "execution": {
+    "sent_servo_points": 1901,
+    "max_lateness_s": 0.00346,
+    "feedback_samples": 181,
+    "max_tracking_error_rad": 0.078098,
+    "max_tracking_error_by_joint_rad": {
+      "idx01_body_joint1": 0.001066,
+      "idx02_body_joint2": 0.000996,
+      "idx03_body_joint3": 0.0,
+      "idx04_body_joint4": 0.0,
+      "idx05_body_joint5": 0.0,
+      "idx21_arm_l_joint1": 0.038073,
+      "idx22_arm_l_joint2": 0.03809,
+      "idx23_arm_l_joint3": 0.06553,
+      "idx24_arm_l_joint4": 0.03083,
+      "idx25_arm_l_joint5": 0.016754,
+      "idx26_arm_l_joint6": 0.027444,
+      "idx27_arm_l_joint7": 0.025232,
+      "idx61_arm_r_joint1": 0.034129,
+      "idx62_arm_r_joint2": 0.075515,
+      "idx63_arm_r_joint3": 0.06269,
+      "idx64_arm_r_joint4": 0.078098,
+      "idx65_arm_r_joint5": 0.010483,
+      "idx66_arm_r_joint6": 0.029096,
+      "idx67_arm_r_joint7": 0.023795
+    }
+  },
+  "feedback_trace": "/home/isaac-workstation/g2-project/manager_dance/reports/runtime_logs/g2_v3711_p02_p05_feedback_20261215_084000_122727.jsonl"
+}

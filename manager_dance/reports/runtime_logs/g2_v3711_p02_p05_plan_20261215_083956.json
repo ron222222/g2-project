@@ -1,0 +1,9 @@
+{
+  "source": "P02",
+  "target": "P05",
+  "requested_seconds": 19.0,
+  "planned_seconds": 19.0,
+  "min_velocity_seconds": 14.334284863423479,
+  "min_acceleration_seconds": 2.4872263868528766,
+  "speed_level": "3"
+}
