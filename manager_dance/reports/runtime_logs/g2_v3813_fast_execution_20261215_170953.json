@@ -1,0 +1,439 @@
+{
+  "speed_multiplier": 1.5,
+  "plan": {
+    "target_seconds": null,
+    "planned_seconds": 79.27,
+    "minimum_estimate_seconds": 79.14688671998253,
+    "target_feasible": null,
+    "segments": [
+      {
+        "target": "P02",
+        "speed_multiplier": 1.5,
+        "seconds": 11.01,
+        "minimum_s": 11.009803924642133,
+        "peak_velocity_ratio": 0.9708737864077669,
+        "source": "P01",
+        "peak_acceleration_ratio": 0.05708592620457235
+      },
+      {
+        "target": "P03",
+        "speed_multiplier": 1.5,
+        "seconds": 2.18,
+        "minimum_s": 2.1701712894151735,
+        "peak_velocity_ratio": 0.9708737864077671,
+        "source": "P02",
+        "peak_acceleration_ratio": 0.2896107129581943
+      },
+      {
+        "target": "P04",
+        "speed_multiplier": 1.5,
+        "seconds": 4.73,
+        "minimum_s": 4.722252964779952,
+        "peak_velocity_ratio": 0.9708737864077671,
+        "source": "P03",
+        "peak_acceleration_ratio": 0.1330942791621963
+      },
+      {
+        "target": "P03",
+        "speed_multiplier": 1.5,
+        "seconds": 4.73,
+        "minimum_s": 4.722252964779952,
+        "peak_velocity_ratio": 0.9708737864077671,
+        "source": "P04",
+        "peak_acceleration_ratio": 0.1330942791621963
+      },
+      {
+        "target": "P02",
+        "speed_multiplier": 1.5,
+        "seconds": 2.18,
+        "minimum_s": 2.1701712894151735,
+        "peak_velocity_ratio": 0.9708737864077671,
+        "source": "P03",
+        "peak_acceleration_ratio": 0.2896107129581943
+      },
+      {
+        "target": "P05",
+        "speed_multiplier": 1.0,
+        "seconds": 19.0,
+        "minimum_s": 19.0,
+        "peak_velocity_ratio": 0.754436045443341,
+        "source": "P02",
+        "peak_acceleration_ratio": 0.01713655152204215
+      },
+      {
+        "target": "P06",
+        "speed_multiplier": 1.5,
+        "seconds": 2.5,
+        "minimum_s": 2.4930435346537676,
+        "peak_velocity_ratio": 0.9708737864077669,
+        "source": "P05",
+        "peak_acceleration_ratio": 0.32413299594270345
+      },
+      {
+        "target": "P07",
+        "speed_multiplier": 1.5,
+        "seconds": 1.88,
+        "minimum_s": 1.8703498097211664,
+        "peak_velocity_ratio": 0.9708737864077669,
+        "source": "P06",
+        "peak_acceleration_ratio": 0.4320462758907018
+      },
+      {
+        "target": "P06",
+        "speed_multiplier": 1.5,
+        "seconds": 1.88,
+        "minimum_s": 1.8703498097211664,
+        "peak_velocity_ratio": 0.9708737864077669,
+        "source": "P07",
+        "peak_acceleration_ratio": 0.4320462758907018
+      },
+      {
+        "target": "P05",
+        "speed_multiplier": 1.5,
+        "seconds": 2.5,
+        "minimum_s": 2.4930435346537676,
+        "peak_velocity_ratio": 0.9708737864077669,
+        "source": "P06",
+        "peak_acceleration_ratio": 0.32413299594270345
+      },
+      {
+        "target": "P08",
+        "speed_multiplier": 1.5,
+        "seconds": 2.51,
+        "minimum_s": 2.5026427121799366,
+        "peak_velocity_ratio": 0.9708737864077669,
+        "source": "P05",
+        "peak_acceleration_ratio": 0.3228897460952521
+      },
+      {
+        "target": "P09",
+        "speed_multiplier": 1.5,
+        "seconds": 1.88,
+        "minimum_s": 1.8703498097211664,
+        "peak_velocity_ratio": 0.9708737864077669,
+        "source": "P08",
+        "peak_acceleration_ratio": 0.4320462758907018
+      },
+      {
+        "target": "P08",
+        "speed_multiplier": 1.5,
+        "seconds": 1.88,
+        "minimum_s": 1.8703498097211664,
+        "peak_velocity_ratio": 0.9708737864077669,
+        "source": "P09",
+        "peak_acceleration_ratio": 0.4320462758907018
+      },
+      {
+        "target": "P05",
+        "speed_multiplier": 1.5,
+        "seconds": 2.51,
+        "minimum_s": 2.5026427121799366,
+        "peak_velocity_ratio": 0.9708737864077669,
+        "source": "P08",
+        "peak_acceleration_ratio": 0.3228897460952521
+      },
+      {
+        "target": "P10",
+        "speed_multiplier": 1.5,
+        "seconds": 1.88,
+        "minimum_s": 1.8703498097211664,
+        "peak_velocity_ratio": 0.9708737864077669,
+        "source": "P05",
+        "peak_acceleration_ratio": 0.4320462758907018
+      },
+      {
+        "target": "P05",
+        "speed_multiplier": 1.5,
+        "seconds": 1.88,
+        "minimum_s": 1.8703498097211664,
+        "peak_velocity_ratio": 0.9708737864077669,
+        "source": "P10",
+        "peak_acceleration_ratio": 0.4320462758907018
+      },
+      {
+        "target": "P11",
+        "speed_multiplier": 1.5,
+        "seconds": 4.99,
+        "minimum_s": 4.989737323971063,
+        "peak_velocity_ratio": 0.9708737864077671,
+        "source": "P05",
+        "peak_acceleration_ratio": 0.12595950719681148
+      },
+      {
+        "target": "P12",
+        "speed_multiplier": 1.5,
+        "seconds": 9.15,
+        "minimum_s": 9.149025610984678,
+        "peak_velocity_ratio": 0.9708737864077671,
+        "source": "P11",
+        "peak_acceleration_ratio": 0.06869637064020506
+      }
+    ],
+    "points": 7928,
+    "controlled_joints": [
+      "idx01_body_joint1",
+      "idx02_body_joint2",
+      "idx03_body_joint3",
+      "idx04_body_joint4",
+      "idx05_body_joint5",
+      "idx21_arm_l_joint1",
+      "idx22_arm_l_joint2",
+      "idx23_arm_l_joint3",
+      "idx24_arm_l_joint4",
+      "idx25_arm_l_joint5",
+      "idx26_arm_l_joint6",
+      "idx27_arm_l_joint7",
+      "idx61_arm_r_joint1",
+      "idx62_arm_r_joint2",
+      "idx63_arm_r_joint3",
+      "idx64_arm_r_joint4",
+      "idx65_arm_r_joint5",
+      "idx66_arm_r_joint6",
+      "idx67_arm_r_joint7"
+    ],
+    "stage1_acceleration_candidate": false,
+    "non_p02_speed_multiplier": 1.5,
+    "collision_clearance_verified": false,
+    "blend_diagnostics": [
+      {
+        "transition": "P03->P02->P05",
+        "applied": false,
+        "shared_velocity_rad_s": {
+          "idx01_body_joint1": 0.0,
+          "idx02_body_joint2": 0.0,
+          "idx03_body_joint3": 0.0,
+          "idx04_body_joint4": 0.0,
+          "idx05_body_joint5": 0.0,
+          "idx21_arm_l_joint1": 0.006886586413389523,
+          "idx22_arm_l_joint2": -0.009922544529334621,
+          "idx23_arm_l_joint3": -0.008009806833680721,
+          "idx24_arm_l_joint4": -0.013841077111658176,
+          "idx25_arm_l_joint5": 0.0,
+          "idx26_arm_l_joint6": 0.0,
+          "idx27_arm_l_joint7": 0.002956871595390702,
+          "idx61_arm_r_joint1": 0.0,
+          "idx62_arm_r_joint2": 0.0,
+          "idx63_arm_r_joint3": 0.009329740534275186,
+          "idx64_arm_r_joint4": 0.0,
+          "idx65_arm_r_joint5": 0.0,
+          "idx66_arm_r_joint6": 0.0,
+          "idx67_arm_r_joint7": -0.0031756392057972318
+        },
+        "candidate_peak_jerk_rad_s3": 2.386457207459447,
+        "jerk_limit_basis": "original sampled trajectory 1.05x; not hardware limit"
+      }
+    ],
+    "coordination_diagnostics": [
+      {
+        "transition": "P02->P05",
+        "applied": true,
+        "method": "shared duration, monotone quintic phase, shoulder lead/elbow follow",
+        "duration_s": 19.0
+      }
+    ],
+    "transition_ranges": [
+      [
+        0,
+        1101,
+        "P01->P02"
+      ],
+      [
+        1101,
+        1319,
+        "P02->P03"
+      ],
+      [
+        1319,
+        1792,
+        "P03->P04"
+      ],
+      [
+        1792,
+        2265,
+        "P04->P03"
+      ],
+      [
+        2265,
+        2483,
+        "P03->P02"
+      ],
+      [
+        2483,
+        4383,
+        "P02->P05"
+      ],
+      [
+        4383,
+        4633,
+        "P05->P06"
+      ],
+      [
+        4633,
+        4821,
+        "P06->P07"
+      ],
+      [
+        4821,
+        5009,
+        "P07->P06"
+      ],
+      [
+        5009,
+        5259,
+        "P06->P05"
+      ],
+      [
+        5259,
+        5510,
+        "P05->P08"
+      ],
+      [
+        5510,
+        5698,
+        "P08->P09"
+      ],
+      [
+        5698,
+        5886,
+        "P09->P08"
+      ],
+      [
+        5886,
+        6137,
+        "P08->P05"
+      ],
+      [
+        6137,
+        6325,
+        "P05->P10"
+      ],
+      [
+        6325,
+        6513,
+        "P10->P05"
+      ],
+      [
+        6513,
+        7012,
+        "P05->P11"
+      ],
+      [
+        7012,
+        7927,
+        "P11->P12"
+      ]
+    ],
+    "requested_fast_multiplier": 1.5
+  },
+  "execution": {
+    "sent_servo_points": 7928,
+    "v385_timing_diagnostic_peaks": {
+      "servo_call_s": 0.0007338130380958319,
+      "feedback_gap_s": 0.1103759070392698,
+      "feedback_call_s": 0.00031140807550400496
+    },
+    "max_lateness_s": 0.002431,
+    "feedback_samples": 753,
+    "max_tracking_error_rad": 0.078301,
+    "max_tracking_error_by_joint_rad": {
+      "idx01_body_joint1": 0.004364,
+      "idx02_body_joint2": 0.010384,
+      "idx03_body_joint3": 0.059269,
+      "idx04_body_joint4": 0.0,
+      "idx05_body_joint5": 0.061523,
+      "idx21_arm_l_joint1": 0.041222,
+      "idx22_arm_l_joint2": 0.040512,
+      "idx23_arm_l_joint3": 0.062103,
+      "idx24_arm_l_joint4": 0.035943,
+      "idx25_arm_l_joint5": 0.0184,
+      "idx26_arm_l_joint6": 0.02855,
+      "idx27_arm_l_joint7": 0.023309,
+      "idx61_arm_r_joint1": 0.037412,
+      "idx62_arm_r_joint2": 0.075538,
+      "idx63_arm_r_joint3": 0.060873,
+      "idx64_arm_r_joint4": 0.078301,
+      "idx65_arm_r_joint5": 0.031214,
+      "idx66_arm_r_joint6": 0.027499,
+      "idx67_arm_r_joint7": 0.023992
+    }
+  },
+  "trace_path": "/home/isaac-workstation/g2-project/manager_dance/reports/runtime_logs/g2_v3813_fast_feedback_20261215_170833_880170.jsonl",
+  "urdf_trajectory_peaks": {
+    "idx01_body_joint1": {
+      "velocity_rad_s": 0.018792057675565826,
+      "acceleration_rad_s2": 0.011595818524556822
+    },
+    "idx02_body_joint2": {
+      "velocity_rad_s": 0.04875420588451099,
+      "acceleration_rad_s2": 0.07984950271711089
+    },
+    "idx03_body_joint3": {
+      "velocity_rad_s": 0.2607706820037331,
+      "acceleration_rad_s2": 0.4270894972735473
+    },
+    "idx04_body_joint4": {
+      "velocity_rad_s": 0.0,
+      "acceleration_rad_s2": 0.0
+    },
+    "idx05_body_joint5": {
+      "velocity_rad_s": 0.26139535341608844,
+      "acceleration_rad_s2": 0.32195125817369163
+    },
+    "idx21_arm_l_joint1": {
+      "velocity_rad_s": 0.46539652560191325,
+      "acceleration_rad_s2": 0.2309744647233103
+    },
+    "idx22_arm_l_joint2": {
+      "velocity_rad_s": 0.5096805419449568,
+      "acceleration_rad_s2": 0.3145032423712557
+    },
+    "idx23_arm_l_joint3": {
+      "velocity_rad_s": 0.5096540528451321,
+      "acceleration_rad_s2": 0.3074375562439613
+    },
+    "idx24_arm_l_joint4": {
+      "velocity_rad_s": 0.44074018872261034,
+      "acceleration_rad_s2": 0.6700996581887608
+    },
+    "idx25_arm_l_joint5": {
+      "velocity_rad_s": 0.2631041123024924,
+      "acceleration_rad_s2": 0.16235090334271174
+    },
+    "idx26_arm_l_joint6": {
+      "velocity_rad_s": 0.18818036406309524,
+      "acceleration_rad_s2": 0.30820127656538965
+    },
+    "idx27_arm_l_joint7": {
+      "velocity_rad_s": 0.21246150121745355,
+      "acceleration_rad_s2": 0.2593211499365977
+    },
+    "idx61_arm_r_joint1": {
+      "velocity_rad_s": 0.5096993802250926,
+      "acceleration_rad_s2": 0.2703505856516131
+    },
+    "idx62_arm_r_joint2": {
+      "velocity_rad_s": 0.43312299198858817,
+      "acceleration_rad_s2": 0.26819697114044416
+    },
+    "idx63_arm_r_joint3": {
+      "velocity_rad_s": 0.2176326494543801,
+      "acceleration_rad_s2": 0.18274082145497417
+    },
+    "idx64_arm_r_joint4": {
+      "velocity_rad_s": 0.5088723945609774,
+      "acceleration_rad_s2": 0.7166596946017734
+    },
+    "idx65_arm_r_joint5": {
+      "velocity_rad_s": 0.43234108034938823,
+      "acceleration_rad_s2": 0.6106667221777995
+    },
+    "idx66_arm_r_joint6": {
+      "velocity_rad_s": 0.25271544633836407,
+      "acceleration_rad_s2": 0.4138966547184708
+    },
+    "idx67_arm_r_joint7": {
+      "velocity_rad_s": 0.23999233596665448,
+      "acceleration_rad_s2": 0.37340322635970313
+    }
+  }
+}
