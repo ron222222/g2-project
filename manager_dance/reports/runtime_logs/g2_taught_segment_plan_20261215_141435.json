@@ -1,0 +1,99 @@
+{
+  "segment": "挥手收回到拜年专项",
+  "summary": {
+    "target_seconds": null,
+    "planned_seconds": 22.26,
+    "minimum_estimate_seconds": 22.25525693412276,
+    "target_feasible": null,
+    "segments": [
+      {
+        "target": "P02",
+        "seconds": 3.26,
+        "minimum_s": 3.25525693412276,
+        "peak_velocity_ratio": 0.9708737864077671,
+        "source": "P03",
+        "peak_acceleration_ratio": 0.1287158724258641
+      },
+      {
+        "target": "P05",
+        "seconds": 19.0,
+        "minimum_s": 19.0,
+        "peak_velocity_ratio": 0.754436045443341,
+        "source": "P02",
+        "peak_acceleration_ratio": 0.01713655152204215
+      }
+    ],
+    "points": 2227,
+    "controlled_joints": [
+      "idx01_body_joint1",
+      "idx02_body_joint2",
+      "idx03_body_joint3",
+      "idx04_body_joint4",
+      "idx05_body_joint5",
+      "idx21_arm_l_joint1",
+      "idx22_arm_l_joint2",
+      "idx23_arm_l_joint3",
+      "idx24_arm_l_joint4",
+      "idx25_arm_l_joint5",
+      "idx26_arm_l_joint6",
+      "idx27_arm_l_joint7",
+      "idx61_arm_r_joint1",
+      "idx62_arm_r_joint2",
+      "idx63_arm_r_joint3",
+      "idx64_arm_r_joint4",
+      "idx65_arm_r_joint5",
+      "idx66_arm_r_joint6",
+      "idx67_arm_r_joint7"
+    ],
+    "collision_clearance_verified": false,
+    "blend_diagnostics": [
+      {
+        "transition": "P03->P02->P05",
+        "applied": true,
+        "shared_velocity_rad_s": {
+          "idx01_body_joint1": 0.0,
+          "idx02_body_joint2": 0.0,
+          "idx03_body_joint3": 0.0,
+          "idx04_body_joint4": 0.0,
+          "idx05_body_joint5": 0.0,
+          "idx21_arm_l_joint1": 0.004605140607726737,
+          "idx22_arm_l_joint2": -0.009922544529334621,
+          "idx23_arm_l_joint3": -0.006876415909559686,
+          "idx24_arm_l_joint4": -0.013841077111658176,
+          "idx25_arm_l_joint5": 0.0,
+          "idx26_arm_l_joint6": 0.0,
+          "idx27_arm_l_joint7": 0.002956871595390702,
+          "idx61_arm_r_joint1": 0.0,
+          "idx62_arm_r_joint2": 0.0,
+          "idx63_arm_r_joint3": 0.009228897201625518,
+          "idx64_arm_r_joint4": 0.0,
+          "idx65_arm_r_joint5": 0.0,
+          "idx66_arm_r_joint6": 0.0,
+          "idx67_arm_r_joint7": -0.0031756392057972318
+        },
+        "candidate_peak_jerk_rad_s3": 0.9936146048161731,
+        "jerk_limit_basis": "original sampled trajectory 1.05x; not hardware limit"
+      }
+    ],
+    "coordination_diagnostics": [
+      {
+        "transition": "P02->P05",
+        "applied": true,
+        "method": "shared duration, monotone quintic phase, shoulder lead/elbow follow",
+        "duration_s": 19.0
+      }
+    ],
+    "transition_ranges": [
+      [
+        0,
+        326,
+        "P03->P02"
+      ],
+      [
+        326,
+        2226,
+        "P02->P05"
+      ]
+    ]
+  }
+}
