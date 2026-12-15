@@ -1152,7 +1152,9 @@ def execute_position_sequence(
         now = time.monotonic()
         if feedback_policy is not None and now >= next_feedback:
             feedback_request_start=time.monotonic()
-            live, _ = extract_named_state(robot.get_joint_states(), feedback_policy.joint_names)
+            raw_feedback=robot.get_joint_states()
+            live, _ = extract_named_state(raw_feedback, feedback_policy.joint_names)
+            raw_by_name={entry.get('name'):entry for entry in raw_feedback.get('states',[]) if isinstance(entry,dict)}
             feedback_return_time=time.monotonic()
             feedback_gap_s=(feedback_return_time-previous_feedback_time) if previous_feedback_time is not None else None
             previous_feedback_time=feedback_return_time
@@ -1208,6 +1210,11 @@ def execute_position_sequence(
                                 'feedback_age_since_servo_end_s':feedback_return_time-servo_end,
                                 'actual_acceleration_est_rad_s2':actual_acc,
                                 'command_acceleration_rad_s2':((float(positions[index][command_index[name]])-2*float(positions[max(0,index-1)][command_index[name]])+float(positions[max(0,index-2)][command_index[name]]))*rate_hz*rate_hz if index>=2 else None),
+                                'raw_feedback_available_keys':sorted(raw_by_name.get(name,{}).keys()) if transition=='P02->P05' else None,
+                                'raw_joint_velocity_rad_s':(float(raw_by_name[name]['motor_velocity']) if name in raw_by_name and isinstance(raw_by_name[name].get('motor_velocity'),(int,float)) else None) if transition=='P02->P05' else None,
+                                'raw_joint_error_code':raw_by_name.get(name,{}).get('error_code',None) if transition=='P02->P05' else None,
+                                'raw_joint_enabled':raw_by_name.get(name,{}).get('enable',None) if transition=='P02->P05' else None,
+                                'p02_p05_progress':((index-first)/(last-first) if transition=='P02->P05' and last>first else None),
                                 'diagnostic_focus':transition=='P02->P05' and name in ('idx62_arm_r_joint2','idx64_arm_r_joint4','idx63_arm_r_joint3','idx23_arm_l_joint3'),
                                 'note':'Actual velocity/acceleration from ~10Hz position feedback; no verified source timestamp.'})
                     previous_feedback[name]=(actual,feedback_return_time)
@@ -2053,7 +2060,7 @@ def perform():
         stop=StopState()
         try:
             REPORT_DIR.mkdir(parents=True,exist_ok=True)
-            trace_path=REPORT_DIR/('g2_v386_feedback_full_'+datetime.now().strftime('%Y%m%d_%H%M%S_%f')+'.jsonl')
+            trace_path=REPORT_DIR/('g2_v387_feedback_full_'+datetime.now().strftime('%Y%m%d_%H%M%S_%f')+'.jsonl')
             with AsyncTrace(trace_path) as trace:
                 result=execute_position_sequence(robot,gdk,CONTROLLED,points,SERVO_RATE_HZ,stop,
                     feedback_policy=FeedbackPolicy(tuple(CONTROLLED)),trace_file=trace,
@@ -2112,7 +2119,7 @@ def perform_segment(choice):
         stop=StopState()
         try:
             REPORT_DIR.mkdir(parents=True,exist_ok=True)
-            trace_path=REPORT_DIR/('g2_v386_feedback_segment_'+datetime.now().strftime('%Y%m%d_%H%M%S_%f')+'.jsonl')
+            trace_path=REPORT_DIR/('g2_v387_feedback_segment_'+datetime.now().strftime('%Y%m%d_%H%M%S_%f')+'.jsonl')
             with AsyncTrace(trace_path) as trace:
                 result=execute_position_sequence(robot,gdk,CONTROLLED,points,SERVO_RATE_HZ,stop,
                          feedback_policy=FeedbackPolicy(tuple(CONTROLLED)),trace_file=trace,
@@ -2215,7 +2222,7 @@ def main(argv=None):
             pose_motion(args[1]);return 0
         if len(args)==2 and args[0]=='--run-segment':
             perform_segment(args[1]);return 0
-        print('G2 V3.8.6 现场抖动诊断 | 固定底盘 | 无音乐')
+        print('G2 V3.8.7 现场抖动诊断 | 固定底盘 | 无音乐')
         print('0 = 离线计算110秒候选轨迹（默认）')
         print('1 = 查看分段时长与最短可行时长')
         print('2 = 查看动作顺序和微调参数')
