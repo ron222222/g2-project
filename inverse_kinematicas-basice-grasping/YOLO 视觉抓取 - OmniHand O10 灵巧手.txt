@@ -1,0 +1,1659 @@
+G2 VISION KNOWLEDGE PACKAGE
+Project: g2_product_vision_grasp_o10
+Scope: inverse_kinematicas-basice-grasping ONLY
+This file combines the three supplied Markdown documents as a knowledge-source copy. It is not a live synchronization of the original files.
+Included: PROJECT_CONTEXT.md, CURRENT_STATUS.md, VERIFIED_TESTS.md
+Not included: DECISIONS.md (not supplied).
+Do not use this file as evidence for dual-arm tray project.
+
+
+======================================================================
+SOURCE FILE: PROJECT_CONTEXT.md
+======================================================================
+# PROJECT_CONTEXT.md
+# 智元 G2 产品 YOLO 视觉抓取 - OmniHand O10 灵巧手迁移项目
+
+> 本文件定义项目长期不轻易变化的背景、边界、环境和开发原则。
+> 本文件不是当前进度日志。
+> 当前开发进度以 CURRENT_STATUS.md 为准。
+> 真机验证结果以 VERIFIED_TESTS.md 为准。
+
+---
+
+## 1. 项目身份
+
+项目 ID：
+
+g2_product_vision_grasp_o10
+
+项目名称：
+
+智元 G2 产品 YOLO 视觉抓取 - OmniHand O10 灵巧手迁移
+
+Windows 项目根目录：
+
+C:\Users\lzhang295\OneDrive - kochind.com\OpEx\创新中心\具身智能\G2_Project\inverse_kinematicas-basice-grasping
+
+Ubuntu 开发目录：
+
+/home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping
+
+主要开发环境：
+
+- Ubuntu
+- ROS 2 Humble
+- Python：/usr/bin/python3.10
+- agibot_gdk：4.1.5
+- IDE：PyCharm
+
+GDK 4.1.5 技术参考：
+
+C:\Users\lzhang295\OneDrive - kochind.com\OpEx\创新中心\具身智能\G2_Project\GDK_SDK_4.1.5.md
+
+---
+
+## 2. 项目来源
+
+本项目以原工作区聊天：
+
+“智元 G2 机器人Yolo视觉抓取开发”
+
+形成的程序和实际开发成果为基础。
+
+原系统已经围绕智元 G2 建立产品视觉抓取流程，核心方向为：
+
+相机
+→ YOLO 产品识别
+→ Depth 深度
+→ 相机坐标 XYZ
+→ TF / 坐标转换
+→ base 坐标
+→ 抓取目标点
+→ G2 右臂运动
+→ 原 OmniPicker / 夹爪
+→ 产品抓取
+
+后续开发进入 agibot_gdk 4.1.5 迁移阶段。
+
+在真实机器人运行过程中确认：
+
+原程序预期的末端执行器配置与当前机器人实际末端硬件不一致，当前右侧实际末端为 OmniHand O10 灵巧手相关硬件。
+
+因此项目进入新的核心迁移阶段：
+
+将原有“YOLO + G2 + 夹爪抓取”系统升级为：
+
+YOLO
+→ Depth
+→ 坐标转换
+→ G2 右臂
+→ OmniHand O10 灵巧手
+→ 产品抓取
+
+---
+
+## 3. 当前项目最终目标
+
+最终目标不是单独开发一个“灵巧手演示程序”。
+
+最终目标是：
+
+保留原项目已经验证和可复用的：
+
+- YOLO 产品识别
+- Depth 深度处理
+- 目标稳定性判断
+- 相机三维坐标
+- TF / 坐标转换
+- Base 坐标计算
+- 抓取目标计算
+- G2 机械臂运动框架
+- 原产品抓取业务逻辑
+
+并将原来的：
+
+OmniPicker / 传统夹爪控制
+
+替换为：
+
+右侧 OmniHand O10 灵巧手控制。
+
+最终目标流程：
+
+Camera
+→ YOLO
+→ Stable Gate
+→ Depth
+→ Camera XYZ
+→ TF
+→ Base XYZ
+→ 抓取目标
+→ G2 右臂 PreGrasp
+→ O10 打开 / 抓取准备
+→ G2 接近产品
+→ O10 抓取
+→ 安全抬升
+→ 搬运
+→ 释放
+→ 完成产品视觉抓取循环
+
+---
+
+## 4. 开发主线原则
+
+本项目属于：
+
+“原成熟视觉抓取系统的末端执行器迁移与集成”
+
+而不是：
+
+“重新从零开发一个视觉抓取系统”。
+
+因此开发时必须优先：
+
+复用已验证旧能力
+→ 确认 GDK 4.1.5 兼容性
+→ 确认真实 O10 接口
+→ O10 真机表征
+→ 建立适合产品抓取的 O10 Open / PreGrasp / Grasp / Release
+→ 替换旧夹爪逻辑
+→ 回接原 YOLO 主循环
+→ 完成视觉引导的 O10 真机抓取
+
+没有新的证据证明旧视觉能力存在问题时，不应无理由重新开发：
+
+- YOLO
+- Depth
+- TF
+- 目标稳定性检测
+- 原有坐标计算
+
+---
+
+## 5. 历史程序线
+
+本项目存在长期历史程序序列。
+
+大体包括：
+
+47 ...
+→ ...
+→ 80 ...
+→ 90 ...
+→ 91 ...
+
+其中：
+
+### 47～90 系列
+
+主要属于原产品视觉抓取系统的持续演进。
+
+涵盖：
+
+- Camera
+- YOLO
+- Depth
+- 产品稳定检测
+- 坐标转换
+- G2 运动
+- 抓取业务流程
+- Teaching / Debug
+- GDK 迁移
+
+### 90 系列
+
+属于原产品 YOLO 抓取主线的重要高层基线。
+
+后期承担了：
+
+agibot_gdk 2.6.3
+→ agibot_gdk 4.1.5
+
+迁移工作。
+
+### 91 系列
+
+主要进入：
+
+右侧 OmniHand O10 灵巧手接口确认、运动表征以及 Open / Close / Grasp 姿态开发。
+
+91 系列是主项目的“灵巧手迁移支线”。
+
+它服务于最终集成。
+
+它本身不是最终项目目标。
+
+---
+
+## 6. GDK 技术规则
+
+当前统一使用：
+
+agibot_gdk 4.1.5
+
+新的程序不能再默认基于：
+
+agibot_gdk 2.6.3
+
+对于以下内容：
+
+- API
+- 字段
+- 枚举
+- 参数
+- 返回值
+- 控制模式
+- Enable 条件
+- 运动前置条件
+- 错误状态
+- O10 控制接口
+
+禁止根据：
+
+- API 名字
+- 旧版本经验
+- 一般机器人开发经验
+- Copilot 猜测
+
+直接得出结论。
+
+信息确认优先级：
+
+1. GDK_SDK_4.1.5.md / 官方 4.1.5 资料
+2. 当前 Python Binding
+3. 只读 Probe
+4. 真机实际运行结果
+
+如果文档、代码和真机结果发生冲突：
+
+必须明确指出冲突。
+
+不能静默选择其中一个。
+
+---
+
+## 7. Python 与 PyCharm 环境
+
+统一运行解释器：
+
+/usr/bin/python3.10
+
+默认不使用项目 .venv。
+
+程序应尽量支持：
+
+PyCharm 中直接启动。
+
+避免每次测试都要求用户：
+
+- 输入很长的启动命令
+- 手动 export 大量环境变量
+- 反复修改 PyCharm Run Configuration
+
+如果程序可以安全自动处理必要的 GDK 环境，应优先由程序完成。
+
+---
+
+## 8. 真机开发安全规则
+
+所有可能产生真实机器人运动的程序必须采用分阶段验证。
+
+推荐：
+
+静态检查
+→ Read Only Probe
+→ Dry Run
+→ 实时状态读取
+→ Joint State
+→ Error State
+→ Collision / Motion State
+→ 计算目标
+→ 打印目标
+→ 安全 Gate
+→ 用户明确确认
+→ 单次受控动作
+→ 观察真机
+→ 生成报告
+→ 更新验证状态
+
+必须区分：
+
+程序运行成功
+
+和：
+
+真机功能验证成功。
+
+以下情况不能等价：
+
+API 返回成功 ≠ 真机运动成功
+
+Command Accepted ≠ 实际达到目标
+
+无 Exception ≠ 抓取成功
+
+程序生成完成 ≠ 真机验证完成
+
+Mock Pass ≠ 真机 Pass
+
+---
+
+## 9. 禁止的自动行为
+
+未经明确开发设计，不得：
+
+- 自动重复发送运动命令
+- 自动绕过 Safety Gate
+- 自动放大动作范围
+- 自动 Reset Robot Error
+- 自动继续执行 HARD_BLOCKED 后续动作
+- 因第一次动作幅度小就自行扩大关节变化
+- 将用户“观察到运动”扩大解释为“完整功能验证成功”
+
+---
+
+## 10. 标准验证状态
+
+统一使用以下状态：
+
+STATIC_CHECKED
+
+DRY_RUN_PASS
+
+READ_ONLY_HARDWARE_PASS
+
+COMMAND_ACCEPTED
+
+PHYSICAL_MOTION_OBSERVED
+
+PARTIALLY_VERIFIED
+
+FULL_SEQUENCE_VERIFIED
+
+FAILED
+
+HARD_BLOCKED
+
+CODE_EXISTS_NOT_VALIDATED
+
+SUPERSEDED
+
+禁止只写模糊的：
+
+“测试成功”
+
+必须明确：
+
+成功到什么程度。
+
+---
+
+## 11. 信息可信度优先级
+
+发生冲突时，按以下优先级判断：
+
+1. 最新真实机器人运行报告
+2. 最新实际源程序
+3. CURRENT_STATUS.md
+4. VERIFIED_TESTS.md
+5. GDK 4.1.5 官方技术资料
+6. PROJECT_CONTEXT.md
+7. Archive 中旧 MD
+8. Copilot 历史聊天
+
+Copilot 历史聊天属于：
+
+历史资料。
+
+不是最终 Source of Truth。
+
+---
+
+## 12. 新程序开发前强制读取
+
+开始新的程序开发前，应优先读取：
+
+1. PROJECT_CONTEXT.md
+2. CURRENT_STATUS.md
+3. VERIFIED_TESTS.md
+4. CURRENT_STATUS 中指定的 Current Program
+5. 当前程序对应的最新 Report
+6. 涉及 GDK 接口时再读取 GDK_SDK_4.1.5.md
+
+避免：
+
+直接根据历史聊天重新推断开发状态。
+
+---
+
+## 13. 程序版本规则
+
+避免：
+
+xxx_v1.py
+xxx_v2.py
+xxx_v3.py
+xxx_v4.py
+xxx_v5.py
+
+无限增加。
+
+如果一组测试属于同一验证目标：
+
+优先使用一个程序覆盖一组相关验证。
+
+只有在：
+
+- 安全逻辑发生重大变化
+- 控制架构变化
+- 接口协议变化
+- 原版本必须保留作为验证证据
+
+时才增加主要版本。
+
+---
+
+## 14. 程序发布规则
+
+程序开发完成后必须：
+
+1. 保存到正确项目目录
+2. 确认目标文件真实存在
+3. 不能只生成临时附件
+4. 完成必要的语法检查
+5. 完成必要的静态安全检查
+6. 明确告诉用户运行哪个文件
+7. 明确说明程序是否会运动机器人
+8. 明确说明程序不会做什么
+9. 同时生成测试方法
+
+---
+
+## 15. 测试方法规则
+
+程序完成后必须一并给出具体测试方法。
+
+至少包括：
+
+1. 运行方式
+2. 启动后应该看到什么
+3. 用户输入顺序
+4. 每一步真机观察点
+5. 正常继续条件
+6. 立即停止条件
+7. 程序最终生成什么报告
+8. 应将哪些结果提供给 Copilot
+
+---
+
+## 16. 项目边界：最高优先级
+
+本项目与以下项目完全独立：
+
+dual_arm_grasping_blue_basin
+
+该项目对应另一条独立开发主线：
+
+“双臂料盆视觉定位开发”
+
+虽然两个项目都会出现：
+
+- G2
+- YOLO
+- O10
+- ROS 2
+- GDK 4.1.5
+- Depth
+- TF
+- PreGrasp
+
+但它们不是同一个项目。
+
+---
+
+## 17. 禁止从料盆项目自动继承的信息
+
+除非用户明确要求复用，否则禁止把下列内容写成本项目事实：
+
+- dual_arm 路径
+- dual_arm_grasping_blue_basin 路径
+- 蓝色料盆几何尺寸
+- TrayPose
+- Tray Pick Zone
+- 料盆 Stable Gate
+- 料盆 YOLO 模型
+- 料盆视觉定位结果
+- 料盆 Depth 参数
+- 料盆 TF / 标定结果
+- 料盆 PreGrasp
+- 双臂抓盆策略
+- 左右 O10 同步抓盆
+- 找盆前头部 23.99°
+- 110～121 系列的料盆项目验证结果
+- 200～204 系列的料盆视觉程序状态
+
+这些都属于另一开发主线。
+
+---
+
+## 18. 允许跨项目复用的内容
+
+允许复用技术方法，例如：
+
+- GDK 4.1.5 API 使用经验
+- O10 Joint Name 处理方法
+- 安全 Gate 设计
+- Report 结构
+- Read Only Probe 设计
+- Dry Run 方法
+- 状态读取方法
+- YOLO + Depth + TF 通用架构
+
+但是：
+
+技术方法可以迁移。
+
+验证结论不能迁移。
+
+从另一个项目复制的程序或参数进入本项目后：
+
+必须重新验证。
+
+---
+
+## 19. 新聊天恢复规则
+
+以后不依赖一个无限增长的 Copilot 长聊天保存项目状态。
+
+新聊天启动时优先读取：
+
+PROJECT_CONTEXT.md
+→ CURRENT_STATUS.md
+→ VERIFIED_TESTS.md
+→ Current Program
+→ 最新 Report
+
+必要时：
+
+→ GDK_SDK_4.1.5.md
+
+不需要重新读取几十万字历史聊天。
+
+历史 TXT 只作为：
+
+Archive / 追溯资料。
+
+---
+
+## 20. 本项目长期方向
+
+当前阶段即使正在做：
+
+O10 打开
+O10 握拳
+O10 单关节测试
+O10 Terminal Demo
+O10 Large Arc Characterization
+
+也必须记住：
+
+这些都是迁移过程中的验证任务。
+
+最终必须回到：
+
+YOLO 产品识别
+→ 产品稳定
+→ 三维定位
+→ G2 右臂 PreGrasp
+→ O10 Prepare
+→ Approach
+→ O10 Grasp
+→ Lift
+→ Transfer
+→ Release
+
+这才是本项目主线。
+
+======================================================================
+SOURCE FILE: CURRENT_STATUS.md
+======================================================================
+# CURRENT_STATUS.md
+# G2 产品视觉抓取 - 右侧 O10 灵巧手迁移当前状态
+
+最后更新：
+
+2026-12-03
+
+项目 ID：
+
+g2_product_vision_grasp_o10
+
+项目根目录：
+
+C:\Users\lzhang295\OneDrive - kochind.com\OpEx\创新中心\具身智能\G2_Project\inverse_kinematicas-basice-grasping
+
+---
+
+## 1. 当前主目标
+
+在原有 G2 + YOLO 产品视觉抓取系统基础上：
+
+保留现有视觉识别、Depth、坐标转换、目标计算和机械臂运动框架，
+
+将原来的：
+
+OmniPicker / 夹爪
+
+替换为：
+
+右侧 OmniHand O10 灵巧手。
+
+最终恢复完整的视觉引导产品抓取。
+
+---
+
+## 2. 当前主线位置
+
+原系统：
+
+YOLO
+→ 产品识别
+→ Stable
+→ Depth
+→ Camera XYZ
+→ TF
+→ Base XYZ
+→ 抓取目标
+→ G2 右臂
+→ OmniPicker / 夹爪
+
+当前迁移：
+
+原视觉抓取系统
+→ GDK 4.1.5
+→ 确认实际 O10 硬件
+→ O10 状态 / Joint 验证
+→ O10 真机运动表征
+→ O10 大角度 Open / Close
+→ 产品抓取姿态
+→ 回接原 YOLO 抓取主循环
+
+---
+
+## 3. 已确认：GDK 4.1.5 基础迁移
+
+90 系列已经进入 GDK 4.1.5 迁移。
+
+现有 Dry Run 证据证明：
+
+- GDK 4.1.5 启动路径可运行
+- 能读取机器人 / 末端相关信息
+- Dry Run 模式可以执行
+- 程序能够发现实际 O10 相关硬件
+
+验证等级：
+
+DRY_RUN_PASS
+
+该结论不能扩大为：
+
+- 完整抓取已经通过
+- G2 真机机械臂运动已经完整验证
+- O10 产品抓取已经通过
+- 90 系列完整自动循环已经真机通过
+
+---
+
+## 4. 已确认：实际末端硬件发生变化
+
+运行证据表明：
+
+当前实际机器人右侧末端属于 O10 相关硬件，运行中识别到：
+
+o10_t2
+
+旧程序仍包含对原 OmniPicker / 夹爪配置的预期。
+
+因此：
+
+“原夹爪系统 → O10 灵巧手”
+
+是目前的主要迁移边界。
+
+---
+
+## 5. 已确认：91 系列已经进入 O10 真机验证
+
+目前已经进行了右侧 O10 的：
+
+- Status 读取
+- Joint State 读取
+- Joint Order / Contract 判断
+- Enable / Error 等状态检查
+- 单关节和受控动作测试
+- 可见的真机物理运动测试
+- Open / Close 表征
+
+因此：
+
+不需要重新从“O10 是否存在”“能否读取 O10”开始开发。
+
+---
+
+## 6. O10 大角度 Open / Close 当前状态
+
+目前不能写成：
+
+“完整大角度 Open / Close 已经全流程验证完成”。
+
+已知 v7 实机报告：
+
+91_g2_right_o10_terminal_large_arc_v7_fixed_report_20261201_221806.txt
+
+记录：
+
+OPEN_STAGE_01 = PASS
+
+OPEN_STAGE_02 = PASS
+
+说明：
+
+前两个 Opening Stage 已经完成执行并通过对应程序检查。
+
+但是完整流程没有完成。
+
+随后程序检测到：
+
+非目标 Thumb ABAD 偏差约：
+
+0.018154 rad
+
+而程序配置 Hard Stop：
+
+0.015 rad
+
+因此触发：
+
+HARD_BLOCKED
+
+最终进度：
+
+02 / 14
+
+---
+
+## 7. 对 v7 结果的正确解释
+
+v7 的正确结论是：
+
+PARTIALLY_VERIFIED + HARD_BLOCKED
+
+不能写成：
+
+FULL_SEQUENCE_VERIFIED
+
+也不能写成：
+
+“v7 完全失败”。
+
+已经确认：
+
+- 大角度 Opening 至少前两个阶段能够产生受控行为
+- Safety Gate 实际能够阻止后续动作
+- Thumb ABAD 出现超过阈值的非目标偏差
+
+仍未确认：
+
+- 完整 Open 全流程
+- 完整 Close 全流程
+- 最大安全开掌姿态
+- 完整握拳姿态
+- 全过程重复性
+- 产品实际抓取能力
+
+---
+
+## 8. 后续 v7 Session
+
+报告：
+
+91_g2_right_o10_terminal_large_arc_v7_fixed_report_20261202_102223.txt
+
+该 Session 停留在：
+
+00 / 14
+
+没有完成新的 Large Arc Motion Stage。
+
+因此这份报告只能作为：
+
+启动 / 状态 / Safety Check 证据。
+
+不能作为：
+
+Open / Close 已通过的证据。
+
+---
+
+## 9. v8 当前状态
+
+当前发现源码：
+
+91_g2_right_o10_terminal_large_arc_v8.py
+
+当前验证等级：
+
+CODE_EXISTS_NOT_VALIDATED
+
+在没有找到对应真机运行报告或用户实际观察证据之前：
+
+禁止将 v8 写成 VERIFIED。
+
+---
+
+## 10. 当前程序
+
+当前优先核对程序：
+
+91_g2_right_o10_terminal_large_arc_v8.py
+
+状态：
+
+CODE_EXISTS_NOT_VALIDATED
+
+---
+
+## 11. 当前技术问题
+
+当前问题已经不是：
+
+- 能不能 Import GDK
+- 能不能发现 O10
+- 能不能读取 Joint
+- O10 会不会动
+
+当前技术问题集中在：
+
+如何获得足够大、稳定并符合安全边界的右 O10 Open / Close / Product Grasp 行为。
+
+同时需要解释：
+
+为什么 v7 中非目标 Thumb ABAD 出现约 0.018154 rad 的偏差。
+
+可能原因需要实际证据区分，包括：
+
+- O10 机构耦合
+- 控制耦合
+- Joint Mapping
+- 状态回读行为
+- 目标向量计算
+- 实际非预期运动
+
+在原因没有明确之前：
+
+不要仅仅提高 0.015 rad Hard Stop 阈值来绕过 Safety Gate。
+
+---
+
+## 12. 当前开发决定
+
+下一步不要立即生成：
+
+v9
+v10
+v11
+
+首先完成：
+
+1. 读取 91_g2_right_o10_terminal_large_arc_v8.py
+2. 对比 v7 当前真机报告
+3. 明确 v8 相比 v7 修改了什么
+4. 判断 v8 是否已经针对 Thumb ABAD / Safety Gate 问题做了合理处理
+5. 如果 v8 设计正确，则优先测试 v8
+6. 如果 v8 仍存在结构问题，再开发一个整合版后继程序
+
+原则：
+
+避免为了版本号而继续生产小版本。
+
+---
+
+## 13. 灵巧手表征停止条件
+
+O10 Demo / Large Arc 开发不是无限继续。
+
+当确认：
+
+- Open 范围满足产品抓取前姿态
+- Close / Grasp 范围满足产品抓取
+- 关键 Joint 行为可预测
+- Safety Gate 边界明确
+- 重复执行稳定
+- Release 行为可用
+
+后：
+
+停止继续扩展纯演示程序。
+
+马上返回项目主线。
+
+---
+
+## 14. 回归主线后的开发任务
+
+恢复：
+
+原 90 系列 YOLO 抓取逻辑
+
+保留：
+
+YOLO
+Depth
+Stable Gate
+Camera XYZ
+TF
+Base XYZ
+产品目标计算
+G2 右臂运动框架
+
+替换：
+
+旧 OmniPicker / Gripper 控制
+
+为：
+
+O10 Open / Prepare
+→ O10 PreGrasp
+→ O10 Product Grasp
+→ Lift
+→ Release
+
+---
+
+## 15. 当前尚未完成的最终集成
+
+以下项目仍不能标记完成：
+
+- O10 完整产品抓取姿态
+- O10 抓取产品的实际可靠性
+- G2 右臂 + O10 协同 PreGrasp
+- YOLO 定位 + O10 真机抓取
+- 抓取后 Lift
+- Transfer
+- Release
+- 完整自动产品抓取循环
+
+---
+
+## 16. 不需要无理由重复的验证
+
+除非：
+
+- SDK 变化
+- 硬件变化
+- 当前运行结果冲突
+- 代码架构变化要求重新验证
+
+否则不要重新从头测试：
+
+- GDK 4.1.5 是否可启动
+- 是否存在 O10
+- O10 Status 能否读取
+- Joint State 能否读取
+- O10 是否能够产生物理运动
+
+应从：
+
+“最新未验证边界”
+
+继续。
+
+---
+
+## 17. 本文件禁止包含的另一项目状态
+
+不得写入：
+
+- dual_arm_grasping_blue_basin 当前状态
+- 蓝色料盆识别状态
+- 110～121 料盆/O10 双臂验证状态
+- 200～204 料盆视觉状态
+- TrayPose
+- 料盆 TF Calibration
+- 料盆 Stable Gate
+- 头部 23.99°
+- 双臂抓盆 PreGrasp
+
+这些属于：
+
+“双臂料盆视觉定位开发”。
+
+---
+
+## 18. 新 Session 启动方式
+
+新 Copilot 聊天首先读取：
+
+PROJECT_CONTEXT.md
+CURRENT_STATUS.md
+VERIFIED_TESTS.md
+
+然后读取：
+
+91_g2_right_o10_terminal_large_arc_v8.py
+
+以及最新相关 Report。
+
+涉及 GDK 接口问题时：
+
+再读取：
+
+GDK_SDK_4.1.5.md
+
+不要重新导入完整历史聊天作为主要上下文。
+
+---
+
+## 19. 状态过期规则
+
+如果项目目录中存在：
+
+比本文件更新日期更晚的：
+
+- 源程序
+- 真机 Report
+- JSON 报告
+- 用户确认的测试结果
+
+则：
+
+CURRENT_STATUS.md = 可能过期
+
+必须优先检查新的实际证据。
+
+不能因为本 MD 写了某个结论，就覆盖更新的真机结果。
+
+======================================================================
+SOURCE FILE: VERIFIED_TESTS.md
+======================================================================
+# VERIFIED_TESTS.md
+# G2 产品视觉抓取 - O10 灵巧手迁移真机验证记录
+
+项目 ID：
+
+g2_product_vision_grasp_o10
+
+项目根目录：
+
+C:\Users\lzhang295\OneDrive - kochind.com\OpEx\创新中心\具身智能\G2_Project\inverse_kinematicas-basice-grasping
+
+---
+
+## 1. 本文件用途
+
+本文件只记录：
+
+已经拥有实际证据支持的开发验证结果。
+
+目的：
+
+- 防止新聊天重复已经完成的测试
+- 防止把程序生成误认为真机验证
+- 防止不同版本结果混淆
+- 防止另一个 G2 项目的验证结论串入本项目
+- 快速找到当前未验证边界
+
+---
+
+## 2. 证据等级
+
+统一使用：
+
+### STATIC_CHECKED
+
+代码已经完成语法 / 静态检查。
+
+不代表运行通过。
+
+### DRY_RUN_PASS
+
+程序 Dry Run 完成。
+
+不代表机器人产生真实运动。
+
+### READ_ONLY_HARDWARE_PASS
+
+真实机器人状态读取通过。
+
+没有运动命令。
+
+### COMMAND_ACCEPTED
+
+API 接受了命令。
+
+不等于机器人实际产生期望运动。
+
+### PHYSICAL_MOTION_OBSERVED
+
+用户或可靠状态数据观察到真实物理运动。
+
+### PARTIALLY_VERIFIED
+
+流程的一部分经过真实验证。
+
+完整目标尚未完成。
+
+### FULL_SEQUENCE_VERIFIED
+
+完整目标流程经过真机验证。
+
+### HARD_BLOCKED
+
+安全逻辑主动阻断执行。
+
+### FAILED
+
+测试没有满足目标。
+
+### CODE_EXISTS_NOT_VALIDATED
+
+代码已经存在，但没有足够运行 / 真机证据。
+
+### SUPERSEDED
+
+已经被新版本和更强证据替代。
+
+---
+
+# TEST-001
+## GDK 4.1.5 产品抓取基线 Dry Run
+
+程序：
+
+90 系列 GDK 4.1.5 产品视觉抓取基线
+
+相关报告：
+
+g2_pick_gdk415_v3_report.json
+
+测试类型：
+
+GDK 4.1.5 启动 / Dry Run
+
+证据等级：
+
+DRY_RUN_PASS
+
+结果：
+
+PASS（仅限 Dry Run 范围）
+
+已经确认：
+
+- GDK 4.1.5 启动流程可以执行
+- 可以读取机器人 / 末端相关信息
+- 实际末端信息能够被发现
+- 运行过程中发现 O10 相关硬件
+- Dry Run 可以避免真实运动
+
+没有确认：
+
+- G2 完整真实运动
+- O10 产品抓取
+- 完整视觉抓取循环
+- Lift
+- Transfer
+- Release
+
+重新测试条件：
+
+- GDK 版本变化
+- 硬件变化
+- Python / ROS 环境变化
+- 后续证据发生冲突
+
+---
+
+# TEST-002
+## 右 O10 状态与 Joint 读取
+
+程序：
+
+91 系列右 O10 表征程序
+
+硬件：
+
+右侧 OmniHand O10
+
+测试类型：
+
+Read Only Hardware Probe / Joint Characterization
+
+证据等级：
+
+READ_ONLY_HARDWARE_PASS
+
+已经确认：
+
+- 可以访问右 O10 相关状态
+- 可以读取 Joint State
+- 已获得可用于开发的 Joint Order / Joint Contract 实机证据
+- 可以检查 Enable / Error / State
+
+没有确认：
+
+- 所有关节全范围运动
+- 每一个 Command 与物理角度完全一致
+- 产品抓取姿态
+- 完整 Open / Close
+
+重新测试条件：
+
+- O10 硬件变化
+- GDK 版本变化
+- Joint Contract 改变
+- 最新运行结果发生冲突
+
+---
+
+# TEST-003
+## 右 O10 受控真机物理运动
+
+程序：
+
+91 系列右 O10 Motion Characterization
+
+硬件：
+
+右 O10
+
+测试类型：
+
+受控真实运动
+
+证据等级：
+
+PHYSICAL_MOTION_OBSERVED
+
+结果：
+
+PARTIAL PASS
+
+已经确认：
+
+- 受控 O10 指令能够产生真实可见物理运动
+- 项目已经超过“只发送命令”的验证阶段
+- O10 可以进入继续做抓取姿态表征的阶段
+
+没有确认：
+
+- 每个 Joint 均完成完整表征
+- 所有 Command 值和实际物理角度完全对应
+- 完整 Open
+- 完整 Close
+- 产品抓取能力
+
+因此：
+
+不要重新从“O10 到底会不会动”开始。
+
+---
+
+# TEST-004
+## Large Arc v7 OPEN Stage 01 / 02
+
+程序：
+
+91_g2_right_o10_terminal_large_arc_v7_fixed.py
+
+报告：
+
+91_g2_right_o10_terminal_large_arc_v7_fixed_report_20261201_221806.txt
+
+硬件：
+
+右 O10
+
+测试目标：
+
+扩大手掌 Open / Close 范围
+
+证据等级：
+
+PARTIALLY_VERIFIED
+
+结果：
+
+OPEN_STAGE_01：PASS
+
+OPEN_STAGE_02：PASS
+
+完整序列：未完成
+
+已经确认：
+
+- OPEN_STAGE_01 已执行
+- OPEN_STAGE_02 已执行
+- 大角度 Opening 方向已经产生有效的受控行为
+
+没有确认：
+
+- 后续 Opening Stage
+- 完整 Open
+- 所有 Closing Stage
+- 完整 Close / Fist
+- 完整 14 Stage
+- 全序列重复性
+
+---
+
+# TEST-005
+## Large Arc v7 Safety Hard Block
+
+程序：
+
+91_g2_right_o10_terminal_large_arc_v7_fixed.py
+
+报告：
+
+91_g2_right_o10_terminal_large_arc_v7_fixed_report_20261201_221806.txt
+
+硬件：
+
+右 O10
+
+涉及 Joint：
+
+Thumb ABAD
+
+证据等级：
+
+HARD_BLOCKED
+
+观察结果：
+
+非目标偏差约：
+
+0.018154 rad
+
+程序 Hard Stop 阈值：
+
+0.015 rad
+
+最终进度：
+
+02 / 14
+
+已经确认：
+
+- Safety Gate 检测到非目标 Joint 偏差
+- 偏差超过 Hard Stop
+- 程序没有自动继续发送后续 Stage
+- 安全逻辑实际发挥作用
+
+尚不能确认偏差原因。
+
+可能需要区分：
+
+- 真实机构耦合
+- 控制耦合
+- Joint Mapping
+- 传感器 / State 回读
+- 目标向量问题
+- 实际非预期运动
+
+重要：
+
+不得为了完成 14 Stage 而直接放大 Hard Stop 阈值。
+
+---
+
+# TEST-006
+## 后续 v7 Startup / Safety Session
+
+程序：
+
+91_g2_right_o10_terminal_large_arc_v7_fixed.py
+
+报告：
+
+91_g2_right_o10_terminal_large_arc_v7_fixed_report_20261202_102223.txt
+
+硬件：
+
+右 O10
+
+最终进度：
+
+00 / 14
+
+证据等级：
+
+READ_ONLY_HARDWARE_PASS
+
+已经确认：
+
+运行进入启动 / 状态 / 安全检查阶段。
+
+本 Session 未确认：
+
+- OPEN
+- CLOSE
+- Large Arc Motion
+- 完整 Stage Sequence
+
+因此：
+
+这份报告不能被解释成：
+
+“v7 Open / Close 已完成”。
+
+---
+
+# TEST-007
+## Large Arc v8
+
+程序：
+
+91_g2_right_o10_terminal_large_arc_v8.py
+
+当前已确认 Report：
+
+未确认
+
+证据等级：
+
+CODE_EXISTS_NOT_VALIDATED
+
+已经确认：
+
+- v8 源码存在
+
+没有确认：
+
+- 实际运行成功
+- 真机打开
+- 真机关闭
+- Opening 范围
+- Closing 范围
+- Safety Gate 行为
+- 完整 Sequence
+- 重复性
+
+下一步证据至少应包含：
+
+1. PyCharm Console 输出
+2. 程序生成的 Report（如有）
+3. 用户真机观察
+4. 必要时 Joint Before / After 数据
+
+---
+
+# 3. 当前明确不能写成 FULL_SEQUENCE_VERIFIED 的功能
+
+以下功能尚不能记为完整验证：
+
+- 右 O10 完整大角度 Open
+- 右 O10 完整握拳
+- 右 O10 完整产品 Grasp Pose
+- O10 产品抓取力是否足够
+- G2 右臂 + O10 PreGrasp
+- YOLO 引导的 O10 产品抓取
+- 抓取后 Lift
+- Transfer
+- Release
+- 完整自动产品视觉抓取循环
+
+---
+
+# 4. 不需要无理由重复的基础测试
+
+除非条件变化，否则不要从头重复：
+
+- GDK 4.1.5 是否能够启动
+- 是否能够发现 O10
+- 右 O10 状态是否能够读取
+- Joint State 是否能够读取
+- O10 是否能够产生真实物理运动
+- Safety Gate 是否具有阻断能力
+
+应该继续测试：
+
+最新未验证边界。
+
+---
+
+# 5. 新测试记录规则
+
+每次完成真机测试后必须记录：
+
+测试日期：
+
+程序文件：
+
+程序版本：
+
+对应 Report：
+
+机器人：
+
+硬件侧：
+
+测试目标：
+
+用户输入：
+
+实际观察：
+
+Joint Before：
+
+Joint Target：
+
+Joint After：
+
+程序结果：
+
+证据等级：
+
+确认内容：
+
+未确认内容：
+
+是否允许进入下一阶段：
+
+---
+
+# 6. 验证升级规则
+
+示例：
+
+CODE_EXISTS_NOT_VALIDATED
+↓
+STATIC_CHECKED
+↓
+DRY_RUN_PASS
+↓
+READ_ONLY_HARDWARE_PASS
+↓
+COMMAND_ACCEPTED
+↓
+PHYSICAL_MOTION_OBSERVED
+↓
+PARTIALLY_VERIFIED
+↓
+FULL_SEQUENCE_VERIFIED
+
+并不是每个程序都必须经过所有等级。
+
+但不能跳过证据直接写：
+
+FULL_SEQUENCE_VERIFIED。
+
+---
+
+# 7. 项目隔离规则
+
+本文件只能记录：
+
+inverse_kinematicas-basice-grasping
+
+项目证据。
+
+禁止把：
+
+dual_arm_grasping_blue_basin
+
+中的测试复制成本项目 VERIFIED 结果。
+
+即使两个项目使用：
+
+同一台 G2
+同一个 O10
+同一个 GDK 4.1.5
+
+测试结论也不能自动继承。
+
+原因：
+
+硬件姿态、程序、任务目标、目标对象、初始状态和 Safety Gate 条件可能不同。
+
+---
+
+# 8. 旧测试如何处理
+
+历史证据不要删除。
+
+如果新版本已经完整覆盖旧版本：
+
+将旧测试标记为：
+
+SUPERSEDED
+
+而不是：
+
+删除。
+
+这样后续可以追溯：
+
+为什么开发从 A 变成 B。
+
+---
+
+# 9. CURRENT_STATUS 更新规则
+
+只有出现以下情况时才需要更新 CURRENT_STATUS.md：
+
+- Current Program 改变
+- Current Blocker 改变
+- 一个重要未验证项变为 VERIFIED
+- Safety 结论改变
+- 项目从 O10 表征阶段进入系统集成阶段
+- 系统集成进入真实产品抓取阶段
+
+不要因为：
+
+改了一行日志
+
+就修改 CURRENT_STATUS。
+
+这样 CURRENT_STATUS 才能保持短、准、稳定。
