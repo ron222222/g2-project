@@ -1,0 +1,173 @@
+{
+  "speed_multiplier": 2.0,
+  "error": "关节跟踪误差连续超限: 0.0803 rad > 0.0800 rad",
+  "safe_hold": {
+    "attempted": true,
+    "confirmed": true,
+    "physical_estop_required_if_motion_or_risk_remains": true,
+    "sent_hold_points": 8,
+    "hold_positions": [
+      -0.05010792203257597,
+      0.05050493446225768,
+      0.0,
+      0.0,
+      0.19382616657002474,
+      1.3394407151941767,
+      -1.4730811014610656,
+      -1.3174625155740582,
+      -2.1133040920807815,
+      -0.02398642614807118,
+      -0.263114616535096,
+      0.14010038283358045,
+      -1.248905288935415,
+      -1.3702987461001679,
+      1.1748395732401493,
+      -2.0323698276049464,
+      0.15384760706476405,
+      -0.24295211686982596,
+      -0.19670619138254547
+    ],
+    "before_error_codes": {
+      "idx01_body_joint1": 0,
+      "idx02_body_joint2": 0,
+      "idx03_body_joint3": 0,
+      "idx04_body_joint4": 0,
+      "idx05_body_joint5": 0,
+      "idx21_arm_l_joint1": 0,
+      "idx22_arm_l_joint2": 0,
+      "idx23_arm_l_joint3": 0,
+      "idx24_arm_l_joint4": 0,
+      "idx25_arm_l_joint5": 0,
+      "idx26_arm_l_joint6": 0,
+      "idx27_arm_l_joint7": 0,
+      "idx61_arm_r_joint1": 0,
+      "idx62_arm_r_joint2": 0,
+      "idx63_arm_r_joint3": 0,
+      "idx64_arm_r_joint4": 0,
+      "idx65_arm_r_joint5": 0,
+      "idx66_arm_r_joint6": 0,
+      "idx67_arm_r_joint7": 0
+    },
+    "after_error_codes": {
+      "idx01_body_joint1": 0,
+      "idx02_body_joint2": 0,
+      "idx03_body_joint3": 0,
+      "idx04_body_joint4": 0,
+      "idx05_body_joint5": 0,
+      "idx21_arm_l_joint1": 0,
+      "idx22_arm_l_joint2": 0,
+      "idx23_arm_l_joint3": 0,
+      "idx24_arm_l_joint4": 0,
+      "idx25_arm_l_joint5": 0,
+      "idx26_arm_l_joint6": 0,
+      "idx27_arm_l_joint7": 0,
+      "idx61_arm_r_joint1": 0,
+      "idx62_arm_r_joint2": 0,
+      "idx63_arm_r_joint3": 0,
+      "idx64_arm_r_joint4": 0,
+      "idx65_arm_r_joint5": 0,
+      "idx66_arm_r_joint6": 0,
+      "idx67_arm_r_joint7": 0
+    },
+    "after_positions": {
+      "idx01_body_joint1": -0.05020378067084008,
+      "idx02_body_joint2": 0.0506966517387859,
+      "idx03_body_joint3": 0.0,
+      "idx04_body_joint4": 0.0,
+      "idx05_body_joint5": 0.25450468459120457,
+      "idx21_arm_l_joint1": 1.339806683462224,
+      "idx22_arm_l_joint2": -1.4727085418693202,
+      "idx23_arm_l_joint3": -1.318173539637693,
+      "idx24_arm_l_joint4": -2.115256442160113,
+      "idx25_arm_l_joint5": -0.024654546686544807,
+      "idx26_arm_l_joint6": -0.2652016693023638,
+      "idx27_arm_l_joint7": 0.13980125657994277,
+      "idx61_arm_r_joint1": -1.2471000651905049,
+      "idx62_arm_r_joint2": -1.3699123047812407,
+      "idx63_arm_r_joint3": 1.173205644016553,
+      "idx64_arm_r_joint4": -2.0331785231015598,
+      "idx65_arm_r_joint5": 0.15285914819457025,
+      "idx66_arm_r_joint6": -0.24292323488780404,
+      "idx67_arm_r_joint7": -0.19587712270359292
+    }
+  },
+  "trace_path": "/home/isaac-workstation/g2-project/manager_dance/reports/runtime_logs/g2_v3813_fast_feedback_20261218_135733_239302.jsonl",
+  "urdf_trajectory_peaks": {
+    "idx01_body_joint1": {
+      "velocity_rad_s": 0.02500591315029478,
+      "acceleration_rad_s2": 0.02053236304651318
+    },
+    "idx02_body_joint2": {
+      "velocity_rad_s": 0.06500833269739714,
+      "acceleration_rad_s2": 0.14194534560897643
+    },
+    "idx03_body_joint3": {
+      "velocity_rad_s": 0.3477088170317527,
+      "acceleration_rad_s2": 0.7592203361772576
+    },
+    "idx04_body_joint4": {
+      "velocity_rad_s": 0.0,
+      "acceleration_rad_s2": 0.0
+    },
+    "idx05_body_joint5": {
+      "velocity_rad_s": 0.34946727674250166,
+      "acceleration_rad_s2": 0.5753372854044869
+    },
+    "idx21_arm_l_joint1": {
+      "velocity_rad_s": 0.6198508857455431,
+      "acceleration_rad_s2": 0.41059429434442407
+    },
+    "idx22_arm_l_joint2": {
+      "velocity_rad_s": 0.6782135084037355,
+      "acceleration_rad_s2": 0.5568813221845659
+    },
+    "idx23_arm_l_joint3": {
+      "velocity_rad_s": 0.6787964643081068,
+      "acceleration_rad_s2": 0.5443703267360434
+    },
+    "idx24_arm_l_joint4": {
+      "velocity_rad_s": 0.5872383877938092,
+      "acceleration_rad_s2": 1.1912100180633267
+    },
+    "idx25_arm_l_joint5": {
+      "velocity_rad_s": 0.3501031497086249,
+      "acceleration_rad_s2": 0.2874698048538349
+    },
+    "idx26_arm_l_joint6": {
+      "velocity_rad_s": 0.25091766940290583,
+      "acceleration_rad_s2": 0.5478773847117369
+    },
+    "idx27_arm_l_joint7": {
+      "velocity_rad_s": 0.2827148542723368,
+      "acceleration_rad_s2": 0.46098509068837057
+    },
+    "idx61_arm_r_joint1": {
+      "velocity_rad_s": 0.6793912020556458,
+      "acceleration_rad_s2": 0.47870155631679623
+    },
+    "idx62_arm_r_joint2": {
+      "velocity_rad_s": 0.5763411387963657,
+      "acceleration_rad_s2": 0.4767632917479503
+    },
+    "idx63_arm_r_joint3": {
+      "velocity_rad_s": 0.2900880657419558,
+      "acceleration_rad_s2": 0.3268085137680954
+    },
+    "idx64_arm_r_joint4": {
+      "velocity_rad_s": 0.6786058365973568,
+      "acceleration_rad_s2": 1.2816539173088337
+    },
+    "idx65_arm_r_joint5": {
+      "velocity_rad_s": 0.5782409768642915,
+      "acceleration_rad_s2": 1.0920990848856116
+    },
+    "idx66_arm_r_joint6": {
+      "velocity_rad_s": 0.33696805260763907,
+      "acceleration_rad_s2": 0.7357679346925439
+    },
+    "idx67_arm_r_joint7": {
+      "velocity_rad_s": 0.31964025049107114,
+      "acceleration_rad_s2": 0.6637843469725624
+    }
+  }
+}
