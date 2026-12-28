@@ -108,3 +108,61 @@ W1225 16:24:03.090863  7095 frame_data_statistics.cc:112] [aorta][Latency] /came
 W1225 16:24:09.757989  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187049757ms. sqn:270893 pub_ts:0.000000000 tcp size:81219 
 W1225 16:24:16.425313  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187056425ms. sqn:271093 pub_ts:0.000000000 tcp size:81081 
 W1225 16:24:23.093405  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187063093ms. sqn:271293 pub_ts:0.000000000 tcp size:81271 
+W1225 16:24:29.760422  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187069760ms. sqn:271493 pub_ts:0.000000000 tcp size:83713 
+W1225 16:24:36.428368  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187076428ms. sqn:271693 pub_ts:0.000000000 tcp size:83651 
+W1225 16:24:43.101420  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187083101ms. sqn:271893 pub_ts:0.000000000 tcp size:83532 
+W1225 16:24:49.777053  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187089777ms. sqn:272093 pub_ts:0.000000000 tcp size:83711 
+W1225 16:24:56.451637  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187096451ms. sqn:272293 pub_ts:0.000000000 tcp size:83634 
+W1225 16:25:03.123549  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187103123ms. sqn:272493 pub_ts:0.000000000 tcp size:83603 
+W1225 16:25:09.797024  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187109797ms. sqn:272693 pub_ts:0.000000000 tcp size:83613 
+W1225 16:25:16.472280  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187116472ms. sqn:272893 pub_ts:0.000000000 tcp size:83545 
+W1225 16:25:23.142408  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187123142ms. sqn:273093 pub_ts:0.000000000 tcp size:83496 
+W1225 16:25:29.813534  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187129813ms. sqn:273293 pub_ts:0.000000000 tcp size:83414 
+W1225 16:25:36.485456  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187136485ms. sqn:273493 pub_ts:0.000000000 tcp size:83523 
+W1225 16:25:43.155047  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187143155ms. sqn:273693 pub_ts:0.000000000 tcp size:83247 
+W1225 16:25:49.825773  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187149825ms. sqn:273893 pub_ts:0.000000000 tcp size:83111 
+W1225 16:25:56.495957  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187156495ms. sqn:274093 pub_ts:0.000000000 tcp size:83670 
+W1225 16:26:03.166455  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187163166ms. sqn:274293 pub_ts:0.000000000 tcp size:83513 
+W1225 16:26:09.837589  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187169837ms. sqn:274493 pub_ts:0.000000000 tcp size:83527 
+W1225 16:26:16.507385  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187176507ms. sqn:274693 pub_ts:0.000000000 tcp size:83639 
+W1225 16:26:23.177295  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187183177ms. sqn:274893 pub_ts:0.000000000 tcp size:83603 
+W1225 16:26:29.846894  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187189846ms. sqn:275093 pub_ts:0.000000000 tcp size:83515 
+W1225 16:26:36.516724  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187196516ms. sqn:275293 pub_ts:0.000000000 tcp size:83528 
+W1225 16:26:43.185204  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187203185ms. sqn:275493 pub_ts:0.000000000 tcp size:83567 
+W1225 16:26:49.856401  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187209856ms. sqn:275693 pub_ts:0.000000000 tcp size:83627 
+W1225 16:26:56.524405  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187216524ms. sqn:275893 pub_ts:0.000000000 tcp size:83551 
+W1225 16:27:03.193408  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187223193ms. sqn:276093 pub_ts:0.000000000 tcp size:83517 
+W1225 16:27:09.861765  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187229861ms. sqn:276293 pub_ts:0.000000000 tcp size:83386 
+W1225 16:27:16.531405  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187236531ms. sqn:276493 pub_ts:0.000000000 tcp size:83553 
+W1225 16:27:23.199738  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187243199ms. sqn:276693 pub_ts:0.000000000 tcp size:83114 
+W1225 16:27:29.871348  7095 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798187249871ms. sqn:276893 pub_ts:0.000000000 tcp size:83401 
+I1225 16:27:34.808092  7011 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___camera__head_color release.
+I1225 16:27:34.808104  7011 dynamic_object.cpp:503] [cosine_internal][DynamicObject] close  success.
+I1225 16:27:34.808106  7011 dynamic_object_manager.cpp:58] [cosine_internal][DynamicObject] bus_buffer___camera__head_color erase so[]
+I1225 16:27:34.808109  7011 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:aaf9e44f-8dc0-4dcf-bcd4-30d3ca20ff03-2515219504367417955
+I1225 16:27:34.808259  7095 communicator_manager.cc:46] [aorta]sub-loop2379-0 exit
+I1225 16:27:34.808313  7011 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/camera/head_colorhttp://10.42.1.101:2379 release.
+I1225 16:27:34.808319  7011 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /camera/head_color
+I1225 16:27:34.808320  7011 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1225 16:27:34.808321  7011 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1225 16:27:34.808341  7011 cosine_bus_manager.cpp:374] [cosine_internal][CosineBusManager] release.
+I1225 16:27:34.808346  7011 scheduler.cpp:144] [cosine_internal]Shutdown: Stopping 1 processor threads
+I1225 16:27:34.808347  7011 processor.cpp:73] [cosine_internal]processor 7084 stopping... waiting for thread to join...
+I1225 16:27:34.808354  7084 processor.cpp:60] [cosine_internal]processor_tid: 7084 stopped
+I1225 16:27:34.808372  7011 scheduler.cpp:148] [cosine_internal]Shutdown: All processor threads stopped
+I1225 16:27:34.808374  7011 scheduler.cpp:161] [cosine_internal]Shutdown: Force releasing locks for 0 coroutines
+I1225 16:27:34.808377  7011 aorta_component.cpp:140] [cosine_internal][AortaComponent] release.
+I1225 16:27:34.808393  7094 executor_impl.cc:197] [aorta]aorta-task0 stop spinning
+I1225 16:27:34.808419  7088 executor_impl.cc:184] [aorta]aorta-dispatch1 stop spinning
+I1225 16:27:34.808418  7089 executor_impl.cc:184] [aorta]aorta-dispatch2 stop spinning
+I1225 16:27:34.808537  7087 executor_impl.cc:184] [aorta]aorta-dispatch0 stop spinning
+I1225 16:27:34.808565  7091 executor_impl.cc:184] [aorta]aorta-dispatch4 stop spinning
+I1225 16:27:34.808590  7090 executor_impl.cc:184] [aorta]aorta-dispatch3 stop spinning
+I1225 16:27:34.808566  7092 executor_impl.cc:184] [aorta]aorta-dispatch5 stop spinning
+I1225 16:27:34.808712  7011 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/GDK
+I1225 16:27:34.808722  7011 sensors.cpp:111] [GDK]Camera destructor
+I1225 16:27:35.096699  7011 aorta_component.cpp:140] [cosine_internal][AortaComponent] release.
+I1225 16:27:35.096712  7011 aorta_component.cpp:35] [cosine_internal][AortaComponent] destruct. aorta_map_ size:0 ,aorta_callback_info_map_ size:0
+I1225 16:27:35.096714  7011 aorta_resource_loader.cpp:31] [cosine_internal][AortaResourceLoader] destruct.
+I1225 16:27:35.096719  7011 dynamic_object.cpp:505] [cosine_internal][DynamicObject] keeping libdynamic_aorta.so loaded for safety (detached mode).
+I1225 16:27:35.096727  7011 cosine_bus_manager.cpp:228] [cosine_internal][CosineBusManager] destruct.

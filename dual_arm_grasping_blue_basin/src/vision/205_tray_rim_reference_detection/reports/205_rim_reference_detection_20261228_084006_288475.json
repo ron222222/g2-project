@@ -1,0 +1,143 @@
+{
+  "program": "205_g2_tray_rim_reference_detection_v1",
+  "stage": 205,
+  "mode": "tray_rim_reference_detection",
+  "created_at_utc": "2026-12-28T08:40:06.287Z",
+  "session_started_at_utc": "2026-12-28T08:39:59.592Z",
+  "session_ended_at_utc": "2026-12-28T08:40:06.287Z",
+  "stop_reason": "signal_stop_requested",
+  "status": "COMPLETE",
+  "output_contract": {
+    "target": "midpoints of the two 440 mm long tray rim edges",
+    "labels": [
+      "left_reference_px",
+      "right_reference_px"
+    ],
+    "coordinate_system": "HeadColor image pixels",
+    "robot_target": false,
+    "depth_used": false,
+    "tf_used": false,
+    "base_xyz_available": false
+  },
+  "safety_boundary": "READ_ONLY_HEAD_COLOR; NO_DEPTH; NO_TF; NO_ROBOT_ARM_O10_BASE_HEAD_MOTION",
+  "gdk_target_version": "4.1.5",
+  "gdk_runtime": {
+    "python_executable": "/usr/bin/python3.10",
+    "python_version": "3.10.12",
+    "python_no_user_site": "1",
+    "python_path": "/home/isaac-workstation/.cache/agibot/app/gdk/lib:/home/isaac-workstation/.local/lib/python3.10/site-packages",
+    "ld_library_path": "/home/isaac-workstation/.local/lib/python3.10/site-packages/cv2/../../lib64:/home/isaac-workstation/.cache/agibot/app/lib:/home/isaac-workstation/.cache/agibot/app/gdk/build_dep/cpp/x86_64/lib",
+    "locator_ip": "10.42.1.11",
+    "aorta_discovery_uri": "http://10.42.1.101:2379",
+    "aorta_dispatcher_thread_num": "6",
+    "gdk_module_file": "/home/isaac-workstation/.cache/agibot/app/gdk/lib/agibot_gdk/__init__.py",
+    "expected_gdk_module_file": "/home/isaac-workstation/.cache/agibot/app/gdk/lib/agibot_gdk/__init__.py",
+    "bootstrap_marker": "1"
+  },
+  "manual_head_pitch_prerequisite_deg": 19.99,
+  "model_path": "/home/isaac-workstation/g2-project/dual_arm_grasping_blue_basin/src/vision/201_yolo_detection/models/tray/best.pt",
+  "configuration": {
+    "confidence_threshold": 0.5,
+    "detector": {
+      "green_h_min": 25,
+      "green_h_max": 100,
+      "saturation_min": 42,
+      "value_min": 28,
+      "min_contour_area_ratio": 0.08,
+      "max_contour_area_ratio": 1.0,
+      "min_solidity": 0.72,
+      "min_aspect_ratio": 1.05,
+      "max_aspect_ratio": 2.6,
+      "min_reference_x_separation_ratio": 0.12,
+      "max_reference_vertical_slope": 1.75
+    }
+  },
+  "statistics": {
+    "frames": 105,
+    "yolo_detected_frames": 105,
+    "geometry_valid_frames": 94,
+    "geometry_valid_ratio": 0.8952380952380953,
+    "reject_counts": {
+      "no_plausible_tray_contour": 11
+    },
+    "reference_separation_px": {
+      "count": 94,
+      "minimum": 110.38533640380437,
+      "mean": 117.65100068250199,
+      "median": 118.17309868020612,
+      "maximum": 119.3114231375709,
+      "population_std": 1.5078669647666683
+    },
+    "pixel_aspect_ratio": {
+      "count": 94,
+      "minimum": 1.0520681451159695,
+      "mean": 1.0824191987985925,
+      "median": 1.0706494342987654,
+      "maximum": 1.2537690001662931,
+      "population_std": 0.032653918280893555
+    }
+  },
+  "latest_valid_result": {
+    "stage": 205,
+    "timestamp_ns": 1798447206224698468,
+    "detected": true,
+    "geometry_valid": true,
+    "confidence": 0.9448213577270508,
+    "bbox_rgb": [
+      217,
+      108,
+      373,
+      234
+    ],
+    "contour_area_ratio": 0.6192029767040552,
+    "mask_coverage_ratio": 0.6294219154443486,
+    "contour_solidity": 0.9662557327386713,
+    "rotated_box_corners_px": [
+      [
+        264.6520195007324,
+        85.64920425415039
+      ],
+      [
+        372.2198486328125,
+        132.2619285583496
+      ],
+      [
+        321.77642822265625,
+        248.66978454589844
+      ],
+      [
+        214.2086067199707,
+        202.05706787109375
+      ]
+    ],
+    "long_edge_lengths_px": [
+      126.86736222643583,
+      126.86736619332491
+    ],
+    "short_edge_lengths_px": [
+      117.23302256036578,
+      117.23303259426355
+    ],
+    "pixel_aspect_ratio": 1.0821810249767538,
+    "long_axis_angle_deg": 113.42869496911366,
+    "left_reference_px": [
+      239.43031311035156,
+      143.85313606262207
+    ],
+    "right_reference_px": [
+      346.9981384277344,
+      190.46585655212402
+    ],
+    "reference_separation_px": 117.23302757731466,
+    "reference_horizontal_separation_px": 107.56782531738281,
+    "method": "yolo_bbox_plus_green_contour_min_area_rect",
+    "safety_boundary": "READ_ONLY_HEAD_COLOR; NO_DEPTH; NO_TF; NO_MOTION",
+    "reject_reason": null
+  },
+  "interpretation_notes": [
+    "Stage 205 verifies RGB rim geometry only; it does not authorize robot motion.",
+    "Stage 206 must independently validate Depth in two rim ROIs and reject background and basin-bottom surfaces.",
+    "Stage 207 must convert both accepted points to Base XYZ and validate spacing, height difference, and stability.",
+    "Stage 204 Stable Gate must finally accept or reject both points together."
+  ]
+}

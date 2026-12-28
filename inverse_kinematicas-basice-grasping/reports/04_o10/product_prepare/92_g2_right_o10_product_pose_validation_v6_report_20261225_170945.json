@@ -1,0 +1,142 @@
+{
+  "program": "92_g2_right_o10_product_pose_validation_v6.py",
+  "time_utc": "2026-12-25T09:09:43.950746+00:00",
+  "project": "g2_product_vision_grasp_o10",
+  "mode": "READ_ONLY_HARDWARE",
+  "status": "HARD_BLOCKED",
+  "verification": "READ_ONLY_HARDWARE_PASS",
+  "commands_sent": 0,
+  "may_issue_motion": false,
+  "may_start_arm_approach": false,
+  "blockers": [
+    "O10_PRODUCT_PREPARE_TARGET_NOT_VERIFIED",
+    "O10_GRASP_RELEASE_NOT_VERIFIED",
+    "O10_TOOL_TCP_AND_APPROACH_CLEARANCE_NOT_VERIFIED",
+    "90_TO_93_LIVE_DATA_HANDOFF_NOT_VALIDATED"
+  ],
+  "capture": {
+    "before": {
+      "names": [
+        "idx71_hand_r_thumb_roll_joint",
+        "idx72_hand_r_thumb_abad_joint",
+        "idx73_hand_r_thumb_mcp_joint",
+        "idx76_hand_r_index_abad_joint",
+        "idx77_hand_r_index_pip_joint",
+        "idx79_hand_r_middle_pip_joint",
+        "idx81_hand_r_ring_abad_joint",
+        "idx82_hand_r_ring_pip_joint",
+        "idx84_hand_r_pinky_abad_joint",
+        "idx85_hand_r_pinky_pip_joint"
+      ],
+      "positions_rad": [
+        0.005656738281250004,
+        -0.81026611328125,
+        0.8358553965401767,
+        -0.0821484375,
+        0.7647928864304524,
+        1.403479403226779,
+        0.08072509765625001,
+        1.3940054066283774,
+        0.09374755859375,
+        1.425796442981345
+      ],
+      "velocities_rad_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "controlled": true,
+      "end_type": "1"
+    },
+    "after": {
+      "names": [
+        "idx71_hand_r_thumb_roll_joint",
+        "idx72_hand_r_thumb_abad_joint",
+        "idx73_hand_r_thumb_mcp_joint",
+        "idx76_hand_r_index_abad_joint",
+        "idx77_hand_r_index_pip_joint",
+        "idx79_hand_r_middle_pip_joint",
+        "idx81_hand_r_ring_abad_joint",
+        "idx82_hand_r_ring_pip_joint",
+        "idx84_hand_r_pinky_abad_joint",
+        "idx85_hand_r_pinky_pip_joint"
+      ],
+      "positions_rad": [
+        0.005656738281250004,
+        -0.81026611328125,
+        0.8358553965401767,
+        -0.0814453125,
+        0.7647928864304524,
+        1.403479403226779,
+        0.08072509765625001,
+        1.3940054066283774,
+        0.0941650390625,
+        1.425796442981345
+      ],
+      "velocities_rad_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "controlled": true,
+      "end_type": "1"
+    },
+    "evaluation": {
+      "pips": {
+        "idx77_hand_r_index_pip_joint": {
+          "current_rad": 0.7647928864304524,
+          "session_delta_rad": 0.0
+        },
+        "idx79_hand_r_middle_pip_joint": {
+          "current_rad": 1.403479403226779,
+          "session_delta_rad": 0.0
+        },
+        "idx82_hand_r_ring_pip_joint": {
+          "current_rad": 1.3940054066283774,
+          "session_delta_rad": 0.0
+        },
+        "idx85_hand_r_pinky_pip_joint": {
+          "current_rad": 1.425796442981345,
+          "session_delta_rad": 0.0
+        }
+      },
+      "thumb_mcp_rad": 0.8358553965401767,
+      "thumb_abad_rad": -0.81026611328125,
+      "thumb_abad_session_delta_rad": 0.0,
+      "thumb_abad_session_delta_within_0_015_rad": true,
+      "candidate_positions_rad": [
+        0.005656738281250004,
+        -0.81026611328125,
+        0.8358553965401767,
+        -0.0814453125,
+        0.7647928864304524,
+        1.403479403226779,
+        0.08072509765625001,
+        1.3940054066283774,
+        0.0941650390625,
+        1.425796442981345
+      ],
+      "candidate_only_not_approved": true,
+      "historical_92_v3_pip_motion_observed_rad": "approximately 0.034 to 0.036, NOT a target",
+      "product_prepare_verified": false,
+      "may_issue_motion": false,
+      "may_start_arm_approach": false
+    }
+  },
+  "reason": "Joint readback validated; Product Prepare target remains unverified. No motion permitted.",
+  "gdk_released": true
+}
