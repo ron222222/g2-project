@@ -1,0 +1,159 @@
+{
+  "program": "92_g2_right_arm_o10_pose_capture_v1",
+  "label": "PRODUCT_RELEASE",
+  "captured_at_utc": "2026-12-30T03:38:50.324967+00:00",
+  "verification": "READ_ONLY_HARDWARE_CAPTURE_CANDIDATE",
+  "approved_for_motion": false,
+  "operator_observation": "no contact",
+  "toolbox_control_source": "UNVERIFIED_EXTERNAL_CONTROLLER",
+  "blockers": [
+    "O10_PRODUCT_PREPARE_TARGET_NOT_VERIFIED",
+    "O10_GRASP_RELEASE_NOT_VERIFIED",
+    "O10_TOOL_TCP_AND_APPROACH_CLEARANCE_NOT_VERIFIED",
+    "90_TO_93_LIVE_DATA_HANDOFF_NOT_VALIDATED"
+  ],
+  "pose": {
+    "capture_started_ns": 1798601918096392780,
+    "capture_finished_ns": 1798601918096712269,
+    "capture_window_ms": 0.319489,
+    "right_arm": {
+      "timestamp_ns": 1798601917945640704,
+      "joints": [
+        {
+          "name": "idx61_arm_r_joint1",
+          "position_rad": 0.044470063093388384,
+          "velocity_rad_s": 0.0003102416222374182,
+          "error_code": 0,
+          "readout_field": "motor_position"
+        },
+        {
+          "name": "idx62_arm_r_joint2",
+          "position_rad": -1.4257602908683153,
+          "velocity_rad_s": 0.00030280141594200935,
+          "error_code": 0,
+          "readout_field": "motor_position"
+        },
+        {
+          "name": "idx63_arm_r_joint3",
+          "position_rad": -0.6163692997493257,
+          "velocity_rad_s": 0.0005569069313519199,
+          "error_code": 0,
+          "readout_field": "motor_position"
+        },
+        {
+          "name": "idx64_arm_r_joint4",
+          "position_rad": -1.2348850940214497,
+          "velocity_rad_s": 0.0003083541068148246,
+          "error_code": 0,
+          "readout_field": "motor_position"
+        },
+        {
+          "name": "idx65_arm_r_joint5",
+          "position_rad": 0.26086242114863234,
+          "velocity_rad_s": 0.00047876978496899506,
+          "error_code": 0,
+          "readout_field": "motor_position"
+        },
+        {
+          "name": "idx66_arm_r_joint6",
+          "position_rad": -0.0041745849035319076,
+          "velocity_rad_s": -5.632585705517589e-05,
+          "error_code": 0,
+          "readout_field": "motor_position"
+        },
+        {
+          "name": "idx67_arm_r_joint7",
+          "position_rad": 0.4145164829811749,
+          "velocity_rad_s": -0.0007160574380950551,
+          "error_code": 0,
+          "readout_field": "motor_position"
+        }
+      ]
+    },
+    "right_o10": {
+      "joints": [
+        {
+          "name": "idx71_hand_r_thumb_roll_joint",
+          "raw_name": "idx71_hand_r_thumb_roll_joint",
+          "position_rad": 0.4209033203125001,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx72_hand_r_thumb_abad_joint",
+          "raw_name": "idx72_hand_r_thumb_abad_joint",
+          "position_rad": -1.6288598632812499,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx73_hand_r_thumb_mcp_joint",
+          "raw_name": "idx73_hand_r_thumb_mcp_joint",
+          "position_rad": 0.26167300581161806,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx76_hand_r_index_abad_joint",
+          "raw_name": "idx76_hand_r_index_abad_joint",
+          "position_rad": -0.14835937500000002,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx77_hand_r_index_pip_joint",
+          "raw_name": "idx77_hand_r_index_pip_joint ",
+          "position_rad": 0.5936131715398643,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx79_hand_r_middle_pip_joint",
+          "raw_name": "idx79_hand_r_middle_pip_joint",
+          "position_rad": 0.6949797614146718,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx81_hand_r_ring_abad_joint",
+          "raw_name": "idx81_hand_r_ring_abad_joint",
+          "position_rad": 0.08869384765625,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx82_hand_r_ring_pip_joint",
+          "raw_name": "idx82_hand_r_ring_pip_joint",
+          "position_rad": 0.6818512651268064,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx84_hand_r_pinky_abad_joint",
+          "raw_name": "idx84_hand_r_pinky_abad_joint",
+          "position_rad": 0.18568603515625,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx85_hand_r_pinky_pip_joint",
+          "raw_name": "idx85_hand_r_pinky_pip_joint",
+          "position_rad": 0.631948137634201,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        }
+      ]
+    },
+    "two_sample_max_delta_rad": 1.018659116952536e-05
+  }
+}
