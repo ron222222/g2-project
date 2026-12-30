@@ -1,0 +1,19 @@
+{
+  "program": "205_g2_tray_rim_reference_detection_v5",
+  "source_file": "/home/oai/share/G2_Project/dual_arm_grasping_blue_basin/src/vision/205_tray_rim_reference_detection/205_g2_tray_rim_reference_detection_v5.py",
+  "tests": {
+    "v4_fail_closed_regression": "PASS",
+    "two_markers_accepted": "PASS",
+    "pixel_roi_sample": "PASS",
+    "gui_slider_update_invalid_guard_save": "PASS",
+    "gui_mask_visualization_mock": "PASS",
+    "no_unsafe_fallback": "PASS"
+  },
+  "tested_python": "/opt/pyvenv/bin/python",
+  "opencv": "4.11.0",
+  "numpy": "1.26.4",
+  "physical_camera_test": "NOT_RUN",
+  "GDK_4_1_5_test": "NOT_RUN",
+  "robot_motion_test": "NOT_RUN",
+  "verification_status": "MOCK_VERIFIED_NOT_REAL_ROBOT_VERIFIED"
+}
