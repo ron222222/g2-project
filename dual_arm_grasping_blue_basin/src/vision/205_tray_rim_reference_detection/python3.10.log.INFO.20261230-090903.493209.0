@@ -1,0 +1,342 @@
+Log file created at: 2026/12/30 09:09:03
+Running on machine: isaac-workstation
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I1230 09:09:03.702977 493209 dylog_impl.cpp:641] [DYLOG] set dylog default level to INFO
+W1230 09:09:03.702996 493209 dylog_impl.cpp:681] [DYLOG] can't find available soc record file with path : /proc/device-tree/model, use s1
+I1230 09:09:03.702999 493209 dylog_impl.cpp:690] [DYLOG] soc num : s1
+I1230 09:09:03.703002 493209 dylog_impl.cpp:695] [DYLOG] can't read scene_mode, use sud
+W1230 09:09:03.703006 493209 dylog_impl.cpp:757] [DYLOG] can't find available json config file with path : /home/agi/app/conf/scene_server/dylog_sud_default.json, use default.
+I1230 09:09:03.703050 493209 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/cosine_internal
+I1230 09:09:03.706272 493209 cosine_bus_manager.cpp:306] [cosine_internal][CosineBusManager] initial cosine_bus_config:
+I1230 09:09:03.707108 493209 cosine_bus_global_sync.cpp:30] [cosine_internal][BusGlobalSync] set default middleware name:aorta
+I1230 09:09:03.707127 493209 scheduler_classic.cpp:28] [cosine_internal]Proc number set to be: 1
+I1230 09:09:03.707653 493209 dynamic_object.cpp:521] [cosine_internal][DynamicObject] open libdynamic_aorta.so success.
+I1230 09:09:03.707762 493209 dynamic_object.cpp:581] [cosine_internal][DynamicObject] Successfully enumerated 66 symbols in libdynamic_aorta.so
+I1230 09:09:03.707765 493209 resource_loader.cpp:13] [cosine_internal][ResourceLoader] Attempting to load function: aorta_get_object
+I1230 09:09:03.707767 493209 resource_loader.cpp:17] [cosine_internal][ResourceLoader] Trying address() method for C++ symbol: aorta_get_object
+I1230 09:09:03.707770 493209 resource_loader.cpp:20] [cosine_internal][ResourceLoader] Successfully loaded C++ symbol: aorta_get_object
+I1230 09:09:03.707772 493209 resource_loader.cpp:13] [cosine_internal][ResourceLoader] Attempting to load function: aorta_call_object_func
+I1230 09:09:03.707773 493209 resource_loader.cpp:17] [cosine_internal][ResourceLoader] Trying address() method for C++ symbol: aorta_call_object_func
+I1230 09:09:03.707775 493209 resource_loader.cpp:20] [cosine_internal][ResourceLoader] Successfully loaded C++ symbol: aorta_call_object_func
+I1230 09:09:03.707777 493209 resource_loader.cpp:13] [cosine_internal][ResourceLoader] Attempting to load function: aorta_clean_up
+I1230 09:09:03.707779 493209 resource_loader.cpp:17] [cosine_internal][ResourceLoader] Trying address() method for C++ symbol: aorta_clean_up
+I1230 09:09:03.707787 493209 resource_loader.cpp:25] [cosine_internal][ResourceLoader] C++ symbol failed, trying c_address() method for C symbol: aorta_clean_up
+I1230 09:09:03.707788 493209 resource_loader.cpp:28] [cosine_internal][ResourceLoader] Successfully loaded C symbol: aorta_clean_up
+I1230 09:09:03.707792 493209 aorta_component.cpp:85] [cosine_internal][AortaComponent] use env var [LOCATOR_IP]:10.42.1.11
+I1230 09:09:03.707794 493209 aorta_component.cpp:100] [cosine_internal][AortaComponent] use env var [AORTA_DISCOVERY_URI]:http://10.42.1.101:2379
+I1230 09:09:03.707796 493209 aorta_component.cpp:106] [cosine_internal][AortaComponent] use env var [AORTA_DISPATCHER_THREAD_NUM]:6
+I1230 09:09:03.707798 493209 aorta_component.cpp:496] [cosine_internal][AortaComponent] locator_ip: 10.42.1.11; Check network before domain init 
+I1230 09:09:03.707813 493209 aorta_component.cpp:515] [cosine_internal][AortaComponent] Network check start. locator_ip: 10.42.1.11, timeout: 60 seconds , check_start_time: 1798592943
+I1230 09:09:03.707821 493209 aorta_component.cpp:526] [cosine_internal][AortaComponent] locator_ip: 10.42.1.11; network is ready.
+I1230 09:09:03.707844 493209 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/aorta
+I1230 09:09:03.707899 493209 os.cc:88] [aorta]Got host_id from system files: 607f2788553644599e19b319b3e3f373
+I1230 09:09:03.708004 493209 diagnosis.cc:223] [aorta]diagnosis is disabled, tcp client will not be started
+I1230 09:09:03.708025 493209 message_monitor_config.cc:398] [aorta]run in  mode
+I1230 09:09:03.708578 493209 domain_impl.cc:58] [aorta]aorta version:13d7ed3265
+I1230 09:09:03.708595 493209 json_comm.cc:35] [aorta]file path:  not exist.
+I1230 09:09:03.708602 493209 message_monitor_config.cc:398] [aorta]run in  mode
+W1230 09:09:03.708611 493209 transport_config.cc:91] [aorta]Failed to open the file /home/agi/app/conf/aorta/function/aorta_transport_conf.json
+I1230 09:09:03.708630 493209 discovery_factory.cc:14] [aorta]type:1, host:10.42.1.101, port:2379, ttl:15, minor_cycle:100, major_cycle:3
+I1230 09:09:03.708833 493209 config.cc:53] [aorta]AORTA_IP_MASK not set.
+I1230 09:09:03.708835 493209 discovery.cc:245] [aorta]get ip masks empty.
+I1230 09:09:03.708838 493209 config.cc:200] [aorta]AORTA_EXTRA_LOCAL_IPS not set.
+I1230 09:09:03.708840 493209 discovery.cc:266] [aorta]local_publisher_ips_ empty.
+I1230 09:09:03.708849 493209 config.cc:124] [aorta]ip match, ip:127.0.0.1
+I1230 09:09:03.708851 493209 config.cc:124] [aorta]ip match, ip:172.20.10.2
+I1230 09:09:03.708856 493209 discovery.cc:275] [aorta]default emplace ip:10.42.1.11
+I1230 09:09:03.708858 493209 centralized_discovery.cc:55] [aorta]lease_ttl_:15
+I1230 09:09:03.709299 493209 aorta_component.cpp:561] [cosine_internal][AortaComponent] aorta create domain success. uri:http://10.42.1.101:2379
+I1230 09:09:03.709357 493209 aorta_component.cpp:447] [cosine_internal][AortaComponent] aorta domain created node: python3.10_S1 , domain_uri:http://10.42.1.101:2379
+I1230 09:09:03.709360 493209 aorta_component.cpp:126] [cosine_internal][AortaComponent] aorta component init success. node:python3.10_S1, uri:http://10.42.1.101:2379, locator_kind(1:shm,2:tcp,3:udp):2, locator_ip:10.42.1.11, locator_port:0, aorta_dispatcher_thread_num:6
+I1230 09:09:03.709450 493303 processor.cpp:40] [cosine_internal]processor_tid: 493303
+I1230 09:09:03.709483 493310 executor_impl.cc:91] [aorta]aorta-dispatch4 start spinning
+I1230 09:09:03.711133 493309 executor_impl.cc:91] [aorta]aorta-dispatch3 start spinning
+I1230 09:09:03.711140 493307 executor_impl.cc:91] [aorta]aorta-dispatch1 start spinning
+I1230 09:09:03.711611 493306 executor_impl.cc:91] [aorta]aorta-dispatch0 start spinning
+I1230 09:09:03.711639 493308 executor_impl.cc:91] [aorta]aorta-dispatch2 start spinning
+I1230 09:09:03.712102 493311 executor_impl.cc:91] [aorta]aorta-dispatch5 start spinning
+I1230 09:09:03.717794 493209 node_impl.cc:616] [aorta]Created Client for Service /gdk/config_service, uid:9bac7fdb-4fb3-4928-888d-87b9e1cbaf16-519830475201435545 topic_uid:-1
+I1230 09:09:03.717806 493209 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /gdk/config_service with req type: /gdk/config_service_req and res type: /gdk/config_service_res
+I1230 09:09:03.717809 493209 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /gdk/config_service with middleware: aorta
+I1230 09:09:03.717840 493209 node_impl.cc:616] [aorta]Created Client for Service /gdk/camera_conf_service, uid:622b7f43-087e-4a23-ad52-e622fe065177-11138036430348969529 topic_uid:-1
+I1230 09:09:03.717842 493209 aorta_client.cpp:81] [cosine_internal][AortaClient] Created client for service /gdk/camera_conf_service with req type: /gdk/camera_conf_service_req and res type: /gdk/camera_conf_service_res
+I1230 09:09:03.717844 493209 cosine_bus_manager.cpp:1037] [cosine_internal][CosineBusManager] create client strategy success: /gdk/camera_conf_service with middleware: aorta
+I1230 09:09:03.717849 493313 executor_impl.cc:188] [aorta]aorta-task0 start spinning
+I1230 09:09:03.727114 493305 centralized_discovery.cc:1110] [aorta]poll thread: revision:1130
+I1230 09:09:03.727162 493305 centralized_discovery.cc:1123] [aorta]inotify_fd_:13 inotify_watch_:-1 inotify_watch_path:/home/agi/app/conf/aorta/function
+I1230 09:09:03.728266 493305 centralized_discovery.cc:615] [aorta]grant lease for node python3.10_S1 lease_id = 7587899911799334169
+I1230 09:09:03.729224 493305 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1230 09:09:03.729502 493312 tcp_client.cc:43] [aorta][Client][/gdk/config_service]Receive new channel to 10.42.1.101:46225
+I1230 09:09:03.729537 493305 client_impl.cc:87] [aorta][Client][/gdk/config_service]Connect to 10.42.1.101:46225 successfully
+I1230 09:09:03.730189 493305 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1230 09:09:03.730332 493312 tcp_client.cc:43] [aorta][Client][/gdk/camera_conf_service]Receive new channel to 10.42.1.101:33871
+I1230 09:09:03.730345 493305 client_impl.cc:87] [aorta][Client][/gdk/camera_conf_service]Connect to 10.42.1.101:33871 successfully
+I1230 09:09:03.731124 493305 watch_state.cc:54] [aorta]watch connect success.
+I1230 09:09:03.731742 493305 centralized_discovery.cc:1615] [aorta]recv watch response created.
+I1230 09:09:03.733033 493209 client_impl.cc:31] [aorta][Client][/gdk/config_service]The tcp client is connected!
+I1230 09:09:03.733057 493209 client_impl.cc:31] [aorta][Client][/gdk/camera_conf_service]The tcp client is connected!
+I1230 09:09:03.733124 493209 cosine_bus_manager.cpp:604] [cosine_internal][CosineBusManager] create default subscriber. topic name:/camera/head_color
+I1230 09:09:03.733130 493209 aorta_component.cpp:174] [cosine_internal][AortaComponent] callback_name:/camera/head_colorhttp://10.42.1.101:2379
+I1230 09:09:03.733176 493209 dynamic_object.cpp:521] [cosine_internal][DynamicObject] open  success.
+I1230 09:09:03.733204 493209 buffered_data_export.cpp:115] [cosine_internal]successfully create buffer [bus_buffer___camera__head_color, type CosineDataPacket, block num 5, valid_time 0, transfer_type 0, data_size 0, mem_type 0, lib_name , ext_data_size 0, is_protobuf 0, enable_event_sync_subscriber 1], buffer id = 1
+I1230 09:09:03.733217 493209 cosine_bus_message_buffer.cpp:45] [cosine_internal][CosineBusMessageBuffer] create buffer success. name:bus_buffer___camera__head_color, type:CosineDataPacket, size:5
+I1230 09:09:03.733271 493209 node_impl.cc:344] [aorta]CreateSubscriber topic:/camera/head_color, uid:e75a59fa-b1a8-4d23-a525-010f9a05aa21-2515219504367417955 topic_uid:-1
+I1230 09:09:03.733426 493209 aorta_component.cpp:326] [cosine_internal][AortaComponent] aorta node create subscriber. node: python3.10_S1, topic:/camera/head_color, type:CosineDataPacket, qos:(history:1, depth:5, reliability:1, durability:2), uri:http://10.42.1.101:2379
+I1230 09:09:03.733434 493209 aorta_subscriber.hpp:96] [cosine_internal][AortaSubscriber] initial. topic:/camera/head_color, uri:
+I1230 09:09:03.733490 493305 centralized_discovery.cc:733] [aorta]subscriber uid:e75a59fa-b1a8-4d23-a525-010f9a05aa21-2515219504367417955 topic:/camera/head_color
+I1230 09:09:03.734254 493305 topology_rule.cc:233] [aorta]Subnet match found. Original pub_ip: 10.42.1.101 sub_ip: 10.42.1.11 using matched pub_ip: 10.42.1.101 sub_ip: 10.42.1.11
+I1230 09:09:03.736811 493314 tcp_subscriber.cc:127] [aorta]subscriber connect to publisher success, topic /camera/head_color, local 10.42.1.11:41709, peer 10.42.1.101:34777
+W1230 09:09:03.759617 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592943759ms. sqn:23497 pub_ts:0.000000000 tcp size:91313 
+W1230 09:09:03.789634 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592943789ms. sqn:23498 pub_ts:0.000000000 tcp size:91182 
+W1230 09:09:03.821192 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592943821ms. sqn:23499 pub_ts:0.000000000 tcp size:91358 
+W1230 09:09:03.854436 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592943854ms. sqn:23500 pub_ts:0.000000000 tcp size:91240 
+W1230 09:09:03.886862 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592943886ms. sqn:23501 pub_ts:0.000000000 tcp size:91494 
+W1230 09:09:03.923920 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592943923ms. sqn:23502 pub_ts:0.000000000 tcp size:91391 
+W1230 09:09:04.089175 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592944089ms. sqn:23507 pub_ts:0.000000000 tcp size:90506 
+W1230 09:09:10.753003 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592950752ms. sqn:23707 pub_ts:0.000000000 tcp size:90476 
+W1230 09:09:17.421523 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592957421ms. sqn:23907 pub_ts:0.000000000 tcp size:90622 
+W1230 09:09:24.084607 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592964084ms. sqn:24107 pub_ts:0.000000000 tcp size:81619 
+W1230 09:09:30.752949 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592970752ms. sqn:24307 pub_ts:0.000000000 tcp size:82066 
+W1230 09:09:37.417867 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592977417ms. sqn:24507 pub_ts:0.000000000 tcp size:80848 
+W1230 09:09:44.084926 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592984084ms. sqn:24707 pub_ts:0.000000000 tcp size:81256 
+W1230 09:09:50.750363 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592990750ms. sqn:24907 pub_ts:0.000000000 tcp size:81513 
+W1230 09:09:57.417418 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798592997417ms. sqn:25107 pub_ts:0.000000000 tcp size:81084 
+W1230 09:10:04.084357 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593004084ms. sqn:25307 pub_ts:0.000000000 tcp size:80605 
+W1230 09:10:10.749274 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593010749ms. sqn:25507 pub_ts:0.000000000 tcp size:79733 
+W1230 09:10:17.416756 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593017416ms. sqn:25707 pub_ts:0.000000000 tcp size:81474 
+W1230 09:10:24.083092 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593024083ms. sqn:25907 pub_ts:0.000000000 tcp size:79290 
+W1230 09:10:30.750945 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593030750ms. sqn:26107 pub_ts:0.000000000 tcp size:80024 
+W1230 09:10:37.415812 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593037415ms. sqn:26307 pub_ts:0.000000000 tcp size:78567 
+W1230 09:10:44.081516 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593044081ms. sqn:26507 pub_ts:0.000000000 tcp size:77853 
+W1230 09:10:50.748034 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593050748ms. sqn:26707 pub_ts:0.000000000 tcp size:78860 
+W1230 09:10:57.417680 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593057417ms. sqn:26907 pub_ts:0.000000000 tcp size:78580 
+W1230 09:11:04.081406 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593064081ms. sqn:27107 pub_ts:0.000000000 tcp size:76358 
+W1230 09:11:10.748382 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593070748ms. sqn:27307 pub_ts:0.000000000 tcp size:80267 
+W1230 09:11:17.415832 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593077415ms. sqn:27507 pub_ts:0.000000000 tcp size:78334 
+W1230 09:11:24.084532 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593084084ms. sqn:27707 pub_ts:0.000000000 tcp size:79532 
+W1230 09:11:30.747457 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593090747ms. sqn:27907 pub_ts:0.000000000 tcp size:79756 
+W1230 09:11:37.417255 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593097417ms. sqn:28107 pub_ts:0.000000000 tcp size:79297 
+W1230 09:11:44.085002 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593104084ms. sqn:28307 pub_ts:0.000000000 tcp size:79647 
+W1230 09:11:50.750506 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593110750ms. sqn:28507 pub_ts:0.000000000 tcp size:79153 
+W1230 09:11:57.415329 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593117415ms. sqn:28707 pub_ts:0.000000000 tcp size:77591 
+W1230 09:12:04.082198 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593124082ms. sqn:28907 pub_ts:0.000000000 tcp size:81074 
+W1230 09:12:10.752106 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593130752ms. sqn:29107 pub_ts:0.000000000 tcp size:80748 
+W1230 09:12:17.415400 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593137415ms. sqn:29307 pub_ts:0.000000000 tcp size:81453 
+W1230 09:12:24.084705 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593144084ms. sqn:29507 pub_ts:0.000000000 tcp size:80553 
+W1230 09:12:30.749696 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593150749ms. sqn:29707 pub_ts:0.000000000 tcp size:80622 
+W1230 09:12:37.419008 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593157418ms. sqn:29907 pub_ts:0.000000000 tcp size:80788 
+W1230 09:12:44.083889 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593164083ms. sqn:30107 pub_ts:0.000000000 tcp size:80860 
+W1230 09:12:50.748049 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593170748ms. sqn:30307 pub_ts:0.000000000 tcp size:80586 
+W1230 09:12:57.416859 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593177416ms. sqn:30507 pub_ts:0.000000000 tcp size:80684 
+W1230 09:13:04.083029 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593184082ms. sqn:30707 pub_ts:0.000000000 tcp size:80903 
+W1230 09:13:10.750901 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593190750ms. sqn:30907 pub_ts:0.000000000 tcp size:80733 
+W1230 09:13:17.418665 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593197418ms. sqn:31107 pub_ts:0.000000000 tcp size:80678 
+W1230 09:13:24.082464 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593204082ms. sqn:31307 pub_ts:0.000000000 tcp size:80857 
+W1230 09:13:30.748716 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593210748ms. sqn:31507 pub_ts:0.000000000 tcp size:80660 
+W1230 09:13:37.418692 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593217418ms. sqn:31707 pub_ts:0.000000000 tcp size:80590 
+W1230 09:13:44.085187 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593224085ms. sqn:31907 pub_ts:0.000000000 tcp size:80616 
+W1230 09:13:50.749166 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593230749ms. sqn:32107 pub_ts:0.000000000 tcp size:81514 
+W1230 09:13:57.415006 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593237414ms. sqn:32307 pub_ts:0.000000000 tcp size:80670 
+I1230 09:14:03.705150 493302 dylog_impl.cpp:414] [DYLOG] log frequency: aorta:93 cosine_internal:36 
+I1230 09:14:03.705199 493302 dylog_impl.cpp:293] [DYLOG] register dsd_name : dyblog/log_frequency
+W1230 09:14:04.082399 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593244082ms. sqn:32507 pub_ts:0.000000000 tcp size:80622 
+W1230 09:14:10.748898 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593250748ms. sqn:32707 pub_ts:0.000000000 tcp size:80657 
+W1230 09:14:17.414939 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593257414ms. sqn:32907 pub_ts:0.000000000 tcp size:81564 
+W1230 09:14:24.083681 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593264083ms. sqn:33107 pub_ts:0.000000000 tcp size:80984 
+W1230 09:14:30.752379 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593270752ms. sqn:33307 pub_ts:0.000000000 tcp size:80829 
+W1230 09:14:37.417649 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593277417ms. sqn:33507 pub_ts:0.000000000 tcp size:81103 
+W1230 09:14:44.081853 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593284081ms. sqn:33707 pub_ts:0.000000000 tcp size:80737 
+W1230 09:14:50.750728 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593290750ms. sqn:33907 pub_ts:0.000000000 tcp size:80741 
+W1230 09:14:57.419405 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593297419ms. sqn:34107 pub_ts:0.000000000 tcp size:80764 
+W1230 09:15:04.083564 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593304083ms. sqn:34307 pub_ts:0.000000000 tcp size:80752 
+W1230 09:15:10.753378 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593310753ms. sqn:34507 pub_ts:0.000000000 tcp size:80844 
+W1230 09:15:17.423089 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593317423ms. sqn:34707 pub_ts:0.000000000 tcp size:81140 
+W1230 09:15:24.087998 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593324087ms. sqn:34907 pub_ts:0.000000000 tcp size:80778 
+W1230 09:15:30.758621 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593330758ms. sqn:35107 pub_ts:0.000000000 tcp size:80828 
+W1230 09:15:37.424789 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593337424ms. sqn:35307 pub_ts:0.000000000 tcp size:80495 
+W1230 09:15:44.094784 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593344094ms. sqn:35507 pub_ts:0.000000000 tcp size:80025 
+W1230 09:15:50.759714 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593350759ms. sqn:35707 pub_ts:0.000000000 tcp size:80395 
+W1230 09:15:57.431486 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593357431ms. sqn:35907 pub_ts:0.000000000 tcp size:80054 
+W1230 09:16:04.098769 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593364098ms. sqn:36107 pub_ts:0.000000000 tcp size:80242 
+W1230 09:16:10.762595 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593370762ms. sqn:36307 pub_ts:0.000000000 tcp size:80466 
+W1230 09:16:17.432586 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593377432ms. sqn:36507 pub_ts:0.000000000 tcp size:80493 
+W1230 09:16:24.096616 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593384096ms. sqn:36707 pub_ts:0.000000000 tcp size:80415 
+W1230 09:16:30.763082 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593390763ms. sqn:36907 pub_ts:0.000000000 tcp size:80214 
+W1230 09:16:37.430948 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593397430ms. sqn:37107 pub_ts:0.000000000 tcp size:80490 
+W1230 09:16:44.100229 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593404100ms. sqn:37307 pub_ts:0.000000000 tcp size:80773 
+W1230 09:16:50.764509 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593410764ms. sqn:37507 pub_ts:0.000000000 tcp size:80282 
+W1230 09:16:57.429446 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593417429ms. sqn:37707 pub_ts:0.000000000 tcp size:80087 
+W1230 09:17:04.098457 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593424098ms. sqn:37907 pub_ts:0.000000000 tcp size:80318 
+W1230 09:17:10.764585 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593430764ms. sqn:38107 pub_ts:0.000000000 tcp size:80616 
+W1230 09:17:17.433382 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593437433ms. sqn:38307 pub_ts:0.000000000 tcp size:80701 
+W1230 09:17:24.101809 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593444101ms. sqn:38507 pub_ts:0.000000000 tcp size:80281 
+W1230 09:17:30.765910 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593450765ms. sqn:38707 pub_ts:0.000000000 tcp size:80461 
+W1230 09:17:37.431911 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593457431ms. sqn:38907 pub_ts:0.000000000 tcp size:80541 
+W1230 09:17:44.100773 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593464100ms. sqn:39107 pub_ts:0.000000000 tcp size:81355 
+W1230 09:17:50.770388 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593470770ms. sqn:39307 pub_ts:0.000000000 tcp size:80758 
+W1230 09:17:57.435990 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593477435ms. sqn:39507 pub_ts:0.000000000 tcp size:80828 
+W1230 09:18:04.100811 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593484100ms. sqn:39707 pub_ts:0.000000000 tcp size:81361 
+W1230 09:18:10.766625 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593490766ms. sqn:39907 pub_ts:0.000000000 tcp size:80576 
+W1230 09:18:17.436679 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593497436ms. sqn:40107 pub_ts:0.000000000 tcp size:80148 
+W1230 09:18:24.103704 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593504103ms. sqn:40307 pub_ts:0.000000000 tcp size:80416 
+W1230 09:18:30.770004 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593510769ms. sqn:40507 pub_ts:0.000000000 tcp size:80533 
+W1230 09:18:37.435132 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593517435ms. sqn:40707 pub_ts:0.000000000 tcp size:80698 
+W1230 09:18:44.101089 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593524101ms. sqn:40907 pub_ts:0.000000000 tcp size:81062 
+W1230 09:18:50.768085 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593530768ms. sqn:41107 pub_ts:0.000000000 tcp size:81631 
+W1230 09:18:57.437678 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593537437ms. sqn:41307 pub_ts:0.000000000 tcp size:80748 
+I1230 09:19:03.705305 493302 dylog_impl.cpp:414] [DYLOG] log frequency: aorta:45 cosine_internal:0 
+W1230 09:19:04.100814 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593544100ms. sqn:41507 pub_ts:0.000000000 tcp size:80929 
+W1230 09:19:10.767963 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593550767ms. sqn:41707 pub_ts:0.000000000 tcp size:80879 
+W1230 09:19:17.438472 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593557438ms. sqn:41907 pub_ts:0.000000000 tcp size:80787 
+W1230 09:19:24.104274 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593564104ms. sqn:42107 pub_ts:0.000000000 tcp size:81143 
+W1230 09:19:30.767776 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593570767ms. sqn:42307 pub_ts:0.000000000 tcp size:81093 
+W1230 09:19:37.436607 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593577436ms. sqn:42507 pub_ts:0.000000000 tcp size:81349 
+W1230 09:19:44.104070 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593584104ms. sqn:42707 pub_ts:0.000000000 tcp size:80442 
+W1230 09:19:50.768007 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593590767ms. sqn:42907 pub_ts:0.000000000 tcp size:81477 
+W1230 09:19:57.435292 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593597435ms. sqn:43107 pub_ts:0.000000000 tcp size:81673 
+W1230 09:20:04.101912 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593604101ms. sqn:43307 pub_ts:0.000000000 tcp size:80477 
+W1230 09:20:10.768821 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593610768ms. sqn:43507 pub_ts:0.000000000 tcp size:80440 
+W1230 09:20:17.437387 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593617437ms. sqn:43707 pub_ts:0.000000000 tcp size:80946 
+W1230 09:20:24.105166 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593624105ms. sqn:43907 pub_ts:0.000000000 tcp size:80772 
+W1230 09:20:30.770162 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593630770ms. sqn:44107 pub_ts:0.000000000 tcp size:80769 
+W1230 09:20:37.435132 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593637435ms. sqn:44307 pub_ts:0.000000000 tcp size:80624 
+W1230 09:20:44.105238 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593644105ms. sqn:44507 pub_ts:0.000000000 tcp size:80618 
+W1230 09:20:50.772435 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593650772ms. sqn:44707 pub_ts:0.000000000 tcp size:80766 
+W1230 09:20:57.438378 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593657438ms. sqn:44907 pub_ts:0.000000000 tcp size:81496 
+W1230 09:21:04.102815 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593664102ms. sqn:45107 pub_ts:0.000000000 tcp size:81159 
+W1230 09:21:10.769515 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593670769ms. sqn:45307 pub_ts:0.000000000 tcp size:80658 
+W1230 09:21:17.435467 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593677435ms. sqn:45507 pub_ts:0.000000000 tcp size:80837 
+W1230 09:21:24.102978 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593684102ms. sqn:45707 pub_ts:0.000000000 tcp size:81418 
+W1230 09:21:30.769146 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593690769ms. sqn:45907 pub_ts:0.000000000 tcp size:80856 
+W1230 09:21:37.438827 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593697438ms. sqn:46107 pub_ts:0.000000000 tcp size:81140 
+W1230 09:21:44.104555 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593704104ms. sqn:46307 pub_ts:0.000000000 tcp size:81838 
+W1230 09:21:50.769189 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593710769ms. sqn:46507 pub_ts:0.000000000 tcp size:80849 
+W1230 09:21:57.436995 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593717436ms. sqn:46707 pub_ts:0.000000000 tcp size:81382 
+W1230 09:22:04.106057 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593724106ms. sqn:46907 pub_ts:0.000000000 tcp size:81061 
+W1230 09:22:10.769261 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593730769ms. sqn:47107 pub_ts:0.000000000 tcp size:80869 
+W1230 09:22:17.439532 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593737439ms. sqn:47307 pub_ts:0.000000000 tcp size:80891 
+W1230 09:22:24.102874 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593744102ms. sqn:47507 pub_ts:0.000000000 tcp size:81983 
+W1230 09:22:30.770905 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593750770ms. sqn:47707 pub_ts:0.000000000 tcp size:81210 
+W1230 09:22:37.439972 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593757439ms. sqn:47907 pub_ts:0.000000000 tcp size:80923 
+W1230 09:22:44.105978 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593764105ms. sqn:48107 pub_ts:0.000000000 tcp size:80661 
+W1230 09:22:50.770542 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593770770ms. sqn:48307 pub_ts:0.000000000 tcp size:79770 
+W1230 09:22:57.440171 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593777440ms. sqn:48507 pub_ts:0.000000000 tcp size:79705 
+W1230 09:23:04.103147 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593784103ms. sqn:48707 pub_ts:0.000000000 tcp size:80213 
+W1230 09:23:10.769402 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593790769ms. sqn:48907 pub_ts:0.000000000 tcp size:80515 
+W1230 09:23:17.437463 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593797437ms. sqn:49107 pub_ts:0.000000000 tcp size:80784 
+W1230 09:23:24.105593 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593804105ms. sqn:49307 pub_ts:0.000000000 tcp size:80791 
+W1230 09:23:30.769878 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593810769ms. sqn:49507 pub_ts:0.000000000 tcp size:80897 
+W1230 09:23:37.436884 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593817436ms. sqn:49707 pub_ts:0.000000000 tcp size:80794 
+W1230 09:23:44.102319 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593824102ms. sqn:49907 pub_ts:0.000000000 tcp size:79826 
+W1230 09:23:50.768155 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593830768ms. sqn:50107 pub_ts:0.000000000 tcp size:80784 
+W1230 09:23:57.436332 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593837436ms. sqn:50307 pub_ts:0.000000000 tcp size:80654 
+I1230 09:24:03.705395 493302 dylog_impl.cpp:414] [DYLOG] log frequency: aorta:45 cosine_internal:0 
+W1230 09:24:04.098063 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593844098ms. sqn:50507 pub_ts:0.000000000 tcp size:81479 
+W1230 09:24:10.764370 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593850764ms. sqn:50707 pub_ts:0.000000000 tcp size:81534 
+W1230 09:24:17.429724 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593857429ms. sqn:50907 pub_ts:0.000000000 tcp size:81121 
+W1230 09:24:24.098822 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593864098ms. sqn:51107 pub_ts:0.000000000 tcp size:81706 
+W1230 09:24:30.761032 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593870761ms. sqn:51307 pub_ts:0.000000000 tcp size:81417 
+W1230 09:24:37.430866 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593877430ms. sqn:51507 pub_ts:0.000000000 tcp size:81561 
+W1230 09:24:44.093109 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593884093ms. sqn:51707 pub_ts:0.000000000 tcp size:81728 
+W1230 09:24:50.761261 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593890761ms. sqn:51907 pub_ts:0.000000000 tcp size:81037 
+W1230 09:24:57.425262 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593897425ms. sqn:52107 pub_ts:0.000000000 tcp size:81612 
+W1230 09:25:04.092653 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593904092ms. sqn:52307 pub_ts:0.000000000 tcp size:81617 
+W1230 09:25:10.755138 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593910755ms. sqn:52507 pub_ts:0.000000000 tcp size:81117 
+W1230 09:25:17.425284 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593917425ms. sqn:52707 pub_ts:0.000000000 tcp size:80898 
+W1230 09:25:24.087352 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593924087ms. sqn:52907 pub_ts:0.000000000 tcp size:81283 
+W1230 09:25:30.752349 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593930752ms. sqn:53107 pub_ts:0.000000000 tcp size:81275 
+W1230 09:25:37.419560 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593937419ms. sqn:53307 pub_ts:0.000000000 tcp size:81905 
+W1230 09:25:44.084404 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593944084ms. sqn:53507 pub_ts:0.000000000 tcp size:81541 
+W1230 09:25:50.749769 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593950749ms. sqn:53707 pub_ts:0.000000000 tcp size:80770 
+W1230 09:25:57.420980 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593957420ms. sqn:53907 pub_ts:0.000000000 tcp size:81073 
+W1230 09:26:04.087183 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593964087ms. sqn:54107 pub_ts:0.000000000 tcp size:81286 
+W1230 09:26:10.753583 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593970753ms. sqn:54307 pub_ts:0.000000000 tcp size:81046 
+W1230 09:26:17.420290 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593977420ms. sqn:54507 pub_ts:0.000000000 tcp size:81041 
+W1230 09:26:24.087584 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593984087ms. sqn:54707 pub_ts:0.000000000 tcp size:81722 
+W1230 09:26:30.753618 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593990753ms. sqn:54907 pub_ts:0.000000000 tcp size:80964 
+W1230 09:26:37.419306 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798593997419ms. sqn:55107 pub_ts:0.000000000 tcp size:81606 
+W1230 09:26:44.084142 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594004084ms. sqn:55307 pub_ts:0.000000000 tcp size:80997 
+W1230 09:26:50.749750 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594010749ms. sqn:55507 pub_ts:0.000000000 tcp size:81315 
+W1230 09:26:57.420095 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594017420ms. sqn:55707 pub_ts:0.000000000 tcp size:81553 
+W1230 09:27:04.084228 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594024084ms. sqn:55907 pub_ts:0.000000000 tcp size:81967 
+W1230 09:27:10.751609 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594030751ms. sqn:56107 pub_ts:0.000000000 tcp size:81507 
+W1230 09:27:17.416584 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594037416ms. sqn:56307 pub_ts:0.000000000 tcp size:81869 
+W1230 09:27:24.083318 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594044083ms. sqn:56507 pub_ts:0.000000000 tcp size:80854 
+W1230 09:27:30.751420 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594050751ms. sqn:56707 pub_ts:0.000000000 tcp size:81797 
+W1230 09:27:37.419422 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594057419ms. sqn:56907 pub_ts:0.000000000 tcp size:81105 
+W1230 09:27:44.083511 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594064083ms. sqn:57107 pub_ts:0.000000000 tcp size:81066 
+W1230 09:27:50.750042 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594070750ms. sqn:57307 pub_ts:0.000000000 tcp size:81291 
+W1230 09:27:57.419211 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594077419ms. sqn:57507 pub_ts:0.000000000 tcp size:81592 
+W1230 09:28:04.083559 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594084083ms. sqn:57707 pub_ts:0.000000000 tcp size:80950 
+W1230 09:28:10.749919 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594090749ms. sqn:57907 pub_ts:0.000000000 tcp size:82293 
+W1230 09:28:17.419256 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594097419ms. sqn:58107 pub_ts:0.000000000 tcp size:81512 
+W1230 09:28:24.085286 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594104085ms. sqn:58307 pub_ts:0.000000000 tcp size:81431 
+W1230 09:28:30.749619 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594110749ms. sqn:58507 pub_ts:0.000000000 tcp size:81542 
+W1230 09:28:37.418846 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594117418ms. sqn:58707 pub_ts:0.000000000 tcp size:81395 
+W1230 09:28:44.082122 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594124082ms. sqn:58907 pub_ts:0.000000000 tcp size:81626 
+W1230 09:28:50.751724 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594130751ms. sqn:59107 pub_ts:0.000000000 tcp size:81246 
+W1230 09:28:57.419164 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594137419ms. sqn:59307 pub_ts:0.000000000 tcp size:81512 
+I1230 09:29:03.705498 493302 dylog_impl.cpp:414] [DYLOG] log frequency: aorta:45 cosine_internal:0 
+W1230 09:29:04.086789 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594144086ms. sqn:59507 pub_ts:0.000000000 tcp size:82133 
+W1230 09:29:10.750093 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594150750ms. sqn:59707 pub_ts:0.000000000 tcp size:81339 
+W1230 09:29:17.417701 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594157417ms. sqn:59907 pub_ts:0.000000000 tcp size:81179 
+W1230 09:29:24.082549 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594164082ms. sqn:60107 pub_ts:0.000000000 tcp size:81145 
+W1230 09:29:30.752194 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594170752ms. sqn:60307 pub_ts:0.000000000 tcp size:81381 
+W1230 09:29:37.415524 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594177415ms. sqn:60507 pub_ts:0.000000000 tcp size:81300 
+W1230 09:29:44.085927 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594184085ms. sqn:60707 pub_ts:0.000000000 tcp size:82085 
+W1230 09:29:50.752238 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594190752ms. sqn:60907 pub_ts:0.000000000 tcp size:81536 
+W1230 09:29:57.417618 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594197417ms. sqn:61107 pub_ts:0.000000000 tcp size:81542 
+W1230 09:30:04.084525 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594204084ms. sqn:61307 pub_ts:0.000000000 tcp size:82192 
+W1230 09:30:10.751637 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594210751ms. sqn:61507 pub_ts:0.000000000 tcp size:81161 
+W1230 09:30:17.417763 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594217417ms. sqn:61707 pub_ts:0.000000000 tcp size:81521 
+W1230 09:30:24.084666 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594224084ms. sqn:61907 pub_ts:0.000000000 tcp size:81424 
+W1230 09:30:30.748553 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594230748ms. sqn:62107 pub_ts:0.000000000 tcp size:81599 
+W1230 09:30:37.418596 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594237418ms. sqn:62307 pub_ts:0.000000000 tcp size:81817 
+W1230 09:30:44.085772 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594244085ms. sqn:62507 pub_ts:0.000000000 tcp size:81803 
+W1230 09:30:50.751993 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594250751ms. sqn:62707 pub_ts:0.000000000 tcp size:81218 
+W1230 09:30:57.416288 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594257416ms. sqn:62907 pub_ts:0.000000000 tcp size:82224 
+W1230 09:31:04.081738 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594264081ms. sqn:63107 pub_ts:0.000000000 tcp size:81620 
+W1230 09:31:10.748687 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594270748ms. sqn:63307 pub_ts:0.000000000 tcp size:82012 
+W1230 09:31:17.418057 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594277418ms. sqn:63507 pub_ts:0.000000000 tcp size:80932 
+W1230 09:31:24.083635 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594284083ms. sqn:63707 pub_ts:0.000000000 tcp size:81767 
+W1230 09:31:30.751044 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594290751ms. sqn:63907 pub_ts:0.000000000 tcp size:81702 
+W1230 09:31:37.415086 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594297415ms. sqn:64107 pub_ts:0.000000000 tcp size:81794 
+W1230 09:31:44.083992 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594304083ms. sqn:64307 pub_ts:0.000000000 tcp size:82176 
+W1230 09:31:50.747371 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594310747ms. sqn:64507 pub_ts:0.000000000 tcp size:82836 
+W1230 09:31:57.414705 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594317414ms. sqn:64707 pub_ts:0.000000000 tcp size:82513 
+W1230 09:32:04.084343 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594324084ms. sqn:64907 pub_ts:0.000000000 tcp size:82174 
+W1230 09:32:10.748670 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594330748ms. sqn:65107 pub_ts:0.000000000 tcp size:81799 
+W1230 09:32:17.415601 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594337415ms. sqn:65307 pub_ts:0.000000000 tcp size:78424 
+W1230 09:32:24.082327 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594344082ms. sqn:65507 pub_ts:0.000000000 tcp size:78997 
+W1230 09:32:30.752250 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594350752ms. sqn:65707 pub_ts:0.000000000 tcp size:78895 
+W1230 09:32:37.416333 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594357416ms. sqn:65907 pub_ts:0.000000000 tcp size:79955 
+W1230 09:32:44.082229 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594364082ms. sqn:66107 pub_ts:0.000000000 tcp size:78603 
+W1230 09:32:50.752099 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594370752ms. sqn:66307 pub_ts:0.000000000 tcp size:80314 
+W1230 09:32:57.419867 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594377419ms. sqn:66507 pub_ts:0.000000000 tcp size:80321 
+W1230 09:33:04.086381 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594384086ms. sqn:66707 pub_ts:0.000000000 tcp size:80530 
+W1230 09:33:10.752617 493314 frame_data_statistics.cc:112] [aorta][Latency] /camera/head_color end to end latency is 1798594390752ms. sqn:66907 pub_ts:0.000000000 tcp size:80858 
+I1230 09:33:14.531669 493209 cosine_bus_message_buffer.cpp:147] [cosine_internal][CosineBusMessageBuffer] buffer:bus_buffer___camera__head_color release.
+I1230 09:33:14.531683 493209 dynamic_object.cpp:503] [cosine_internal][DynamicObject] close  success.
+I1230 09:33:14.531685 493209 dynamic_object_manager.cpp:58] [cosine_internal][DynamicObject] bus_buffer___camera__head_color erase so[]
+I1230 09:33:14.531689 493209 subscriber_impl.cc:40] [aorta]Subscriber destory, UnRegisterSubscriber uid:e75a59fa-b1a8-4d23-a525-010f9a05aa21-2515219504367417955
+I1230 09:33:14.531790 493314 communicator_manager.cc:46] [aorta]sub-loop2379-0 exit
+I1230 09:33:14.531831 493209 aorta_component.cpp:410] [cosine_internal][AortaComponent] aorta subscriber:/camera/head_colorhttp://10.42.1.101:2379 release.
+I1230 09:33:14.531836 493209 subscriber_strategy.cpp:86] [cosine_internal][Subscriber] Bus subscriber destruct: /camera/head_color
+I1230 09:33:14.531836 493209 subscriber_strategy.cpp:90] [cosine_internal][Subscriber] Bus subscriber destruct ...
+I1230 09:33:14.531836 493209 subscriber_strategy.cpp:96] [cosine_internal][Subscriber] Bus subscriber destruct finish.
+I1230 09:33:14.531853 493209 cosine_bus_manager.cpp:374] [cosine_internal][CosineBusManager] release.
+I1230 09:33:14.531857 493209 scheduler.cpp:144] [cosine_internal]Shutdown: Stopping 1 processor threads
+I1230 09:33:14.531859 493209 processor.cpp:73] [cosine_internal]processor 493303 stopping... waiting for thread to join...
+I1230 09:33:14.531864 493303 processor.cpp:60] [cosine_internal]processor_tid: 493303 stopped
+I1230 09:33:14.531879 493209 scheduler.cpp:148] [cosine_internal]Shutdown: All processor threads stopped
+I1230 09:33:14.531880 493209 scheduler.cpp:161] [cosine_internal]Shutdown: Force releasing locks for 0 coroutines
+I1230 09:33:14.531883 493209 aorta_component.cpp:140] [cosine_internal][AortaComponent] release.
+I1230 09:33:14.531896 493313 executor_impl.cc:197] [aorta]aorta-task0 stop spinning
+I1230 09:33:14.531911 493306 executor_impl.cc:184] [aorta]aorta-dispatch0 stop spinning
+I1230 09:33:14.531915 493310 executor_impl.cc:184] [aorta]aorta-dispatch4 stop spinning
+I1230 09:33:14.531917 493309 executor_impl.cc:184] [aorta]aorta-dispatch3 stop spinning
+I1230 09:33:14.531919 493307 executor_impl.cc:184] [aorta]aorta-dispatch1 stop spinning
+I1230 09:33:14.531917 493308 executor_impl.cc:184] [aorta]aorta-dispatch2 stop spinning
+I1230 09:33:14.531950 493311 executor_impl.cc:184] [aorta]aorta-dispatch5 stop spinning
+I1230 09:33:14.532020 493209 dylog_impl.cpp:293] [DYLOG] register dsd_name : dylog/python3.10/GDK
+I1230 09:33:14.532028 493209 sensors.cpp:111] [GDK]Camera destructor
