@@ -1,0 +1,239 @@
+{
+  "program": "93_g2_yolo_o10_product_grasp_control_v2",
+  "generated_utc": "2026-12-30T08:50:29.715012+00:00",
+  "mode": "READ_ONLY",
+  "status": "HARD_BLOCKED_FOR_MOTION",
+  "motion_commands_sent": 0,
+  "may_issue_motion": false,
+  "source": {
+    "PRODUCT_PREPARE": {
+      "file": "92_g2_arm_o10_product_prepare_20261230_032718_777096.json",
+      "sha256": "d61a92ddb11851cd8a0064052ba3eabe6d57a99481276e8ec7021cfc500f634d"
+    },
+    "PRODUCT_GRASP": {
+      "file": "92_g2_arm_o10_product_grasp_20261230_033641_132308.json",
+      "sha256": "c2e7d0354f42defbfe3be0b9c0b5895d43f629b851eb5450de92aedb2fad9c87"
+    },
+    "PRODUCT_RELEASE": {
+      "file": "92_g2_arm_o10_product_release_20261230_033850_324826.json",
+      "sha256": "ffe9932a19f802fbf890b0cc4a31ade2a6593cb7417e13967a5e9a2a538573d3"
+    }
+  },
+  "limit_conflicts": [
+    {
+      "pose": "PRODUCT_GRASP",
+      "joint": "idx84_hand_r_pinky_abad_joint",
+      "value_rad": 0.18568603515625,
+      "min_rad": 0,
+      "max_rad": 0.1850049007113989,
+      "reason": "OUTSIDE_V4_SDK_LIMIT"
+    },
+    {
+      "pose": "PRODUCT_RELEASE",
+      "joint": "idx84_hand_r_pinky_abad_joint",
+      "value_rad": 0.18568603515625,
+      "min_rad": 0,
+      "max_rad": 0.1850049007113989,
+      "reason": "OUTSIDE_V4_SDK_LIMIT"
+    }
+  ],
+  "blockers": [
+    "O10_PRODUCT_PREPARE_TARGET_NOT_VERIFIED",
+    "O10_GRASP_RELEASE_NOT_VERIFIED",
+    "O10_TOOL_TCP_AND_APPROACH_CLEARANCE_NOT_VERIFIED",
+    "90_TO_93_LIVE_DATA_HANDOFF_NOT_VALIDATED",
+    "GDK_RIGHT_ARM_MOTION_BINDING_NOT_VERIFIED",
+    "O10_PINKY_ABAD_LIMIT_CONFLICT"
+  ],
+  "live": {
+    "arm": [
+      {
+        "name": "idx61_arm_r_joint1",
+        "position_rad": -1.5720348964388653,
+        "velocity_rad_s": 0.0009979363947231294,
+        "error_code": 0
+      },
+      {
+        "name": "idx62_arm_r_joint2",
+        "position_rad": -1.5684289929676547,
+        "velocity_rad_s": -0.00033570810016130096,
+        "error_code": 0
+      },
+      {
+        "name": "idx63_arm_r_joint3",
+        "position_rad": 1.5715478575387114,
+        "velocity_rad_s": 0.00010965565788401264,
+        "error_code": 0
+      },
+      {
+        "name": "idx64_arm_r_joint4",
+        "position_rad": -1.5707947688456587,
+        "velocity_rad_s": -0.0007923969507421766,
+        "error_code": 0
+      },
+      {
+        "name": "idx65_arm_r_joint5",
+        "position_rad": 0.0037018072310155913,
+        "velocity_rad_s": -0.00046175218560338873,
+        "error_code": 0
+      },
+      {
+        "name": "idx66_arm_r_joint6",
+        "position_rad": -0.005001496422001511,
+        "velocity_rad_s": 0.00030991205605252094,
+        "error_code": 0
+      },
+      {
+        "name": "idx67_arm_r_joint7",
+        "position_rad": -0.002076266964853026,
+        "velocity_rad_s": 0.00044749095796601444,
+        "error_code": 0
+      }
+    ],
+    "hand": [
+      {
+        "name": "idx71_hand_r_thumb_roll_joint",
+        "position_rad": 0.42314941406250006,
+        "velocity_rad_s": 0.0,
+        "enabled": true,
+        "error_code": 0
+      },
+      {
+        "name": "idx72_hand_r_thumb_abad_joint",
+        "position_rad": -1.64,
+        "velocity_rad_s": 0.0,
+        "enabled": true,
+        "error_code": 0
+      },
+      {
+        "name": "idx73_hand_r_thumb_mcp_joint",
+        "position_rad": 0.26081543217472214,
+        "velocity_rad_s": 0.0,
+        "enabled": true,
+        "error_code": 0
+      },
+      {
+        "name": "idx76_hand_r_index_abad_joint",
+        "position_rad": -0.14906250000000001,
+        "velocity_rad_s": 0.0,
+        "enabled": true,
+        "error_code": 0
+      },
+      {
+        "name": "idx77_hand_r_index_pip_joint",
+        "position_rad": 0.5915777962982671,
+        "velocity_rad_s": 0.0,
+        "enabled": true,
+        "error_code": 0
+      },
+      {
+        "name": "idx79_hand_r_middle_pip_joint",
+        "position_rad": 0.6949797614146718,
+        "velocity_rad_s": 0.0,
+        "enabled": true,
+        "error_code": 0
+      },
+      {
+        "name": "idx81_hand_r_ring_abad_joint",
+        "position_rad": 0.08869384765625,
+        "velocity_rad_s": 0.0,
+        "enabled": true,
+        "error_code": 0
+      },
+      {
+        "name": "idx82_hand_r_ring_pip_joint",
+        "position_rad": 0.6818512651268064,
+        "velocity_rad_s": 0.0,
+        "enabled": true,
+        "error_code": 0
+      },
+      {
+        "name": "idx84_hand_r_pinky_abad_joint",
+        "position_rad": 0.18614990234375,
+        "velocity_rad_s": 0.0,
+        "enabled": true,
+        "error_code": 0
+      },
+      {
+        "name": "idx85_hand_r_pinky_pip_joint",
+        "position_rad": 0.6314479842749929,
+        "velocity_rad_s": 0.0,
+        "enabled": true,
+        "error_code": 0
+      }
+    ],
+    "timestamp_utc": "2026-12-30T08:50:30.867635+00:00"
+  },
+  "errors": [],
+  "target_error_rad": {
+    "PRODUCT_PREPARE": {
+      "right_arm": [
+        1.59596674,
+        0.50349214,
+        -1.97026877,
+        0.16103431,
+        -0.00438994,
+        -0.00358232,
+        0.19069035
+      ],
+      "right_o10": [
+        -0.45062256,
+        0.13533203,
+        0.09922949,
+        0.00363281,
+        -0.26683868,
+        -0.39168266,
+        -0.00053955,
+        -0.34998025,
+        -0.07904297,
+        -0.3806259
+      ]
+    },
+    "PRODUCT_GRASP": {
+      "right_arm": [
+        1.61504353,
+        0.14260494,
+        -2.18815313,
+        0.33584113,
+        0.25719069,
+        0.00084009,
+        0.4166589
+      ],
+      "right_o10": [
+        0.00112305,
+        0.01114014,
+        0.29744934,
+        0.0,
+        0.11113823,
+        0.10247858,
+        -0.00053955,
+        0.10189118,
+        -0.00046387,
+        0.11792408
+      ]
+    },
+    "PRODUCT_RELEASE": {
+      "right_arm": [
+        1.61650496,
+        0.1426687,
+        -2.18791716,
+        0.33590967,
+        0.25716061,
+        0.00082691,
+        0.41659275
+      ],
+      "right_o10": [
+        -0.00224609,
+        0.01114014,
+        0.00085757,
+        0.00070312,
+        0.00203538,
+        0.0,
+        0.0,
+        0.0,
+        -0.00046387,
+        0.00050015
+      ]
+    }
+  }
+}

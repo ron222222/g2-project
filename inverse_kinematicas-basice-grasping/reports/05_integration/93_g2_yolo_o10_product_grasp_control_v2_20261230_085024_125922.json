@@ -1,0 +1,119 @@
+{
+  "program": "93_g2_yolo_o10_product_grasp_control_v2",
+  "generated_utc": "2026-12-30T08:50:24.125569+00:00",
+  "mode": "READ_ONLY",
+  "status": "HARD_BLOCKED_FOR_MOTION",
+  "motion_commands_sent": 0,
+  "may_issue_motion": false,
+  "source": {
+    "PRODUCT_PREPARE": {
+      "file": "92_g2_arm_o10_product_prepare_20261230_032718_777096.json",
+      "sha256": "d61a92ddb11851cd8a0064052ba3eabe6d57a99481276e8ec7021cfc500f634d"
+    },
+    "PRODUCT_GRASP": {
+      "file": "92_g2_arm_o10_product_grasp_20261230_033641_132308.json",
+      "sha256": "c2e7d0354f42defbfe3be0b9c0b5895d43f629b851eb5450de92aedb2fad9c87"
+    },
+    "PRODUCT_RELEASE": {
+      "file": "92_g2_arm_o10_product_release_20261230_033850_324826.json",
+      "sha256": "ffe9932a19f802fbf890b0cc4a31ade2a6593cb7417e13967a5e9a2a538573d3"
+    }
+  },
+  "limit_conflicts": [
+    {
+      "pose": "PRODUCT_GRASP",
+      "joint": "idx84_hand_r_pinky_abad_joint",
+      "value_rad": 0.18568603515625,
+      "min_rad": 0,
+      "max_rad": 0.1850049007113989,
+      "reason": "OUTSIDE_V4_SDK_LIMIT"
+    },
+    {
+      "pose": "PRODUCT_RELEASE",
+      "joint": "idx84_hand_r_pinky_abad_joint",
+      "value_rad": 0.18568603515625,
+      "min_rad": 0,
+      "max_rad": 0.1850049007113989,
+      "reason": "OUTSIDE_V4_SDK_LIMIT"
+    }
+  ],
+  "blockers": [
+    "O10_PRODUCT_PREPARE_TARGET_NOT_VERIFIED",
+    "O10_GRASP_RELEASE_NOT_VERIFIED",
+    "O10_TOOL_TCP_AND_APPROACH_CLEARANCE_NOT_VERIFIED",
+    "90_TO_93_LIVE_DATA_HANDOFF_NOT_VALIDATED",
+    "GDK_RIGHT_ARM_MOTION_BINDING_NOT_VERIFIED",
+    "O10_PINKY_ABAD_LIMIT_CONFLICT"
+  ],
+  "target_joint_positions_rad": {
+    "PRODUCT_PREPARE": {
+      "right_arm": [
+        0.02393184799048137,
+        -1.0649368505728587,
+        -0.39872091502916773,
+        -1.4097604617896504,
+        -0.0006881341940655743,
+        -0.008583820930710698,
+        0.18861408319970158
+      ],
+      "right_o10": [
+        -0.02747314453125,
+        -1.50466796875,
+        0.36004492333534327,
+        -0.14542968750000002,
+        0.32473911364535446,
+        0.30329710586435044,
+        0.08815429687500001,
+        0.33187101905645494,
+        0.10710693359375,
+        0.2508220826664109
+      ]
+    },
+    "PRODUCT_GRASP": {
+      "right_arm": [
+        0.04300863680045059,
+        -1.425824056931666,
+        -0.6166052691377122,
+        -1.2349536437879085,
+        0.26089250155314475,
+        -0.004161402256136016,
+        0.4145826359026524
+      ],
+      "right_o10": [
+        0.42427246093750004,
+        -1.6288598632812499,
+        0.5582647739758252,
+        -0.14906250000000001,
+        0.7027160236521144,
+        0.7974583448949857,
+        0.08815429687500001,
+        0.7837424478185616,
+        0.18568603515625,
+        0.7493720674555754
+      ]
+    },
+    "PRODUCT_RELEASE": {
+      "right_arm": [
+        0.044470063093388384,
+        -1.4257602908683153,
+        -0.6163692997493257,
+        -1.2348850940214497,
+        0.26086242114863234,
+        -0.0041745849035319076,
+        0.4145164829811749
+      ],
+      "right_o10": [
+        0.4209033203125001,
+        -1.6288598632812499,
+        0.26167300581161806,
+        -0.14835937500000002,
+        0.5936131715398643,
+        0.6949797614146718,
+        0.08869384765625,
+        0.6818512651268064,
+        0.18568603515625,
+        0.631948137634201
+      ]
+    }
+  }
+}

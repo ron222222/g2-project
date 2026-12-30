@@ -10,6 +10,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'reports'/'05_integration'
+POSE_DIR = ROOT / 'reports' / '04_o10' / 'product_prepare'
 FILES={
 'PRODUCT_PREPARE':'92_g2_arm_o10_product_prepare_20261230_032718_777096.json',
 'PRODUCT_GRASP':'92_g2_arm_o10_product_grasp_20261230_033641_132308.json',
@@ -40,7 +41,7 @@ def numeric(v):
 def load_targets():
     result={}; source={}
     for label,filename in FILES.items():
-        p=ROOT/filename
+        p = POSE_DIR / filename
         if not p.is_file(): raise FileNotFoundError(f'{label}: required capture file not found: {p}')
         data=json.loads(p.read_text(encoding='utf-8'))
         if data.get('label')!=label or data.get('approved_for_motion') is not False:

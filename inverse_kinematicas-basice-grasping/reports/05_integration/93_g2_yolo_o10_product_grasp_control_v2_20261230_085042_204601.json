@@ -1,0 +1,86 @@
+{
+  "program": "93_g2_yolo_o10_product_grasp_control_v2",
+  "generated_utc": "2026-12-30T08:50:42.204361+00:00",
+  "mode": "READ_ONLY",
+  "status": "HARD_BLOCKED_FOR_MOTION",
+  "motion_commands_sent": 0,
+  "may_issue_motion": false,
+  "source": {
+    "PRODUCT_PREPARE": {
+      "file": "92_g2_arm_o10_product_prepare_20261230_032718_777096.json",
+      "sha256": "d61a92ddb11851cd8a0064052ba3eabe6d57a99481276e8ec7021cfc500f634d"
+    },
+    "PRODUCT_GRASP": {
+      "file": "92_g2_arm_o10_product_grasp_20261230_033641_132308.json",
+      "sha256": "c2e7d0354f42defbfe3be0b9c0b5895d43f629b851eb5450de92aedb2fad9c87"
+    },
+    "PRODUCT_RELEASE": {
+      "file": "92_g2_arm_o10_product_release_20261230_033850_324826.json",
+      "sha256": "ffe9932a19f802fbf890b0cc4a31ade2a6593cb7417e13967a5e9a2a538573d3"
+    }
+  },
+  "limit_conflicts": [
+    {
+      "pose": "PRODUCT_GRASP",
+      "joint": "idx84_hand_r_pinky_abad_joint",
+      "value_rad": 0.18568603515625,
+      "min_rad": 0,
+      "max_rad": 0.1850049007113989,
+      "reason": "OUTSIDE_V4_SDK_LIMIT"
+    },
+    {
+      "pose": "PRODUCT_RELEASE",
+      "joint": "idx84_hand_r_pinky_abad_joint",
+      "value_rad": 0.18568603515625,
+      "min_rad": 0,
+      "max_rad": 0.1850049007113989,
+      "reason": "OUTSIDE_V4_SDK_LIMIT"
+    }
+  ],
+  "blockers": [
+    "O10_PRODUCT_PREPARE_TARGET_NOT_VERIFIED",
+    "O10_GRASP_RELEASE_NOT_VERIFIED",
+    "O10_TOOL_TCP_AND_APPROACH_CLEARANCE_NOT_VERIFIED",
+    "90_TO_93_LIVE_DATA_HANDOFF_NOT_VALIDATED",
+    "GDK_RIGHT_ARM_MOTION_BINDING_NOT_VERIFIED",
+    "O10_PINKY_ABAD_LIMIT_CONFLICT"
+  ],
+  "stages": [
+    {
+      "name": "VISION_TARGET",
+      "motion_authorized": false
+    },
+    {
+      "name": "PRODUCT_PREPARE",
+      "motion_authorized": false
+    },
+    {
+      "name": "APPROACH",
+      "motion_authorized": false
+    },
+    {
+      "name": "PRODUCT_GRASP",
+      "motion_authorized": false
+    },
+    {
+      "name": "GRASP_CHECK",
+      "motion_authorized": false
+    },
+    {
+      "name": "LIFT",
+      "motion_authorized": false
+    },
+    {
+      "name": "TRANSFER",
+      "motion_authorized": false
+    },
+    {
+      "name": "PRODUCT_RELEASE",
+      "motion_authorized": false
+    },
+    {
+      "name": "RETRACT",
+      "motion_authorized": false
+    }
+  ]
+}
