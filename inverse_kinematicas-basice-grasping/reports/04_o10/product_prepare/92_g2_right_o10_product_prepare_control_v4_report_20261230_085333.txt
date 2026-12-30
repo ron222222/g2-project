@@ -1,0 +1,64 @@
+================================================================================================================
+92 G2 RIGHT O10 PRODUCT PREPARE CONTROL v4 - PARTIAL RESPONSE HOLD
+================================================================================================================
+script      : /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/92_g2_right_o10_product_prepare_control_v4.py
+timestamp   : 2026-12-30T08:53:33
+mode        : INTERACTIVE PRODUCT PREPARE CONTRACT
+scope       : thumb-first clearance -> four-PIP Product Prepare candidate -> ordered reverse
+motion      : right O10 only; no arm, waist, base, lift, transport, product contact, or automatic sequence
+operator    : menu 2/3 + short exact token + C/K/W/U full-path interference classification
+command cap : each transition <= 0.080 rad per joint
+prepare     : PIPs -0.120 rad; thumb target 0.714805505106 rad
+thumb floor : 0.714091673715 rad; smaller/more-open is blocked
+sampling    : adaptive 1.25-2.50s @ 0.050s
+SDK truth   : GDK_SDK_4.1.5.md | SHA256 e952f9d0c383c468b7384c46274b12d3059827c2c95ecb0506082a48c49df90d
+================================================================================================================
+[SOURCE CONTROL-PATH AUDIT]
+================================================================================================================
+status : PASS
+source SHA256 : 3de7b5ca852083d77cc6be083c6dc111223e222407e0292e783e6c355056fa4a
+One explicit robot.move_ee_pos(payload) call site; no other control API calls.
+Runtime: no startup motion; one non-retried call per exact token; 12-command budget.
+================================================================================================================
+[LIVE GDK SESSION]
+================================================================================================================
+GDK initialized : PASS (<GDKRes.kSuccess: 0>)
+Robot created : PASS (agibot_gdk.agibot_gdk.Robot)
+================================================================================================================
+[IMMUTABLE SESSION BASELINE CAPTURE - READ ONLY]
+================================================================================================================
+capture attempt 1/10: no state (RuntimeError: Failed to get end state)
+capture attempt 2/10: no state (RuntimeError: Failed to get end state)
+capture attempt 3/10: no state (RuntimeError: Failed to get end state)
+capture attempt 4/10: no state (RuntimeError: Failed to get end state)
+capture attempt 5/10: no state (RuntimeError: Failed to get end state)
+capture attempt 6/10: no state (RuntimeError: Failed to get end state)
+capture attempt 7/10: no state (RuntimeError: Failed to get end state)
+capture attempt 8/10: no state (RuntimeError: Failed to get end state)
+capture attempt 9/10: no state (RuntimeError: Failed to get end state)
+capture attempt 10/10: no state (RuntimeError: Failed to get end state)
+runtime error: RuntimeError: get_end_state failed after 10 attempts: RuntimeError: Failed to get end state
+GDK released : PASS (<GDKRes.kSuccess: 0>)
+================================================================================================================
+92 PRODUCT PREPARE CONTROL v3 SESSION SUMMARY
+================================================================================================================
+commands transmitted : 0/12
+automatic commands/return : NONE
+explicit EXIT WITHOUT MOTION : NO
+active pose at finish : BASELINE
+command latch final : READY
+GDK initialized/released : PASS / PASS
+seq | action | transmitted | API | observation | result | detail
+No pose action selected.
+================================================================================================================
+[92 PRODUCT PREPARE CONTROL v3 SUMMARY]
+================================================================================================================
+seq | action                                  | transmitted | observation              | result
+----------------------------------------------------------------------------------------------------------------
+No motion action selected.
+final phase : 00/05 BASELINE
+ - RuntimeError: get_end_state failed after 10 attempts: RuntimeError: Failed to get end state
+Trace CSV path: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/reports/04_o10/product_prepare/92_g2_right_o10_product_prepare_control_v4_trace_20261230_085333.csv
+Summary CSV path: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/reports/04_o10/product_prepare/92_g2_right_o10_product_prepare_control_v4_summary_20261230_085333.csv
+Pose CSV path: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/reports/04_o10/product_prepare/92_g2_right_o10_product_prepare_control_v4_poses_20261230_085333.csv
+Report path: /home/isaac-workstation/g2-project/inverse_kinematicas-basice-grasping/reports/04_o10/product_prepare/92_g2_right_o10_product_prepare_control_v4_report_20261230_085333.txt
