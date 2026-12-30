@@ -1,0 +1,30 @@
+{
+  "program": "205_g2_tray_rim_reference_detection_v3.py",
+  "baseline": "205_g2_tray_rim_reference_detection_v2.py",
+  "source_sha256": "e458dacbb33f6b820d564d4dc5be4aeb11b37e44ae7ba305bd164f006a1e76a3",
+  "source_version": "v3",
+  "commit_sha": null,
+  "delivery_status": "MOCK_VERIFIED",
+  "static_check": "PASS (AST+py_compile)",
+  "self_test": "PASS (V2 green + V3 synthetic pink; no GDK)",
+  "mock_test_count": 34,
+  "mock_test_status": "PASS",
+  "python_runtime_used": "/opt/pyvenv/bin/python3 (3.12.16); /usr/bin/python3.10 not installed in sandbox",
+  "target_runtime": "/usr/bin/python3.10 on G2 workstation (NOT TESTED HERE)",
+  "field_tests": "NOT RUN",
+  "safety_boundary": "READ_ONLY_HEAD_COLOR; no robot movement",
+  "default_pink_h": [
+    140,
+    179
+  ],
+  "head_pitch_warning": "V2 code 19.99 deg vs project vision status 23.99 deg; no head motion and no assumption that either is valid for current scene",
+  "notes": [
+    "Two marker centroids must be near green long-edge reference points",
+    "No valid output if green geometry rejects or marker count/position/separation reject",
+    "No guarantee marker center equals actual grasp position, Depth/TF/Base XYZ not provided",
+    "Not tested on real camera, actual marker color, lighting or robot",
+    "Original V2 unchanged; no Git repository in sandbox so no Commit SHA"
+  ],
+  "offline_test_script": "test_205_v3_offline.py",
+  "offline_test_output": "205_v3_offline_validation_20261229.json"
+}
