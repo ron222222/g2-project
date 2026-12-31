@@ -1,0 +1,163 @@
+{
+  "program": "93_g2_yolo_o10_manual_waypoint_capture_v4",
+  "label": "WAYPOINT_03",
+  "capture_time_utc": "2026-12-31T04:11:16.489348+00:00",
+  "verification": "READ_ONLY_WAYPOINT_CAPTURE_CANDIDATE",
+  "operator_observation": "OK",
+  "pose": {
+    "right_arm": {
+      "joints": [
+        {
+          "name": "idx61_arm_r_joint1",
+          "position_rad": -0.5770018300018696,
+          "velocity_rad_s": -0.0002003862272716497,
+          "error_code": 0,
+          "position_source": "motor_position"
+        },
+        {
+          "name": "idx62_arm_r_joint2",
+          "position_rad": -0.5819087209550974,
+          "velocity_rad_s": 0.00055926382891664,
+          "error_code": 0,
+          "position_source": "motor_position"
+        },
+        {
+          "name": "idx63_arm_r_joint3",
+          "position_rad": 0.4106174154082171,
+          "velocity_rad_s": 7.753793513765702e-05,
+          "error_code": 0,
+          "position_source": "motor_position"
+        },
+        {
+          "name": "idx64_arm_r_joint4",
+          "position_rad": -1.7528015893282902,
+          "velocity_rad_s": 5.656554155328302e-05,
+          "error_code": 0,
+          "position_source": "motor_position"
+        },
+        {
+          "name": "idx65_arm_r_joint5",
+          "position_rad": 0.046717864264053416,
+          "velocity_rad_s": 0.00038972699392219576,
+          "error_code": 0,
+          "position_source": "motor_position"
+        },
+        {
+          "name": "idx66_arm_r_joint6",
+          "position_rad": -0.1302299355170307,
+          "velocity_rad_s": 0.00018515627478775902,
+          "error_code": 0,
+          "position_source": "motor_position"
+        },
+        {
+          "name": "idx67_arm_r_joint7",
+          "position_rad": -0.22713893210720795,
+          "velocity_rad_s": -0.0002075667753607758,
+          "error_code": 0,
+          "position_source": "motor_position"
+        }
+      ],
+      "source_timestamp_ns": 1798690272223177984
+    },
+    "right_o10": {
+      "joints": [
+        {
+          "name": "idx71_hand_r_thumb_roll_joint",
+          "raw_name": "idx71_hand_r_thumb_roll_joint",
+          "position_rad": 0.001164550781250006,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx72_hand_r_thumb_abad_joint",
+          "raw_name": "idx72_hand_r_thumb_abad_joint",
+          "position_rad": -0.81026611328125,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx73_hand_r_thumb_mcp_joint",
+          "raw_name": "idx73_hand_r_thumb_mcp_joint",
+          "position_rad": 0.8359631413816797,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx76_hand_r_index_abad_joint",
+          "raw_name": "idx76_hand_r_index_abad_joint",
+          "position_rad": -0.0770703125,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx77_hand_r_index_pip_joint",
+          "raw_name": "idx77_hand_r_index_pip_joint ",
+          "position_rad": 1.294574902277834,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx79_hand_r_middle_pip_joint",
+          "raw_name": "idx79_hand_r_middle_pip_joint",
+          "position_rad": 1.403479403226779,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx81_hand_r_ring_abad_joint",
+          "raw_name": "idx81_hand_r_ring_abad_joint",
+          "position_rad": 0.080185546875,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx82_hand_r_ring_pip_joint",
+          "raw_name": "idx82_hand_r_ring_pip_joint",
+          "position_rad": 1.3959904746022083,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx84_hand_r_pinky_abad_joint",
+          "raw_name": "idx84_hand_r_pinky_abad_joint",
+          "position_rad": 0.09328369140625001,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        },
+        {
+          "name": "idx85_hand_r_pinky_pip_joint",
+          "raw_name": "idx85_hand_r_pinky_pip_joint",
+          "position_rad": 1.4271401834835122,
+          "velocity_rad_s": 0.0,
+          "enabled": true,
+          "error_code": 0
+        }
+      ]
+    },
+    "capture_start_ns": 1798690272229961906,
+    "capture_end_ns": 1798690272230113618,
+    "two_sample_max_delta_rad": 6.950850445081036e-06,
+    "sample_interval_s": 0.3,
+    "pinky_abad_above_v4_limit": false
+  },
+  "approved_for_motion": false,
+  "path_to_next_verified": false,
+  "motion_commands_sent": 0,
+  "blockers": [
+    "O10_PRODUCT_PREPARE_TARGET_NOT_VERIFIED",
+    "O10_GRASP_RELEASE_NOT_VERIFIED",
+    "O10_TOOL_TCP_AND_APPROACH_CLEARANCE_NOT_VERIFIED",
+    "90_TO_93_LIVE_DATA_HANDOFF_NOT_VALIDATED",
+    "GDK_RIGHT_ARM_MOTION_PATH_NOT_VALIDATED",
+    "O10_PINKY_ABAD_CURRENT_LIMIT_NOT_RESOLVED"
+  ]
+}
