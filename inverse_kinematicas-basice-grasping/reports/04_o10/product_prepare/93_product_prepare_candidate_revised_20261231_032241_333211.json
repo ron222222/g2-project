@@ -1,0 +1,69 @@
+{
+  "label": "PRODUCT_PREPARE",
+  "kind": "REVISED_CANDIDATE_TARGET",
+  "source": "93 v2 target audit 20261230_085024_125922",
+  "source_files_found": [
+    {
+      "filename": "92_g2_arm_o10_product_prepare_20261230_032718_777096.json",
+      "sha256": "d61a92ddb11851cd8a0064052ba3eabe6d57a99481276e8ec7021cfc500f634d"
+    }
+  ],
+  "right_arm_joint_names": [
+    "idx61_arm_r_joint1",
+    "idx62_arm_r_joint2",
+    "idx63_arm_r_joint3",
+    "idx64_arm_r_joint4",
+    "idx65_arm_r_joint5",
+    "idx66_arm_r_joint6",
+    "idx67_arm_r_joint7"
+  ],
+  "right_arm_position_rad": [
+    0.02393184799048137,
+    -1.0649368505728587,
+    -0.39872091502916773,
+    -1.4097604617896504,
+    -0.0006881341940655743,
+    -0.008583820930710698,
+    0.18861408319970158
+  ],
+  "right_o10_joint_names": [
+    "idx71_hand_r_thumb_roll_joint",
+    "idx72_hand_r_thumb_abad_joint",
+    "idx73_hand_r_thumb_mcp_joint",
+    "idx76_hand_r_index_abad_joint",
+    "idx77_hand_r_index_pip_joint",
+    "idx79_hand_r_middle_pip_joint",
+    "idx81_hand_r_ring_abad_joint",
+    "idx82_hand_r_ring_pip_joint",
+    "idx84_hand_r_pinky_abad_joint",
+    "idx85_hand_r_pinky_pip_joint"
+  ],
+  "right_o10_position_rad": [
+    -0.02747314453125,
+    -1.50466796875,
+    0.36004492333534327,
+    -0.14542968750000002,
+    0.32473911364535446,
+    0.30329710586435044,
+    0.08815429687500001,
+    0.33187101905645494,
+    0.10710693359375,
+    0.2508220826664109
+  ],
+  "revision": {
+    "joint": "idx84_hand_r_pinky_abad_joint",
+    "new_target_rad": 0.17,
+    "applies": false
+  },
+  "approved_for_motion": false,
+  "hardware_reproduced": false,
+  "requires_path_validation": true,
+  "blockers": [
+    "O10_PRODUCT_PREPARE_TARGET_NOT_VERIFIED",
+    "O10_GRASP_RELEASE_NOT_VERIFIED",
+    "O10_TOOL_TCP_AND_APPROACH_CLEARANCE_NOT_VERIFIED",
+    "90_TO_93_LIVE_DATA_HANDOFF_NOT_VALIDATED",
+    "GDK_RIGHT_ARM_MOTION_PATH_NOT_VALIDATED",
+    "O10_PINKY_ABAD_CURRENT_LIMIT_NOT_RESOLVED"
+  ]
+}
